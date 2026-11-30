@@ -9,7 +9,8 @@ The LotMind website, plain static HTML. lotmind.ai is served by Cloud Run (`lotm
 | LotMind Vendor | `vendor/index.html` |
 | LotMind Sales | `sales/index.html` |
 | LotMind Marketing | `marketing/index.html` |
-| Every feature | `features/index.html` |
+| LotMind Live features | `features/index.html` |
+| Every LotMind OS feature | `features/os/index.html` |
 | Plans | `plans/index.html` |
 | Previous one-page site (kept until it can go, not indexed) | `old/index.html` |
 
