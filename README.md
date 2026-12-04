@@ -19,7 +19,7 @@ The header, footer and chat bubble are repeated in every page. All styles are in
 (the numbered classes carry the approved mockup's values; the phone rules are at the end), and the menu,
 chat bubble and Plans switch are in `assets/site.js`. Images are in `assets/`.
 
-The "Sign in" menu in every header lists the same three sign-ins as `signin/`; change both together.
+The "Sign in" menu in every header lists the same three sign-ins as `signin/`; change both together. LotMind Live links to its Cloud Run address until live.lotmind.ai has a DNS record; then search for lotmind-live-2rbbmazqkq and swap it.
 
 Every "Book a call" link uses one booking link; search for `Book%20a%20LotMind%20call` to change it.
 
