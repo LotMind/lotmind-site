@@ -41,6 +41,16 @@
     });
   }
 
+  // Sign in: the button opens the three choices (LotMind OS, LotMind Live, the demo). Without script it goes to /signin/.
+  var signBtn = document.querySelector('.signin-toggle');
+  var signList = document.getElementById('signin-list');
+  if (signBtn && signList) {
+    var setSign = function (open) { signList.hidden = !open; signBtn.setAttribute('aria-expanded', open ? 'true' : 'false'); };
+    signBtn.addEventListener('click', function (e) { e.preventDefault(); setSign(signList.hidden); });
+    document.addEventListener('click', function (e) { if (!signList.hidden && !e.target.closest('.signin-menu')) setSign(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !signList.hidden) { setSign(false); signBtn.focus(); } });
+  }
+
   // Plans page: Wholesale / Retail switch
   document.querySelectorAll('[data-pick]').forEach(function (b) {
     b.addEventListener('click', function () {
