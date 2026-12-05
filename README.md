@@ -13,7 +13,6 @@ The LotMind website, plain static HTML. lotmind.ai is served by Cloud Run (`lotm
 | Every LotMind OS feature | `features/os/index.html` |
 | Plans | `plans/index.html` |
 | Sign in (LotMind OS, LotMind Live, the demo) | `signin/index.html` |
-| Previous one-page site (kept until it can go, not indexed) | `old/index.html` |
 
 The header, footer and chat bubble are repeated in every page. All styles are in `assets/site.css`
 (the numbered classes carry the approved mockup's values; the phone rules are at the end), and the menu,
