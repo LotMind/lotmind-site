@@ -51,6 +51,22 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !signList.hidden) { setSign(false); signBtn.focus(); } });
   }
 
+  // Lotti pops up a few seconds in (Nov 30, Jeff: "can lottis face pop up on the website too?"): once per visit, never
+  // while the chat is open, and closed for the rest of the visit once closed or answered.
+  var pop = document.querySelector('[data-lotti-pop]');
+  if (pop) {
+    var seen = function () { try { return sessionStorage.getItem('lottiPop') === '1'; } catch (e) { return false; } };
+    var done = function () { pop.hidden = true; try { sessionStorage.setItem('lottiPop', '1'); } catch (e) {} };
+    var closeBtn = pop.querySelector('[data-lotti-pop-close]');
+    if (closeBtn) closeBtn.addEventListener('click', done);
+    document.querySelectorAll('[data-chat-toggle]').forEach(function (b) { b.addEventListener('click', done); });
+    pop.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', done); });
+    if (!seen()) setTimeout(function () {
+      var pnl = root && root.querySelector('[data-chat-panel]'); var chatOpen = !!pnl && !pnl.hidden && getComputedStyle(pnl).display !== 'none';
+      if (!seen() && !chatOpen) pop.hidden = false;
+    }, 4000);
+  }
+
   // Plans page: Wholesale / Retail switch
   document.querySelectorAll('[data-pick]').forEach(function (b) {
     b.addEventListener('click', function () {
