@@ -354,3 +354,27 @@ html,body{overflow-x:hidden}
 .lotti-pop-x{position:absolute;top:6px;right:8px;width:32px;height:32px;border: 0;background: transparent;color: #4A5A73;font-size:22px;line-height:1;cursor:pointer}
 @keyframes lottiPop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.lotti-pop{animation:none}}
+
+/* LotMind apps (Dec 7 2026), in the site's bright look: white cards, navy text, teal buttons. Prices come from LotMind's
+   app store (site.js); an app not on sale yet shows "Ask Lotti about it" and no button; one not built yet says Coming soon. */
+.lm-buy{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 16px;border-radius:10px;background:#FFFFFF;border:1px solid #DCE6EC;box-shadow:0 1px 2px rgba(12,26,62,.07),0 10px 22px -12px rgba(12,26,62,.28)}
+.lm-buy-who{display:flex;flex-direction:column;gap:2px;min-width:0}
+.lm-buy-tag{font:italic 400 14px/1.35 'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:#4A5A73}
+.lm-tag{margin:-4px 0 0;font:600 20px/1.35 'Poppins','Helvetica Neue',Arial,sans-serif;color:#138C8C}
+.lm-buy-name{font:600 16px/1.25 'Poppins','Helvetica Neue',Arial,sans-serif;color:#0C1A3E}
+.lm-buy-price{font:400 15px/1.4 'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:#4A5A73}
+.lm-buy-price b{font:700 18px/1.2 'Poppins','Helvetica Neue',Arial,sans-serif;color:#0C1A3E}
+.lm-buy-price a{color:#138C8C;font-weight:600}
+.lm-pill{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;background:#E6F6F6;border:1px solid #1FB5B5;color:#0C1A3E;font:500 11px/1 'JetBrains Mono',ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}
+.lm-pill.lm-live{background:#FFFFFF;border-color:#DCE6EC;color:#138C8C}
+.lm-buy-go{margin:0 0 0 auto;min-height:42px}
+.lm-buy-form{margin:0 0 0 auto}
+.lm-buy-form .s25{min-height:42px}
+.lm-buys-wrap{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.lm-buys{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:10px}
+.lm-buys-all{font:600 14px/1.4 'Public Sans',system-ui,sans-serif;color:#138C8C;text-decoration:none}
+.lm-buys-all:hover,.lm-buy-price a:hover{text-decoration:underline}
+.lm-note{padding:14px 16px;border-radius:10px;background:#FFFFFF;border:1px solid #1FB5B5;color:#0C1A3E;font:400 16px/1.5 'Public Sans',system-ui,sans-serif;max-width:46em}
+.lm-note a{color:#138C8C;font-weight:600}
+@media (max-width: 720px){.lm-buy-form,.lm-buy-go{margin-left:0;width:100%}.lm-buy-form .s25{width:100%}}
+.lm-buy-msg{flex-basis:100%;margin:0;font:400 14px/1.5 'Public Sans',system-ui,sans-serif;color:#138C8C}
