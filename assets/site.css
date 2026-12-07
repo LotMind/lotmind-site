@@ -363,6 +363,8 @@ html,body{overflow-x:hidden}
 .lm-buy-price b{font:700 18px/1.2 'Poppins','Helvetica Neue',Arial,sans-serif;color:#0C1A3E}
 .lm-buy-price a{color:#138C8C;font-weight:600}
 .lm-pill{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;background:#E6F6F6;border:1px solid #1FB5B5;color:#0C1A3E;font:500 11px/1 'JetBrains Mono',ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}
+.lm-pill.lm-live{background:#FFFFFF;border-color:#DCE6EC;color:#138C8C}
+.lm-buy-go{margin:0 0 0 auto;min-height:42px}
 .lm-buy-form{margin:0 0 0 auto}
 .lm-buy-form .s25{min-height:42px}
 .lm-buys-wrap{display:flex;flex-direction:column;gap:10px;margin-top:20px}
@@ -371,5 +373,5 @@ html,body{overflow-x:hidden}
 .lm-buys-all:hover,.lm-buy-price a:hover{text-decoration:underline}
 .lm-note{padding:14px 16px;border-radius:10px;background:#FFFFFF;border:1px solid #1FB5B5;color:#0C1A3E;font:400 16px/1.5 'Public Sans',system-ui,sans-serif;max-width:46em}
 .lm-note a{color:#138C8C;font-weight:600}
-@media (max-width: 720px){.lm-buy-form{margin-left:0;width:100%}.lm-buy-form .s25{width:100%}}
+@media (max-width: 720px){.lm-buy-form,.lm-buy-go{margin-left:0;width:100%}.lm-buy-form .s25{width:100%}}
 .lm-buy-msg{flex-basis:100%;margin:0;font:400 14px/1.5 'Public Sans',system-ui,sans-serif;color:#138C8C}
