@@ -135,4 +135,31 @@
     var at = location.hash.slice(1), box = at && document.querySelector('#' + at.replace(/[^a-z0-9-]/g, '') + ' .lm-buy');
     if (box && !note.hidden) { var m = document.createElement('p'); m.className = 'lm-buy-msg'; m.setAttribute('role', 'status'); m.textContent = note.textContent; box.appendChild(m); }
   }
+  // Google Analytics (Dec 9 2026): count the actions that matter, so reports show which pages and sources bring
+  // leads and sales. generate_lead = a Book a call link or a chat message; begin_checkout = a Buy now;
+  // purchase = back on the Apps tab from Stripe with ?bought=. Does nothing if the Google tag didn't load.
+  var track = function (name, params) { try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) {} };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('Book%20a%20LotMind%20call') !== -1) track('generate_lead', { method: 'book_a_call', page: location.pathname });
+    else if (href.indexOf('app.lotmind.ai/start') !== -1) track('sign_up', { method: 'start', page: location.pathname });
+  });
+  document.querySelectorAll('[data-chat-form], [data-chat-chip]').forEach(function (el) {
+    el.addEventListener(el.tagName === 'FORM' ? 'submit' : 'click', function () { track('generate_lead', { method: 'chat', page: location.pathname }); });
+  });
+  document.querySelectorAll('[data-app] [data-buy]').forEach(function (el) {
+    var box = el.closest('[data-app]'), key = box.getAttribute('data-app'), n = box.querySelector('.lm-buy-name');
+    var go = function () { track('begin_checkout', { items: [{ item_id: key, item_name: n ? n.textContent : key }] }); };
+    if (el.tagName === 'FORM') el.addEventListener('submit', go); else el.addEventListener('click', go);
+  });
+  if (window.URLSearchParams) {
+    var bq = new URLSearchParams(location.search).get('bought');
+    if (bq && /^[a-z0-9-]+$/.test(bq)) {
+      var once = 'lmBought:' + bq, had = false;
+      try { had = sessionStorage.getItem(once) === '1'; sessionStorage.setItem(once, '1'); } catch (e) {}
+      if (!had) track('purchase', { items: [{ item_id: bq }] });
+    }
+  }
 })();
