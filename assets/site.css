@@ -378,3 +378,27 @@ html,body{overflow-x:hidden}
 .lm-note a{color:#138C8C;font-weight:600}
 @media (max-width: 720px){.lm-buy-form,.lm-buy-go{margin-left:0;width:100%}.lm-buy-form .s25{width:100%}}
 .lm-buy-msg{flex-basis:100%;margin:0;font:400 14px/1.5 'Public Sans',system-ui,sans-serif;color:#138C8C}
+/* Solution and compare pages (Dec 8 2026): steps, questions, comparison table */
+.lm-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px;counter-reset:lmstep}
+.lm-steps li{counter-increment:lmstep;background:#FFFFFF;border:1px solid #DCE6EC;border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 2px rgba(12,26,62,.07),0 10px 22px -12px rgba(12,26,62,.28)}
+.lm-steps li::before{content:"Step " counter(lmstep);font:500 12px/1 'JetBrains Mono',ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#138C8C}
+.lm-steps h3{margin:0;font:600 19px/1.3 'Poppins','Helvetica Neue',Arial,sans-serif;color:#0C1A3E}
+.lm-steps p{margin:0;font:400 15.5px/1.55 'Public Sans',system-ui,sans-serif;color:#4A5A73}
+.lm-faq{display:flex;flex-direction:column;gap:10px;max-width:52em}
+.lm-faq details{background:#FFFFFF;border:1px solid #DCE6EC;border-radius:10px;padding:0 18px}
+.lm-faq summary{cursor:pointer;list-style:none;padding:16px 0;font:600 17px/1.4 'Poppins','Helvetica Neue',Arial,sans-serif;color:#0C1A3E;display:flex;justify-content:space-between;gap:12px}
+.lm-faq summary::-webkit-details-marker{display:none}
+.lm-faq summary::after{content:"+";color:#138C8C;font-weight:700}
+.lm-faq details[open] summary::after{content:"\2013"}
+.lm-faq details p{margin:0 0 16px;font:400 16px/1.6 'Public Sans',system-ui,sans-serif;color:#4A5A73}
+.lm-cmp-wrap{overflow-x:auto;border:1px solid #DCE6EC;border-radius:10px;background:#FFFFFF}
+.lm-cmp{width:100%;border-collapse:collapse;font:400 15.5px/1.5 'Public Sans',system-ui,sans-serif;color:#4A5A73;min-width:560px}
+.lm-cmp th,.lm-cmp td{text-align:left;padding:14px 16px;border-bottom:1px solid #DCE6EC;vertical-align:top}
+.lm-cmp tr:last-child td{border-bottom:0}
+.lm-cmp thead th{font:500 12px/1.3 'JetBrains Mono',ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#4A5A73;background:#F3F8FB}
+.lm-cmp thead th:last-child{color:#138C8C}
+.lm-cmp td:first-child{font-weight:600;color:#0C1A3E}
+.lm-cmp td:last-child{color:#0C1A3E}
+.lm-small{margin:0;font:400 13.5px/1.5 'JetBrains Mono',ui-monospace,Menlo,monospace;color:#4A5A73}
+.lm-crumbs{margin:0;font:400 13px/1.4 'JetBrains Mono',ui-monospace,Menlo,monospace;color:#4A5A73}
+.lm-crumbs a{color:#138C8C;text-decoration:none}
