@@ -26,4 +26,6 @@ Every "Book a call" link uses one booking link; search for `Book%20a%20LotMind%2
 
 The search and compare pages each have their own title, description, questions (FAQ) and schema.org info, and are listed in the footer's Solutions and Compare columns and in `sitemap.xml`. Add any new public page to `sitemap.xml` too. No prices on these pages: prices are given on a call.
 
+`llms.txt` is the plain summary AI assistants read; keep it in step with the pages. `8f3c2a9d6b1e4f7a0c5d8e2b9a6f3c1d.txt` is the IndexNow key (Bing): after a merge that adds pages, send their addresses to https://api.indexnow.org/indexnow with that key. `/rep/` only forwards to `/sales/` (LotMind Rep is now LotMind Sales).
+
 Don't delete `CNAME`: it keeps lotmind.ai pointed here.

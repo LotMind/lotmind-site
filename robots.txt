@@ -2,4 +2,15 @@ User-agent: *
 Allow: /
 Disallow: /signin/
 
+# AI search and assistants are welcome to read and cite lotmind.ai
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+Allow: /
+Disallow: /signin/
+
 Sitemap: https://lotmind.ai/sitemap.xml

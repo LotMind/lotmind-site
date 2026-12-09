@@ -1,0 +1,36 @@
+# LotMind
+
+> LotMind (lotmind.ai) makes LotMind OS, software that runs a liquidation, overstock and resale business, with Lotti, an AI teammate. Tagline: "Take a picture. Lotti does the rest." Based in Fullerton, California. Built inside a working liquidation warehouse.
+
+LotMind is for liquidators, wholesalers of pallets, bin stores and live sellers (Whatnot, TikTok Shop and their own store) who sell pallets, boxes or single pieces. Every app runs on the same loads, buyers and purchase orders, so nothing is typed twice. Lotti always tells people she is an AI. Prices are given on a short call; a demo is at https://demo.lotmind.ai.
+
+## What LotMind does
+
+- [Live selling software](https://lotmind.ai/live-selling-software/): live shows on the seller's own store with auctions, buy now, offers and chat; one count so nothing sells twice.
+- [AI live host](https://lotmind.ai/ai-live-host/): Lotti hosts live shopping shows on camera on the seller's own store and says she is an AI. On TikTok Shop she helps behind the scenes (TikTok does not allow AI voices to host shopping LIVEs).
+- [Whatnot seller tools](https://lotmind.ai/whatnot-seller-tools/): break pallets into costed pieces, Whatnot-ready titles and a Whatnot bulk file, shelf spots, profit per pallet.
+- [TikTok Shop seller tools](https://lotmind.ai/tiktok-shop-seller-tools/): listings from photos with TikTok-ready titles, true cost per piece, shipping.
+- [AI listing from a photo](https://lotmind.ai/ai-listing-from-photo/): take a picture; Lotti writes the title, description, size, condition and a price never below cost. About 120 to 140 pieces an hour per person.
+- [Liquidation inventory software](https://lotmind.ai/liquidation-inventory-software/): loads broken into costed lots, labels, floor spots, pick lists, wholesale and retail, profit per load. Works for bin stores.
+- [Manifest analyzer](https://lotmind.ai/manifest-analyzer/): reads a supplier's manifest and gives a value range and the most to pay; learns from what past loads sold for.
+- [Shopify bin locations (Flex Bins)](https://lotmind.ai/shopify-bin-locations/): camera-first bin locations inside Shopify; photo grids for floors with no racking.
+- [AI sales agent for wholesale and liquidation](https://lotmind.ai/ai-sales-agent-wholesale/): answers buyers on text, email, chat, social and phone; offers and quotes never below the seller's floor; writes orders.
+- [Reseller bookkeeping](https://lotmind.ai/reseller-bookkeeping/): profit per load, invoices with a pay link, ledger and P&L.
+
+## Products
+
+- [LotMind OS](https://lotmind.ai/features/os/): the whole package (Ops, Vendor, Sales, Marketing, Store, Live).
+- [LotMind Live](https://lotmind.ai/features/): for live sellers of single pieces.
+- [All LotMind apps](https://lotmind.ai/apps/): Live, Store, Sales, Buy, Break, List, Flex Bins, Labels, Ship, Service, Books, Marketing; each can be bought on its own.
+
+## Compare
+
+- [LotMind vs Closo](https://lotmind.ai/vs/closo/)
+- [LotMind vs CommentSold](https://lotmind.ai/vs/commentsold/)
+- [LotMind vs Vendoo and List Perfectly](https://lotmind.ai/vs/vendoo/)
+
+## Contact
+
+- Demo: https://demo.lotmind.ai
+- Email: support@lotmind.ai
+- LinkedIn: https://www.linkedin.com/company/lotmind
