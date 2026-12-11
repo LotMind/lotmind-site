@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (Google Analytics, lotmind.ai property) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXP93TDT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Lotti reads your buyer messages, finds the missing, damaged and never-arrived orders, drafts the answers and gives the small credits herself. You keep the last word on the big ones.">
+<link rel="canonical" href="https://lotmind.ai/preview/service/">
+<meta property="og:title" content="LotMind Service Preview | LotMind">
+<meta property="og:description" content="Lotti reads your buyer messages, finds the missing, damaged and never-arrived orders, drafts the answers and gives the small credits herself. You keep the last word on the big ones.">
+<meta property="og:url" content="https://lotmind.ai/preview/service/">
+<meta property="og:image" content="https://lotmind.ai/preview/lotti.png">
+<title>LotMind Service Preview | LotMind</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{--bg:#081127;--navy:#0C1A3E;--card:#14285A;--card2:#0F2150;--line:rgba(90,211,211,.18);--line2:rgba(255,255,255,.10);--teal:#1FB5B5;--teal2:#5AD3D3;--ink:#FFFFFF;--ink2:#C9D6E8;--mut:#93A3BD;--ok:#5FD08F;--red:#FF5A6E;--gold:#FFC56B;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:radial-gradient(1200px 700px at 80% -10%,rgba(31,181,181,.14),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(20,40,90,.9),transparent 60%),var(--bg);color:var(--ink);font:400 15px/1.5 'Public Sans',Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+h1,h2,h3{font-family:Poppins,Arial,sans-serif;margin:0;text-wrap:balance;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 110px}
+.top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px Poppins,Arial,sans-serif;flex-wrap:wrap}
+.brand svg{width:34px;height:32px;filter:drop-shadow(0 0 10px rgba(31,181,181,.5))}
+.tag{font:600 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:999px;padding:5px 10px}
+.kick{font:700 12px 'Public Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin:28px 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ch h2{font-size:clamp(26px,4vw,40px);line-height:1.1}
+.sub{color:var(--ink2);margin:8px 0 22px;max-width:62ch}
+.ch{display:none;animation:fade .45s ease}.ch.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel{background:linear-gradient(170deg,rgba(20,40,90,.85),rgba(12,26,62,.85));border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);min-width:0}
+.plab{font:700 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.ptitle{font:700 18px Poppins;margin:2px 0 12px}
+.btn{font:700 14px 'Public Sans';border-radius:999px;padding:11px 18px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn.go{background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--navy);border-color:transparent;box-shadow:0 8px 20px -8px rgba(31,181,181,.7)}
+.btn.warn{background:linear-gradient(180deg,#FF7A88,var(--red));color:#fff;border-color:transparent}
+.btn.sm{padding:7px 12px;font-size:12px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.mono{font-family:'JetBrains Mono',monospace}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.grid3{grid-template-columns:1fr}}
+@media (max-width:820px){.grid2{grid-template-columns:1fr}}
+/* intro */
+.hero{padding:7vh 0 2vh;text-align:left;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.02}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--ink2);max-width:58ch;margin:16px 0 26px}
+.hero .tl{font:700 15px Poppins;color:var(--teal2);margin:-10px 0 22px}
+.hero .me{max-height:440px;max-width:100%;width:auto;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(31,181,181,.3));animation:sway 5s ease-in-out infinite}
+.hero .steps{grid-column:1/-1}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero .me{max-height:260px}}
+@keyframes sway{50%{transform:rotate(-1deg) translateY(-2px)}}
+@keyframes talk{50%{transform:translateY(-4px) rotate(1deg)}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:34px}
+.step{border:1px solid var(--line2);border-radius:14px;padding:12px;background:rgba(255,255,255,.03);cursor:pointer}
+.step b{display:block;font:700 12px 'JetBrains Mono';color:var(--teal2)}
+.step span{font:600 14px Poppins}
+/* pills */
+.pill{display:inline-block;font:700 10px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:3px 8px;vertical-align:middle}
+.pill.new{background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--navy)}
+.pill.soon{border:1px solid var(--gold);color:var(--gold)}
+.pill.ok{background:rgba(95,208,143,.14);color:var(--ok)}
+.pill.bad{background:rgba(255,90,110,.14);color:#FF8FA0}
+.pill.mid{background:rgba(255,197,107,.14);color:var(--gold)}
+.pill.dim{background:rgba(255,255,255,.07);color:var(--mut)}
+/* Lotti talking */
+.lsay{display:flex;align-items:flex-end;gap:10px;margin-top:14px}
+.lsay img{height:150px;width:auto;flex:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(31,181,181,.25));transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.lsay img.talk{animation:talk .5s ease-in-out 4}
+.bubble{position:relative;flex:1;min-width:0;background:rgba(12,26,62,.92);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:14px;margin-bottom:24px;box-shadow:0 0 22px rgba(31,181,181,.12)}
+.bubble b.w{display:block;color:var(--teal2);font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:480px){.lsay img{height:110px}}
+/* misc */
+.ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:22px;background:rgba(31,181,181,.12);flex:none}
+.card{display:flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:10px;padding:7px 8px;margin-bottom:6px;background:rgba(255,255,255,.03);font-size:12px;animation:fade .35s;min-width:0}
+.card .ic{width:30px;height:30px;font-size:16px}
+.card .p{margin-left:auto;font-weight:700;white-space:nowrap}
+.card .s{display:block;color:var(--mut);font-size:11px}
+.kpis{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.kpi{border:1px solid var(--line2);border-radius:12px;padding:8px 12px;background:rgba(255,255,255,.03)}
+.kpi b{display:block;font:800 20px Poppins}.kpi span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.row{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--line2);font-size:14px;min-width:0}
+.row .v{margin-left:auto;font-weight:700;text-align:right;white-space:nowrap}
+.src{display:block;font-size:11px;color:var(--mut);font-weight:400}
+.fld{display:block;margin-bottom:10px}
+.fld span{display:block;font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+.fld input,.fld select{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:10px;color:#fff;padding:9px 10px;font:500 14px 'Public Sans'}
+.fld input:focus{outline:none;border-color:var(--teal2)}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.seg{display:inline-flex;gap:4px;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:999px;padding:3px;flex-wrap:wrap}
+.seg button{background:none;border:0;color:var(--ink2);font:700 12px 'Public Sans';padding:6px 12px;border-radius:999px;cursor:pointer}
+.seg button.on{background:var(--teal);color:var(--navy)}
+.note{font-size:12px;color:var(--mut);margin-top:8px}
+.warnline{font-size:13px;color:var(--gold);margin-top:6px;min-height:18px}
+.big{font:800 34px Poppins;line-height:1.05}
+.phone{border:2px solid #2B3E6E;border-radius:30px;padding:10px;background:#050B1C;box-shadow:0 30px 50px -20px rgba(0,0,0,.7);max-width:340px;margin:0 auto;width:100%}
+.phone .scr{border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#132656,#0A1531);min-height:430px;display:flex;flex-direction:column}
+.beam{position:absolute;left:10%;right:10%;height:3px;background:var(--teal2);box-shadow:0 0 18px var(--teal2);top:20%;opacity:0;pointer-events:none}
+.scanning .beam{animation:beam 1.1s ease-in-out 2;opacity:1}
+@keyframes beam{0%{top:15%}50%{top:78%}100%{top:15%}}
+/* platform */
+.hub{position:relative;height:460px}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:50%;display:grid;place-items:center;text-align:center;border:1px solid var(--teal);background:radial-gradient(circle,rgba(31,181,181,.2),rgba(12,26,62,.9));box-shadow:0 0 60px rgba(31,181,181,.3)}
+.hub .core .mono{font-size:18px;color:var(--teal2)}
+.hub .core small{display:block;color:var(--mut);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.node{position:absolute;transform:translate(-50%,-50%);width:170px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(20,40,90,.9);cursor:pointer}
+.node b{font:700 15px Poppins;display:block}.node span{font-size:11px;color:var(--mut)}
+.node.on{border-color:var(--teal2);box-shadow:0 0 24px rgba(31,181,181,.4)}
+.node.me{border-color:var(--teal);background:rgba(31,181,181,.16)}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.say{margin-top:14px;min-height:48px;color:var(--ink2)}
+@media (max-width:700px){.hub{height:auto;display:flex;flex-direction:column;gap:8px}.hub .core,.node{position:static;transform:none;width:auto;height:auto;border-radius:14px;padding:12px}.hub svg{display:none}}
+/* chapter bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(8,17,39,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line2);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:8px}
+.chips{display:flex;gap:6px;flex:1;overflow-x:auto;min-width:0}
+.chip{flex:1;min-width:84px;background:none;border:0;color:var(--mut);cursor:pointer;text-align:left;padding:4px 2px;font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase}
+.chip i{display:block;height:3px;border-radius:3px;background:var(--line2);margin-top:5px;overflow:hidden}
+.chip i:after{content:"";display:block;height:100%;width:0;background:var(--teal);transition:width .4s}
+.chip.done i:after,.chip.on i:after{width:100%}.chip.on{color:#fff}
+.syn{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:6px;padding:4px 7px;white-space:nowrap}
+@media (max-width:600px){.syn{display:none}}
+.nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+/* intro */
+.hero{padding:7vh 0 2vh;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.02}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--ink2);max-width:58ch;margin:16px 0 10px}
+.hero .tl{font:600 15px Poppins;color:var(--teal2);margin:0 0 22px}
+.hero .me{max-height:440px;max-width:100%;width:auto;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(31,181,181,.3));animation:sway 5s ease-in-out infinite;transform-origin:50% 100%}
+.hero .steps{grid-column:1/-1}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero .me{max-height:260px}}
+@keyframes sway{50%{transform:rotate(-1deg) translateY(-2px)}}@keyframes talk{50%{transform:translateY(-4px) rotate(1deg)}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:34px}
+.step{border:1px solid var(--line2);border-radius:14px;padding:12px;background:rgba(255,255,255,.03);cursor:pointer}
+.step b{display:block;font:700 12px 'JetBrains Mono';color:var(--teal2)}
+.step span{font:600 14px Poppins}
+.soon{font:700 10px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(255,197,107,.5);border-radius:999px;padding:3px 8px}
+/* lotti with a bubble */
+.lt{display:flex;align-items:flex-end;gap:10px;min-width:0}
+.lt img{height:150px;width:auto;flex:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(31,181,181,.25));transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.lt img.talk{animation:talk .5s ease-in-out 4}
+.bub{position:relative;background:rgba(12,26,62,.92);border:1px solid var(--teal);border-radius:14px;padding:10px 12px;font-size:14px;margin-bottom:40px;min-width:0;box-shadow:0 0 22px rgba(31,181,181,.2)}
+.bub:before{content:"";position:absolute;left:-7px;bottom:14px;width:12px;height:12px;background:inherit;border-left:1px solid var(--teal);border-bottom:1px solid var(--teal);transform:rotate(45deg)}
+.bub b{display:block;color:var(--teal2);font:700 11px 'Public Sans';letter-spacing:.1em}
+@media (max-width:480px){.lt img{height:110px}.bub{margin-bottom:20px}}
+/* shared bits */
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.kpi{border:1px solid var(--line2);border-radius:12px;padding:8px 12px;background:rgba(255,255,255,.03);transition:border-color .3s}
+.kpi b{display:block;font:800 20px Poppins}.kpi span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.kpi.hot{border-color:var(--teal2);box-shadow:0 0 18px rgba(31,181,181,.3)}
+.ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:19px;background:rgba(31,181,181,.12);flex:none}
+.card{display:flex;align-items:center;gap:10px;border:1px solid var(--line2);border-radius:12px;padding:9px 10px;margin-bottom:8px;background:rgba(255,255,255,.03);font-size:13px;animation:fade .35s;min-width:0}
+.card .p{margin-left:auto;font-weight:700;white-space:nowrap}
+.card .s{display:block;color:var(--mut);font-size:12px}
+.card .grow{flex:1;min-width:0;overflow-wrap:anywhere}
+.card.sel{border-color:var(--teal2);background:rgba(31,181,181,.08)}
+.card.click{cursor:pointer}.card.click:hover{border-color:var(--teal)}
+.pill{display:inline-block;font:700 10px 'Public Sans';letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 8px;white-space:nowrap;background:rgba(255,255,255,.08);color:var(--ink2)}
+.pill.t{background:rgba(31,181,181,.16);color:var(--teal2)}.pill.g{background:rgba(95,208,143,.14);color:var(--ok)}
+.pill.o{background:rgba(255,197,107,.14);color:var(--gold)}.pill.r{background:rgba(255,90,110,.14);color:#FF8FA0}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select,textarea{font:500 14px 'Public Sans',Arial,sans-serif;color:var(--ink);background:rgba(8,17,39,.7);border:1px solid var(--line2);border-radius:10px;padding:9px 10px;max-width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal2)}
+input:disabled,select:disabled,textarea:disabled{opacity:.6}
+textarea{width:100%;min-height:110px;resize:vertical;line-height:1.45}
+label.f{display:block;font:700 11px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:10px 0 4px}
+.btn.sm{padding:7px 12px;font-size:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.grid3{grid-template-columns:1fr}}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th,.tbl td{padding:7px 6px;border-bottom:1px solid var(--line2);text-align:right;white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left;white-space:normal}
+.tbl th{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.tbl tr.tot td{font-weight:800;color:var(--teal2)}
+.tbl td.flash{animation:flash 1s}
+@keyframes flash{0%{background:rgba(31,181,181,.35)}100%{background:transparent}}
+.scrollx{overflow-x:auto}
+/* platform */
+.hub{position:relative;height:460px}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:50%;display:grid;place-items:center;text-align:center;border:1px solid var(--teal);background:radial-gradient(circle,rgba(31,181,181,.2),rgba(12,26,62,.9));box-shadow:0 0 60px rgba(31,181,181,.3)}
+.hub .core .mono{font-size:18px;color:var(--teal2)}
+.hub .core small{display:block;color:var(--mut);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.node{position:absolute;transform:translate(-50%,-50%);width:170px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(20,40,90,.9);cursor:pointer}
+.node b{font:700 15px Poppins;display:block}.node span{font-size:11px;color:var(--mut)}
+.node.on{border-color:var(--teal2);box-shadow:0 0 24px rgba(31,181,181,.4)}
+.node.me{border-color:var(--teal)}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.say{margin-top:14px;min-height:48px;color:var(--ink2)}
+@media (max-width:700px){.hub{height:auto;display:flex;flex-direction:column;gap:8px}.hub .core,.node{position:static;transform:none;width:auto;height:auto;border-radius:14px;padding:12px}.hub svg{display:none}}
+
+</style>
+<style>
+.soon{font:700 10px 'Public Sans',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#FFC56B;border:1px solid rgba(255,197,107,.45);background:rgba(255,197,107,.08);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.kick .soon{margin-left:8px;display:inline-block;vertical-align:1px}
+.topr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.allp{font:600 13px 'Public Sans',Arial,sans-serif;color:#5AD3D3;text-decoration:none;white-space:nowrap}
+.allp:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+ <div class="top">
+  <div class="brand"><svg viewBox="0 0 66 62" aria-hidden="true"><g fill="none" stroke="#5AD3D3" stroke-width="3" stroke-linecap="round"><path d="M33 58V30M33 30l-14-12M33 30l14-12M19 18l-8-8M19 18l2-11M47 18l8-8M47 18l-2-11M33 30V8"/></g><g fill="#1FB5B5"><circle cx="11" cy="10" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="33" cy="6" r="4"/><circle cx="45" cy="6" r="4"/><circle cx="55" cy="10" r="4"/></g></svg>LotMind Service</div>
+  <span class="topr"><a class="allp" href="/preview/" target="_top">← All previews</a><span class="tag">Product preview · made-up data</span></span>
+ </div>
+<!-- 1 -->
+ <section class="ch on" data-k="intro">
+  <div class="hero"><div>
+   <div class="kick">LotMind Service</div>
+   <h1>Every order problem, <em>one page.</em></h1>
+   <p>Lotti reads your buyer messages, finds the missing, damaged and never-arrived orders, drafts the answers and gives the small credits herself. You keep the last word on the big ones.</p>
+   <p class="tl">Problems solved before they’re problems.</p>
+   <div class="nav"><button class="btn go" data-go="1">Start the tour →</button></div>
+   </div>
+   <img class="me" src="../lotti.png" alt="Lotti, the LotMind AI">
+   <div class="steps" id="steps"></div>
+  </div>
+ </section>
+
+ <!-- 2 -->
+ <section class="ch" data-k="find">
+  <div class="kick">02 · Find</div>
+  <h2>Lotti reads the messages for you.</h2>
+  <p class="sub">She sweeps the last 30 days of buyer messages and says what kind of problem each one is. Questions go to sales, your own addresses are never treated as a buyer, and real problems land on the Service page.</p>
+  <div class="kpis" id="tiles"></div>
+  <div class="grid2">
+   <div class="panel"><div class="plab">Buyer messages · last 30 days</div><div class="ptitle">Inbox</div><div id="inbox"></div>
+    <div class="nav"><button class="btn go" id="sweep">🔎 Run the issue sweep</button></div></div>
+   <div class="panel"><div class="plab">Service page</div><div class="ptitle">Open issues</div><div id="found"><div class="note">Nothing here yet. Run the sweep.</div></div>
+    <div class="lt" style="margin-top:14px"><img src="../lotti.png" alt="Lotti"><div class="bub" id="b1"><b>LOTTI</b><span>Tap the sweep and I’ll read every message.</span></div></div></div>
+  </div>
+ </section>
+
+ <!-- 3 -->
+ <section class="ch" data-k="answer">
+  <div class="kick">03 · Answer</div>
+  <h2>Reply as Lotti, as you, or call.</h2>
+  <p class="sub">Pick an issue, ask Lotti to draft it, change anything you like and send it. You never type a status: it is worked out from the conversation.</p>
+  <div class="grid2">
+   <div class="panel"><div class="plab">Open issues</div><div class="ptitle">Pick one</div><div id="pick"></div></div>
+   <div class="panel"><div class="row" style="justify-content:space-between"><div><div class="plab" id="thead">Order</div><div class="ptitle" id="tkind">—</div></div><span class="pill t" id="tstat">—</span></div>
+    <div id="thread"></div>
+    <label class="f" for="draft">Your reply</label>
+    <textarea id="draft" placeholder="Type a reply, or ask Lotti to draft it"></textarea>
+    <div class="row" style="margin-top:10px"><button class="btn" id="askdraft">✨ Ask Lotti to draft it</button><button class="btn go" id="sendl">Send as Lotti</button><button class="btn" id="sendm">Send as me</button><button class="btn" id="call">📞 Call</button></div>
+    <div class="note" id="why">Status comes from who spoke last and what was said.</div></div>
+  </div>
+ </section>
+
+ <!-- 4 -->
+ <section class="ch" data-k="credit">
+  <div class="kick">04 · Credit</div>
+  <h2>Small credits from Lotti. Big ones from you.</h2>
+  <p class="sub">Lotti may give a store credit herself on a paid order from the last 60 days with missing or damaged pieces: at most $25 and 10% of what the buyer paid, one per order. Anything bigger waits for your OK. Credits are store gift cards.</p>
+  <div class="grid2">
+   <div class="panel"><div class="plab">Order #1047 · @binqueen · paid $180</div><div class="ptitle">1 merino sweater has a hole</div>
+    <div class="row" style="margin-bottom:10px"><span class="pill">Lotti’s limit: $18</span><span class="pill">10% of $180, under $25</span></div>
+    <div id="c1out"></div>
+    <button class="btn go" id="c1">Let Lotti handle it</button>
+    <div class="lt" style="margin-top:14px"><img src="../lotti.png" alt="Lotti"><div class="bub" id="b2"><b>LOTTI</b><span>Small and clear: I can give this one myself.</span></div></div></div>
+   <div class="panel"><div class="plab">Order #1052 · @rackrunner · paid $480</div><div class="ptitle">2 of 6 pairs of chelsea boots missing</div>
+    <div class="row" style="margin-bottom:10px"><span class="pill">$80 a pair</span><span class="pill o">Over Lotti’s limit</span></div>
+    <div id="c2out"><button class="btn" id="c2ask">Lotti: ask for a $160 credit</button></div>
+    <div id="okbox" hidden style="margin-top:12px;border-top:1px solid var(--line2);padding-top:12px">
+     <div class="plab">Waiting for your OK · owner</div>
+     <label class="f" for="amt">Credit amount</label><input id="amt" type="number" min="0" step="5" value="160" style="width:120px">
+     <div class="row" style="margin-top:10px"><button class="btn go" id="appr">Approve and send</button><button class="btn" id="mine">Respond myself</button><button class="btn" id="decl">Decline</button></div></div>
+    <div id="c2rec"></div></div>
+  </div>
+ </section>
+
+ <!-- 5 -->
+ <section class="ch" data-k="resolve">
+  <div class="kick">05 · Resolve</div>
+  <h2>Close it out, say how it ended.</h2>
+  <p class="sub">Mark each issue resolved with how it ended: store credit, refund, replacement, answered or no action. Reopen it if the buyer writes back. Open issues go to the team every weekday morning.</p>
+  <div class="kpis" id="tiles2"></div>
+  <div class="grid2">
+   <div class="panel"><div class="plab">All issues</div><div class="ptitle">Who has what</div><div id="all"></div></div>
+   <div class="panel"><div class="plab">Weekday morning · to the team</div><div class="ptitle">Morning rundown</div><div id="morning" class="card" style="display:block;font-size:14px;line-height:1.55"></div>
+    <div class="note">Open and handed-off issues also go into the weekly report.</div></div>
+  </div>
+ </section>
+
+ <!-- 6 -->
+ <section class="ch" data-k="platform">
+  <div class="kick">06 · One record</div>
+  <h2>Every app, one record.</h2>
+  <p class="sub">Service works off the same order every other app touches. Tap an app to see what it did with order #1052.</p>
+  <div class="panel"><div class="hub" id="hub"><svg id="lines" aria-hidden="true"></svg><div class="core"><div><small>One record</small><div class="mono">LM-L-004872</div><small>order #1052 · sold · shipped · made right</small></div></div></div>
+   <div class="say" id="say">Tap an app around the record.</div></div>
+  <div class="nav"><a class="btn go" href="https://lotmind.ai" target="_blank" rel="noopener">See LotMind Service on lotmind.ai →</a><button class="btn" data-go="0">Start over</button></div>
+ </section>
+</div>
+
+<div class="bar"><div class="in"><div class="chips" id="chips"></div><button class="btn" id="prev" aria-label="Back">←</button><button class="btn go" id="next">Next →</button><span class="syn">Made-up data</span></div></div>
+
+<script>
+(function(){
+var cur=0,secs=[].slice.call(document.querySelectorAll('.ch'));
+var chips=document.getElementById('chips'),steps=document.getElementById('steps');
+var $=function(id){return document.getElementById(id)};
+var money=function(n){return (n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US')};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function init(){
+ CH.forEach(function(n,i){var b=document.createElement('button');b.className='chip';b.innerHTML='0'+(i+1)+' '+n+'<i></i>';b.onclick=function(){show(i)};chips.appendChild(b);
+  if(i){var s=document.createElement('div');s.className='step';s.innerHTML='<b>0'+(i+1)+'</b><span>'+n+'</span>';s.onclick=function(){show(i)};steps.appendChild(s)}});
+ $('prev').onclick=function(){show(cur-1)};
+ $('next').onclick=function(){show(cur===CH.length-1?0:cur+1)};
+ [].forEach.call(document.querySelectorAll('[data-go]'),function(b){b.onclick=function(){show(+b.dataset.go)}});
+ document.addEventListener('keydown',function(e){var t=e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+ window.addEventListener('resize',function(){if(CH[cur]==='Platform')drawHub()});
+ var start=CH.map(function(c){return c.toLowerCase().replace(/ /g,'-')}).indexOf(String(location.hash).slice(1));show(start>0?start:0);
+}
+function show(i){cur=Math.max(0,Math.min(CH.length-1,i));secs.forEach(function(s,j){s.classList.toggle('on',j===cur)});
+ [].forEach.call(chips.children,function(c,j){c.classList.toggle('on',j===cur);c.classList.toggle('done',j<cur)});
+ $('prev').disabled=cur===0;$('next').textContent=cur===CH.length-1?'Start over ↺':'Next →';
+ window.scrollTo({top:0,behavior:'smooth'});if(CH[cur]==='Platform')drawHub();if(ON[CH[cur]])ON[CH[cur]]();
+ try{history.replaceState(null,'','#'+CH[cur].toLowerCase().replace(/ /g,'-'))}catch(e){}}
+/* Lotti talks: speak('bubbleId','text') */
+function speak(id,t){var b=$(id);if(!b)return;b.querySelector('span').textContent=t;var img=b.parentNode.querySelector('img');if(img){img.classList.remove('talk');void img.offsetWidth;img.classList.add('talk')}}
+function drawHub(){var h=$('hub');[].forEach.call(h.querySelectorAll('.node'),function(n){n.remove()});var svg=$('lines');svg.innerHTML='';
+ var W=h.clientWidth,H=h.clientHeight,cx=W/2,cy=H/2,rx=Math.min(W/2-100,380),ry=H/2-50;
+ APPS.forEach(function(a,i){var ang=-Math.PI/2+i*2*Math.PI/APPS.length,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  var n=document.createElement('div');n.className='node'+(a[0]===ME?' me':'');n.style.left=x+'px';n.style.top=y+'px';n.innerHTML='<b>'+a[0].replace('LotMind ','')+'</b><span>'+a[0]+'</span>';
+  n.onclick=function(){[].forEach.call(h.querySelectorAll('.node'),function(o){o.classList.remove('on')});n.classList.add('on');$('say').innerHTML='<b>'+a[0]+':</b> '+a[1]};h.appendChild(n);
+  var ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('x1',cx);ln.setAttribute('y1',cy);ln.setAttribute('x2',x);ln.setAttribute('y2',y);ln.setAttribute('stroke','rgba(90,211,211,.3)');ln.setAttribute('stroke-dasharray','4 6');svg.appendChild(ln)})}
+var CH=['Intro','Find','Answer','Credit','Resolve','Platform'],ON={},ME='LotMind Service';
+var MSGS=[
+ {h:'@rackrunner',o:'#1052',paid:480,ic:'🥾',t:'Got my order today but 2 pairs of the chelsea boots are missing. Box only had 4.',kind:'Missing or short pieces',tag:'r',who:'Lotti'},
+ {h:'@binqueen',o:'#1047',paid:180,ic:'🧶',t:'One of the merino sweaters has a hole near the cuff.',kind:'Damaged or wrong item',tag:'r',who:'Lotti'},
+ {h:'@solekeeper',o:'',ic:'🏃',t:'Do you have the trail runners in a 12?',kind:'Question: sent to sales',tag:'',who:null},
+ {h:'@thriftatlas',o:'#1039',paid:260,ic:'📦',t:'Tracking says delivered but nothing on my porch.',kind:'Never arrived',tag:'r',who:'Sam'},
+ {h:'ops@yourstore.com',o:'',ic:'🏷️',t:'Auto-notice: 12 shipping labels printed.',kind:'Our own address: not a buyer',tag:'',who:null},
+ {h:'@denimhound',o:'#1031',paid:220,ic:'👖',t:'I was charged twice for the denim lot.',kind:'Refund or billing',tag:'r',who:'Priya'}];
+var DRAFT={'Missing or short pieces':'Hi @rackrunner, I’m so sorry your box was short two pairs of the chelsea boots on order #1052. I’ve flagged it for the team to make right. Could you send a photo of the packing slip and the box label so we can check it fast?',
+ 'Damaged or wrong item':'Hi @binqueen, I’m sorry one of the merino sweaters arrived with a hole. Could you send a quick photo of the damage? Once we see it, we’ll make it right.',
+ 'Never arrived':'Hi @thriftatlas, tracking shows order #1039 delivered on Tuesday at 2:14 PM. Could you check with neighbours or your mail room? I’ve asked the team to open a claim with the carrier meanwhile.',
+ 'Refund or billing':'Hi @denimhound, I’m sorry about the double charge on order #1031. I’ve passed it to the team to look at the payment today, and you’ll hear back from a person.'};
+var REPLY={'Missing or short pieces':'Here’s the slip. Only 4 pairs in the box.','Damaged or wrong item':'Photo attached, hole is on the left cuff.','Never arrived':'Neighbours don’t have it either.','Refund or billing':'Thanks. Two charges of $220 on my card.'};
+var ISS=[],swept=false,paidOut=0,sel=0;
+function makeIssues(){if(swept)return;swept=true;ISS=MSGS.filter(function(m){return m.tag}).map(function(m){return {m:m,thread:[{f:'buyer',t:m.t}],pending:false,resolved:null,credit:0,who:m.who}})}
+function status(x){if(x.resolved)return 'Resolved';if(x.pending)return 'Waiting for your OK';return x.thread[x.thread.length-1].f==='buyer'?'Waiting on us':'Waiting on the buyer'}
+function stPill(s){return '<span class="pill '+({'Resolved':'g','Waiting for your OK':'o','Waiting on us':'r'}[s]||'t')+'">'+s+'</span>'}
+function tiles(id){var c={o:0,ok:0,us:0,buy:0,res:0};ISS.forEach(function(x){var s=status(x);if(s==='Resolved')c.res++;else{c.o++;if(s==='Waiting for your OK')c.ok++;else if(s==='Waiting on us')c.us++;else c.buy++}});
+ var T=[['Open',c.o],['Waiting for your OK',c.ok],['Waiting on us',c.us],['Waiting on the buyer',c.buy],['Resolved',c.res],['Paid out',money(paidOut)]];
+ var el=$(id),old=el.dataset.v?JSON.parse(el.dataset.v):[];el.innerHTML=T.map(function(t,i){return '<div class="kpi'+(old[i]!==undefined&&old[i]!==t[1]?' hot':'')+'"><span>'+t[0]+'</span><b>'+t[1]+'</b></div>'}).join('');el.dataset.v=JSON.stringify(T.map(function(t){return t[1]}))}
+function refresh(){tiles('tiles');tiles('tiles2')}
+/* 02 find */
+function drawInbox(){$('inbox').innerHTML=MSGS.map(function(m,i){return '<div class="card" id="m'+i+'"><span class="ic">'+m.ic+'</span><span class="grow"><b>'+esc(m.h)+'</b>'+(m.o?' · '+m.o:'')+'<span class="s">'+esc(m.t)+'</span><span class="lab" hidden></span></span></div>'}).join('')}
+drawInbox();refresh();
+function drawFound(){if(!swept)return;$('found').innerHTML=ISS.map(function(x){return '<div class="card"><span class="ic">'+x.m.ic+'</span><span class="grow"><b>'+x.m.kind+'</b><span class="s">'+esc(x.m.h)+' · order '+x.m.o+(x.who?' · '+x.who+' has it':'')+'</span></span>'+stPill(status(x))+'</div>'}).join('')}
+$('sweep').onclick=function(){var b=this;b.disabled=true;speak('b1','Reading 6 messages from the last 30 days…');
+ MSGS.forEach(function(m,i){setTimeout(function(){var c=$('m'+i),l=c.querySelector('.lab');l.hidden=false;l.innerHTML=' <span class="pill '+(m.tag||'')+'">'+m.kind+'</span>';c.classList.add('sel');
+  if(i===MSGS.length-1){makeIssues();drawFound();refresh();speak('b1','I read the messages: 4 order problems, 1 sizing question for sales, and 1 from your own address that I skipped. Each one is on the Service page now.');b.textContent='Next: answer one →';b.disabled=false;b.onclick=function(){show(2)}}},400+i*450)})};
+/* 03 answer */
+function drawPick(){makeIssues();$('pick').innerHTML='';ISS.forEach(function(x,i){var d=document.createElement('div');d.className='card click'+(i===sel?' sel':'');d.innerHTML='<span class="ic">'+x.m.ic+'</span><span class="grow"><b>'+esc(x.m.h)+'</b> · '+x.m.o+'<span class="s">'+x.m.kind+'</span></span>'+stPill(status(x));d.onclick=function(){sel=i;$('draft').value='';drawPick()};$('pick').appendChild(d)});drawThread()}
+function drawThread(){var x=ISS[sel];$('thead').textContent='Order '+x.m.o+' · '+x.m.h+' · paid '+money(x.m.paid);$('tkind').textContent=x.m.kind;$('tstat').textContent=status(x);
+ $('thread').innerHTML=x.thread.map(function(p){var me=p.f!=='buyer';return '<div class="card" style="'+(me?'margin-left:24px;border-color:var(--line)':'margin-right:24px')+'"><span class="grow"><b style="color:'+(me?'var(--teal2)':'var(--ink)')+'">'+({buyer:x.m.h,lotti:'Lotti',me:'You',call:'Call'}[p.f])+'</b><span class="s" style="color:var(--ink2)">'+esc(p.t)+'</span></span></div>'}).join('')}
+$('askdraft').onclick=function(){var x=ISS[sel];$('draft').value=DRAFT[x.m.kind];$('why').textContent='Lotti’s draft never promises money. Change anything before you send.'};
+function send(f){var x=ISS[sel],t=$('draft').value.trim();if(!t){$('why').textContent='Type a reply or ask Lotti to draft it first.';return}
+ x.thread.push({f:f,t:t});$('draft').value='';drawPick();refresh();$('why').innerHTML='Last word was ours, so the status is now <b>Waiting on the buyer</b>.';
+ setTimeout(function(){if(x.thread[x.thread.length-1].f==='buyer')return;x.thread.push({f:'buyer',t:REPLY[x.m.kind]});drawPick();refresh();$('why').innerHTML=esc(x.m.h)+' wrote back, so it moved to <b>Waiting on us</b>. Nobody typed a status.'},2200)}
+$('sendl').onclick=function(){send('lotti')};$('sendm').onclick=function(){send('me')};
+$('call').onclick=function(){var x=ISS[sel];x.thread.push({f:'call',t:'Called '+x.m.h+' · 3 min · went over the order and next steps.'});drawPick();refresh();$('why').innerHTML='Call logged on the issue. Status: <b>'+status(x)+'</b>.'};
+ON.Answer=drawPick;
+/* 04 credit */
+function iss(o){makeIssues();return ISS.filter(function(x){return x.m.o===o})[0]}
+var code=function(){return '•••• '+Math.random().toString(36).slice(2,6).toUpperCase()};
+$('c1').onclick=function(){var x=iss('#1047');if(x.credit)return;x.credit=18;paidOut+=18;x.thread.push({f:'lotti',t:'I’ve put an $18 store credit on your account for the damaged sweater. Sorry again!'});this.disabled=true;this.textContent='Credit given';
+ $('c1out').innerHTML='<div class="card"><span class="ic">🎁</span><span class="grow"><b>$18 store gift card</b><span class="s">On @binqueen’s account · code '+code()+' · asked by Lotti: 1 of 5 sweaters damaged, order #1047</span></span><span class="pill g">Given</span></div>';
+ speak('b2','Paid order, 12 days old, one damaged piece, first credit on this order. 10% of $180 is $18, under my $25 cap. Done.');refresh()};
+$('c2ask').onclick=function(){var x=iss('#1052');x.pending=true;x.who='Owner';this.remove();$('okbox').hidden=false;
+ $('c2out').innerHTML='<div class="card"><span class="ic">✋</span><span class="grow"><b>Lotti asked for $160</b><span class="s">Why: 2 of 6 pairs missing, packing slip photo on file. Over her $25 limit, so it waits for you.</span></span><span class="pill o">Needs your OK</span></div>';refresh()};
+function closeOk(txt,pill){var x=iss('#1052');x.pending=false;$('okbox').hidden=true;$('c2rec').innerHTML='<div class="card"><span class="ic">🧾</span><span class="grow">'+txt+'</span>'+pill+'</div>';refresh()}
+$('appr').onclick=function(){var a=Math.max(0,Math.round(+$('amt').value||0)),x=iss('#1052');x.credit=a;paidOut+=a;x.thread.push({f:'me',t:'We’ve put a '+money(a)+' store credit on your account for the missing boots. Thanks for your patience.'});
+ closeOk('<b>'+money(a)+' store gift card sent</b><span class="s">Asked by Lotti · approved by the owner'+(a!==160?' (changed from $160)':'')+' · code '+code()+'</span>','<span class="pill g">Approved</span>')};
+$('mine').onclick=function(){closeOk('<b>Back to you to answer</b><span class="s">No credit given. The issue stays waiting on us until you reply.</span>','<span class="pill t">Yours</span>')};
+$('decl').onclick=function(){closeOk('<b>Credit declined</b><span class="s">Recorded with who asked and why. Reply to the buyer from the Answer step.</span>','<span class="pill r">Declined</span>')};
+ON.Credit=function(){makeIssues();refresh()};
+/* 05 resolve */
+var OUT=['Store credit','Refund','Replacement','Answered','No action'];
+function drawAll(){makeIssues();var el=$('all');el.innerHTML='';ISS.forEach(function(x){var d=document.createElement('div');d.className='card';d.style.flexWrap='wrap';var s=status(x);
+ d.innerHTML='<span class="ic">'+x.m.ic+'</span><span class="grow"><b>'+esc(x.m.h)+'</b> · '+x.m.o+'<span class="s">'+x.m.kind+' · '+(x.who||'Lotti')+' has it'+(x.resolved?' · ended: '+x.resolved:'')+'</span></span>'+stPill(s);
+ var r=document.createElement('div');r.className='row';r.style.width='100%';
+ if(x.resolved){var b=document.createElement('button');b.className='btn sm';b.textContent='Reopen';b.onclick=function(){x.resolved=null;drawAll()};r.appendChild(b)}
+ else{var se=document.createElement('select');se.setAttribute('aria-label','How it ended');OUT.forEach(function(o){var op=document.createElement('option');op.textContent=o;se.appendChild(op)});se.value=x.credit?'Store credit':x.m.kind==='Refund or billing'?'Refund':'Answered';
+  var b2=document.createElement('button');b2.className='btn go sm';b2.textContent='Mark resolved';b2.disabled=x.pending;b2.title=x.pending?'Waiting for your OK first':'';b2.onclick=function(){x.resolved=se.value;drawAll()};r.appendChild(se);r.appendChild(b2)}
+ d.appendChild(r);el.appendChild(d)});refresh();drawMorning()}
+function drawMorning(){var open=ISS.filter(function(x){return !x.resolved});
+ $('morning').innerHTML='<b style="color:var(--teal2)">Good morning, team.</b><br>'+(open.length?open.length+' issue'+(open.length>1?'s':'')+' open:<br>'+open.map(function(x){return '· '+x.m.o+' '+x.m.kind.toLowerCase()+', '+status(x).toLowerCase()+' ('+(x.who||'Lotti')+')'}).join('<br>'):'Nothing open. Every issue is resolved.')+'<br>Store credit paid out this week: '+money(paidOut)+'.'}
+ON.Resolve=drawAll;
+/* 06 platform */
+var APPS=[['LotMind Store','Order #1052 and @rackrunner’s account live here; a return asked for on the store lands on the Service page too.'],['LotMind Live','The boots sold on Thursday’s show. The issue links back to that lot.'],['LotMind Ship','Tracking and the packed count for #1052 sat next to the complaint.'],['LotMind Service','Lotti found the problem, drafted the reply and asked for the credit; you approved it.'],['LotMind Sales','The trail-runner size question went to sales, not service.'],['LotMind Books','The double charge refund on #1031 posted to the books by itself.']];
+init();
+})();
+</script>
+
+</body>
+</html>

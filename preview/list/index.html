@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (Google Analytics, lotmind.ai property) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXP93TDT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="description" content="One camera, three modes. Speed shoots piece after piece without waiting. One of one is for the special piece. Tag tells you what something sells for before you buy it.">
+<link rel="canonical" href="https://lotmind.ai/preview/list/">
+<meta property="og:title" content="LotMind List Preview | LotMind">
+<meta property="og:description" content="One camera, three modes. Speed shoots piece after piece without waiting. One of one is for the special piece. Tag tells you what something sells for before you buy it.">
+<meta property="og:url" content="https://lotmind.ai/preview/list/">
+<meta property="og:image" content="https://lotmind.ai/preview/lotti.png">
+<title>LotMind List Preview | LotMind</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{--bg:#081127;--navy:#0C1A3E;--card:#14285A;--card2:#0F2150;--line:rgba(90,211,211,.18);--line2:rgba(255,255,255,.10);--teal:#1FB5B5;--teal2:#5AD3D3;--ink:#FFFFFF;--ink2:#C9D6E8;--mut:#93A3BD;--ok:#5FD08F;--red:#FF5A6E;--gold:#FFC56B;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:radial-gradient(1200px 700px at 80% -10%,rgba(31,181,181,.14),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(20,40,90,.9),transparent 60%),var(--bg);color:var(--ink);font:400 15px/1.5 'Public Sans',Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+h1,h2,h3{font-family:Poppins,Arial,sans-serif;margin:0;text-wrap:balance;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 110px}
+.top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px Poppins,Arial,sans-serif;flex-wrap:wrap}
+.brand svg{width:34px;height:32px;filter:drop-shadow(0 0 10px rgba(31,181,181,.5))}
+.tag{font:600 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:999px;padding:5px 10px}
+.kick{font:700 12px 'Public Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin:28px 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ch h2{font-size:clamp(26px,4vw,40px);line-height:1.1}
+.sub{color:var(--ink2);margin:8px 0 22px;max-width:62ch}
+.ch{display:none;animation:fade .45s ease}.ch.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel{background:linear-gradient(170deg,rgba(20,40,90,.85),rgba(12,26,62,.85));border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);min-width:0}
+.plab{font:700 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.ptitle{font:700 18px Poppins;margin:2px 0 12px}
+.btn{font:700 14px 'Public Sans';border-radius:999px;padding:11px 18px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn.go{background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--navy);border-color:transparent;box-shadow:0 8px 20px -8px rgba(31,181,181,.7)}
+.btn.warn{background:linear-gradient(180deg,#FF7A88,var(--red));color:#fff;border-color:transparent}
+.btn.sm{padding:7px 12px;font-size:12px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.mono{font-family:'JetBrains Mono',monospace}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media (max-width:820px){.grid2{grid-template-columns:1fr}}
+/* intro */
+.hero{padding:7vh 0 2vh;text-align:left;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.02}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--ink2);max-width:58ch;margin:16px 0 26px}
+.hero .tl{font:700 15px Poppins;color:var(--teal2);margin:-10px 0 22px}
+.hero .me{max-height:440px;max-width:100%;width:auto;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(31,181,181,.3));animation:sway 5s ease-in-out infinite}
+.hero .steps{grid-column:1/-1}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero .me{max-height:260px}}
+@keyframes sway{50%{transform:rotate(-1deg) translateY(-2px)}}
+@keyframes talk{50%{transform:translateY(-4px) rotate(1deg)}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:34px}
+.step{border:1px solid var(--line2);border-radius:14px;padding:12px;background:rgba(255,255,255,.03);cursor:pointer}
+.step b{display:block;font:700 12px 'JetBrains Mono';color:var(--teal2)}
+.step span{font:600 14px Poppins}
+/* pills */
+.pill{display:inline-block;font:700 10px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:3px 8px;vertical-align:middle}
+.pill.new{background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--navy)}
+.pill.ok{background:rgba(95,208,143,.14);color:var(--ok)}
+.pill.bad{background:rgba(255,90,110,.14);color:#FF8FA0}
+.pill.mid{background:rgba(255,197,107,.14);color:var(--gold)}
+.pill.dim{background:rgba(255,255,255,.07);color:var(--mut)}
+/* Lotti talking */
+.lsay{display:flex;align-items:flex-end;gap:10px;margin-top:14px}
+.lsay img{height:150px;width:auto;flex:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(31,181,181,.25));transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.lsay img.talk{animation:talk .5s ease-in-out 4}
+.bubble{position:relative;flex:1;min-width:0;background:rgba(12,26,62,.92);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:14px;margin-bottom:24px;box-shadow:0 0 22px rgba(31,181,181,.12)}
+.bubble b.w{display:block;color:var(--teal2);font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:480px){.lsay img{height:110px}}
+/* misc */
+.ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:22px;background:rgba(31,181,181,.12);flex:none}
+.card{display:flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:10px;padding:7px 8px;margin-bottom:6px;background:rgba(255,255,255,.03);font-size:12px;animation:fade .35s;min-width:0}
+.card .ic{width:30px;height:30px;font-size:16px}
+.card .p{margin-left:auto;font-weight:700;white-space:nowrap}
+.card .s{display:block;color:var(--mut);font-size:11px}
+.kpis{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.kpi{border:1px solid var(--line2);border-radius:12px;padding:8px 12px;background:rgba(255,255,255,.03)}
+.kpi b{display:block;font:800 20px Poppins}.kpi span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.row{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--line2);font-size:14px;min-width:0}
+.row .v{margin-left:auto;font-weight:700;text-align:right;white-space:nowrap}
+.src{display:block;font-size:11px;color:var(--mut);font-weight:400;white-space:normal}
+.fld{display:block;margin-bottom:10px}
+.fld span{display:block;font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+.fld input,.fld select{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:10px;color:#fff;padding:9px 10px;font:500 14px 'Public Sans'}
+.fld select option{background:#0C1A3E}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--teal2)}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.seg{display:inline-flex;gap:4px;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:999px;padding:3px;flex-wrap:wrap}
+.seg button{background:none;border:0;color:var(--ink2);font:700 12px 'Public Sans';padding:6px 12px;border-radius:999px;cursor:pointer}
+.seg button.on{background:var(--teal);color:var(--navy)}
+.note{font-size:12px;color:var(--mut);margin-top:8px}
+.warnline{font-size:13px;color:var(--gold);margin-top:6px;min-height:18px}
+.big{font:800 34px Poppins;line-height:1.05}
+.phone{border:2px solid #2B3E6E;border-radius:30px;padding:10px;background:#050B1C;box-shadow:0 30px 50px -20px rgba(0,0,0,.7);max-width:340px;margin:0 auto;width:100%}
+.phone .scr{border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#132656,#0A1531);min-height:430px;display:flex;flex-direction:column}
+.beam{position:absolute;left:10%;right:10%;height:3px;background:var(--teal2);box-shadow:0 0 18px var(--teal2);top:20%;opacity:0;pointer-events:none;z-index:2}
+.scanning .beam{animation:beam 1.1s ease-in-out 2;opacity:1}
+@keyframes beam{0%{top:15%}50%{top:78%}100%{top:15%}}
+/* platform */
+.hub{position:relative;height:460px}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:50%;display:grid;place-items:center;text-align:center;border:1px solid var(--teal);background:radial-gradient(circle,rgba(31,181,181,.2),rgba(12,26,62,.9));box-shadow:0 0 60px rgba(31,181,181,.3)}
+.hub .core .mono{font-size:18px;color:var(--teal2)}
+.hub .core small{display:block;color:var(--mut);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.node{position:absolute;transform:translate(-50%,-50%);width:170px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(20,40,90,.9);cursor:pointer}
+.node b{font:700 15px Poppins;display:block}.node span{font-size:11px;color:var(--mut)}
+.node.on{border-color:var(--teal2);box-shadow:0 0 24px rgba(31,181,181,.4)}
+.node.me{border-color:var(--teal);background:rgba(31,181,181,.18)}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.say{margin-top:14px;min-height:48px;color:var(--ink2)}
+@media (max-width:700px){.hub{height:auto;display:flex;flex-direction:column;gap:8px}.hub .core,.node{position:static;transform:none;width:auto;height:auto;border-radius:14px;padding:12px}.hub svg{display:none}}
+/* chapter bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(8,17,39,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line2);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:8px}
+.chips{display:flex;gap:6px;flex:1;overflow-x:auto;min-width:0}
+.chip{flex:1;min-width:84px;background:none;border:0;color:var(--mut);cursor:pointer;text-align:left;padding:4px 2px;font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase}
+.chip i{display:block;height:3px;border-radius:3px;background:var(--line2);margin-top:5px;overflow:hidden}
+.chip i:after{content:"";display:block;height:100%;width:0;background:var(--teal);transition:width .4s}
+.chip.done i:after,.chip.on i:after{width:100%}.chip.on{color:#fff}
+.syn{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:6px;padding:4px 7px;white-space:nowrap}
+@media (max-width:600px){.syn{display:none}}
+.nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+
+/* list */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line2);margin-bottom:14px;overflow-x:auto}
+.tabs span{font:700 12px 'Public Sans';padding:8px 12px;color:var(--mut);white-space:nowrap;border-bottom:2px solid transparent}
+.tabs span.on{color:#fff;border-color:var(--teal2)}
+.camgrid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:860px){.camgrid{grid-template-columns:1fr}}
+.modes{display:flex;gap:4px;justify-content:center;padding:8px}
+.modes button{background:rgba(255,255,255,.08);border:0;color:var(--ink2);font:700 12px 'Public Sans';padding:6px 10px;border-radius:999px;cursor:pointer}
+.modes button.on{background:var(--teal);color:var(--navy)}
+.vf{position:relative;height:250px;display:grid;place-items:center;background:radial-gradient(180px 130px at 50% 45%,rgba(255,255,255,.15),transparent 70%),#0A1531;overflow:hidden}
+.vf .it{font-size:96px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.5));transition:transform .3s}
+.vf .corner{position:absolute;width:24px;height:24px;border:3px solid var(--teal2)}
+.vf .c1{left:14px;top:14px;border-right:0;border-bottom:0}.vf .c2{right:14px;top:14px;border-left:0;border-bottom:0}.vf .c3{left:14px;bottom:14px;border-right:0;border-top:0}.vf .c4{right:14px;bottom:14px;border-left:0;border-top:0}
+.vf .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.vf .flash.on{animation:flash .35s}
+@keyframes flash{0%{opacity:.8}100%{opacity:0}}
+.vf .hud{position:absolute;left:10px;top:10px;font:700 11px 'Public Sans';background:rgba(12,26,62,.85);border-radius:8px;padding:3px 8px}
+.vf .sig{position:absolute;right:10px;top:10px;font:700 11px 'Public Sans';background:rgba(12,26,62,.85);border-radius:8px;padding:3px 8px}
+.ctl{display:flex;align-items:center;justify-content:space-around;padding:12px}
+.shut{width:64px;height:64px;border-radius:50%;border:4px solid #fff;background:var(--teal);cursor:pointer;box-shadow:0 0 0 4px rgba(31,181,181,.3)}
+.shut:active{transform:scale(.94)}
+.shut:disabled{opacity:.4}
+.dots{display:flex;gap:4px;justify-content:center;min-height:10px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--teal2)}
+.draft{border:1px solid var(--line2);border-radius:12px;padding:10px;margin-bottom:8px;background:rgba(255,255,255,.03);animation:fade .35s}
+.draft.ok{border-color:rgba(95,208,143,.5)}
+.draft .h{display:flex;gap:10px;align-items:center;min-width:0}
+.draft .tt{font:700 14px Poppins;line-height:1.2}
+.draft .pr{margin-left:auto;font:800 20px Poppins;white-space:nowrap}
+.draft .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.slots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:10px}
+.slot{border:1.5px dashed var(--line);border-radius:10px;min-height:62px;display:grid;place-items:center;text-align:center;font-size:10px;color:var(--mut);cursor:pointer;padding:4px}
+.slot .e{font-size:22px;display:block}
+.slot.in{border-style:solid;border-color:var(--teal);color:#fff;background:rgba(31,181,181,.1)}
+.slot.next{border-color:var(--teal2);color:#fff}
+.tagpick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px}
+.tagpick button{background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:10px;color:#fff;padding:8px 4px;font:600 11px 'Public Sans';cursor:pointer}
+.tagpick button .e{font-size:24px;display:block}
+.tagpick button.on{border-color:var(--teal2);background:rgba(31,181,181,.12)}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.res div{border:1px solid var(--line2);border-radius:12px;padding:10px;background:rgba(255,255,255,.03)}
+.res b{display:block;font:800 24px Poppins}
+.lane{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:700px){.lane{grid-template-columns:1fr}}
+.lotrow{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--line2);font-size:13px}
+.lotrow .p{font-weight:800;text-align:right;white-space:nowrap}
+.lotrow .p s{color:var(--mut);font-weight:400;margin-right:4px}
+</style>
+<style>
+.soon{font:700 10px 'Public Sans',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#FFC56B;border:1px solid rgba(255,197,107,.45);background:rgba(255,197,107,.08);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.kick .soon{margin-left:8px;display:inline-block;vertical-align:1px}
+.topr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.allp{font:600 13px 'Public Sans',Arial,sans-serif;color:#5AD3D3;text-decoration:none;white-space:nowrap}
+.allp:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+ <div class="top">
+  <div class="brand"><svg viewBox="0 0 66 62" aria-hidden="true"><g fill="none" stroke="#5AD3D3" stroke-width="3" stroke-linecap="round"><path d="M33 58V30M33 30l-14-12M33 30l14-12M19 18l-8-8M19 18l2-11M47 18l8-8M47 18l-2-11M33 30V8"/></g><g fill="#1FB5B5"><circle cx="11" cy="10" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="33" cy="6" r="4"/><circle cx="45" cy="6" r="4"/><circle cx="55" cy="10" r="4"/></g></svg>LotMind List</div>
+  <span class="topr"><a class="allp" href="/preview/" target="_top">← All previews</a><span class="tag">Product preview · made-up data</span></span>
+ </div>
+
+ <!-- 1 -->
+ <section class="ch on">
+  <div class="hero"><div>
+   <div class="kick">LotMind List</div>
+   <h1>Take a picture. <em>Lotti lists it.</em></h1>
+   <p>One camera, three modes. Speed shoots piece after piece without waiting. One of one is for the special piece. Tag tells you what something sells for before you buy it.</p>
+   <div class="tl">Snap it. Lotti lists it.</div>
+   <div class="nav"><button class="btn go" data-go="1">Start the tour →</button></div>
+   </div>
+   <img class="me" src="../lotti.png" alt="Lotti, the LotMind AI">
+   <div class="steps" id="steps"></div>
+  </div>
+ </section>
+
+ <!-- 2 -->
+ <section class="ch">
+  <div class="kick">02 · Speed<span class="soon">Coming soon</span></div>
+  <h2>Shoot piece after piece. Don’t wait.</h2>
+  <p class="sub">Tap the shutter, then Next item. Shots queue on the phone and send in the background, even with no signal. Lotti writes each draft and price; you nudge it and publish with one tap.</p>
+  <div class="tabs"><span>All lots</span><span>What’s hot</span><span>Auctions and shows</span><span class="on">📷 Camera</span></div>
+  <div class="camgrid">
+   <div class="phone"><div class="scr">
+    <div class="modes" data-modes></div>
+    <div class="vf" id="vf2"><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span><span class="hud" id="hud2">Piece 1</span><span class="sig" id="sig">📶 Signal</span><span class="it" id="it2">👟</span><div class="flash" id="fl2"></div></div>
+    <div class="dots" id="dots" style="margin-top:8px"></div>
+    <div class="ctl"><button class="btn sm" id="voice">🎙 Voice note</button><button class="shut" id="shut" aria-label="Shutter"></button><button class="btn sm" id="nexti">Next item →</button></div>
+    <div style="padding:0 12px 12px;display:flex;justify-content:center"><div class="seg" id="net"><button class="on" data-n="1">Signal</button><button data-n="0">No signal</button></div></div>
+   </div></div>
+   <div class="panel">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><div class="plab">Drafts</div><div class="ptitle" style="margin:0" id="dh">Nothing shot yet</div></div><button class="btn go" id="pub" disabled>Publish ready pieces</button></div>
+    <div class="note" id="qnote"></div>
+    <div id="drafts" style="margin-top:10px"></div>
+    <div class="lsay" id="say2"><img src="../lotti.png" alt="Lotti"><div class="bubble"><b class="w">Lotti</b><span class="t">Shoot the sneaker, then tap Next item. I’ll match the barcode and price it.</span></div></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- 3 -->
+ <section class="ch">
+  <div class="kick">03 · One of one<span class="soon">Coming soon</span></div>
+  <h2>The special piece gets the full shoot.</h2>
+  <p class="sub">Tap each photo slot: front, back, tag, care label and each flaw. The tag fills in brand, size, style code, UPC and MSRP. Then find comps from your own sold pieces for a price.</p>
+  <div class="tabs"><span>All lots</span><span>What’s hot</span><span>Auctions and shows</span><span class="on">📷 Camera</span></div>
+  <div class="camgrid">
+   <div class="phone"><div class="scr">
+    <div class="modes" data-modes></div>
+    <div class="vf"><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span><span class="hud" id="hud3">Front</span><span class="it" id="it3">🧥</span><div class="flash" id="fl3"></div></div>
+    <div class="slots" id="slots"></div>
+   </div></div>
+   <div class="panel">
+    <div class="plab">One of one · draft</div><div class="ptitle">Camel wool-cashmere overcoat</div>
+    <div class="f2"><label class="fld"><span>Brand</span><input id="o-brand" readonly placeholder="from the tag"></label><label class="fld"><span>Size</span><input id="o-size" readonly placeholder="from the tag"></label></div>
+    <div class="f2"><label class="fld"><span>Style code</span><input id="o-style" readonly placeholder="from the tag"></label><label class="fld"><span>UPC</span><input id="o-upc" readonly placeholder="from the tag"></label></div>
+    <div class="f2"><label class="fld"><span>MSRP</span><input id="o-msrp" readonly placeholder="from the tag"></label><label class="fld"><span>Flaws</span><input id="o-flaw" readonly placeholder="from the flaw photos"></label></div>
+    <div class="nav" style="margin-top:4px"><button class="btn" id="comps" disabled>🔎 Find comps</button></div>
+    <div id="complist"></div>
+    <div class="f2" style="margin-top:10px"><label class="fld"><span>Price ($)</span><input id="o-price" type="number" step="5" placeholder="after comps"></label><div class="fld"><span>Margin floor</span><div style="padding:9px 0;font-weight:700">$110</div></div></div>
+    <div class="warnline" id="owarn"></div>
+    <div class="lsay" id="say3"><img src="../lotti.png" alt="Lotti"><div class="bubble"><b class="w">Lotti</b><span class="t">Start with the front. When you shoot the tag, I’ll read it.</span></div></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- 4 -->
+ <section class="ch">
+  <div class="kick">04 · Tag<span class="soon">Coming soon</span></div>
+  <h2>What does it sell for? Ask the tag.</h2>
+  <p class="sub">Pick a tag or shoe box and scan it. Lotti says what it sells for, how fast, what you net after fees and the most to pay. Nothing is saved.</p>
+  <div class="tabs"><span>All lots</span><span>What’s hot</span><span>Auctions and shows</span><span class="on">📷 Camera</span></div>
+  <div class="camgrid">
+   <div class="phone"><div class="scr">
+    <div class="modes" data-modes></div>
+    <div class="vf" id="vf4"><div class="beam"></div><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span><span class="it" id="it4">📦</span></div>
+    <div class="tagpick" id="tagpick"></div>
+    <div style="padding:0 12px 14px;display:flex;justify-content:center"><button class="btn go" id="scan">📷 Scan the tag</button></div>
+   </div></div>
+   <div class="panel">
+    <div class="plab">Tag result · not saved</div><div class="ptitle" id="tname">Pick a tag and scan it</div>
+    <div class="res"><div><span class="plab">Sells for</span><b id="r-sell">—</b></div><div><span class="plab">Sell-through</span><b id="r-st">—</b></div><div><span class="plab">Net after fees</span><b id="r-net">—</b></div><div><span class="plab">Most to pay</span><b id="r-most" style="color:var(--teal2)">—</b></div></div>
+    <div class="row" style="margin-top:8px"><span>MSRP</span><span class="v" id="r-msrp">—</span></div>
+    <div class="note" id="r-src"></div>
+    <div class="lsay" id="say4"><img src="../lotti.png" alt="Lotti"><div class="bubble"><b class="w">Lotti</b><span class="t">Point me at a tag. I’ll tell you if it’s worth buying.</span></div></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- 5 -->
+ <section class="ch">
+  <div class="kick">05 · The List page</div>
+  <h2>Watch it sell. Fix what’s slow.</h2>
+  <p class="sub">Every lot for sale in one place, what’s hot and what’s not, and Lotti’s ideas for the slow ones. Her plan never goes below the floor.</p>
+  <div class="tabs"><span class="on">All lots</span><span>What’s hot</span><span>Auctions and shows</span><span>📷 Camera</span></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px"><div class="seg" id="filt"><button class="on" data-f="all">All</button><button data-f="foot">Footwear</button><button data-f="denim">Denim</button><button data-f="outer">Outerwear</button></div></div>
+  <div class="lane">
+   <div class="panel"><div class="plab">What’s hot</div><div class="ptitle">Selling fast</div><div id="hot"></div></div>
+   <div class="panel"><div class="plab">What’s not</div><div class="ptitle">Slow lots and Lotti’s ideas</div><div id="slow"></div>
+    <div class="nav"><button class="btn go" id="apply">✨ Apply her latest plan</button></div></div>
+  </div>
+  <div class="panel" style="margin-top:18px">
+   <div class="plab">Pitch a brand</div><div class="ptitle">Have Lotti pitch a brand’s lots to buyers who fit</div>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><div class="seg" id="brands"><button class="on">Ridgeway</button><button>Northline</button><button>Harbor &amp; Pine</button></div><button class="btn" id="pitch">💬 Pitch it</button></div>
+   <div class="lsay" id="say5"><img src="../lotti.png" alt="Lotti"><div class="bubble"><b class="w">Lotti</b><span class="t">Pick a brand and I’ll find the buyers who bought it before.</span></div></div>
+  </div>
+ </section>
+
+ <!-- 6 -->
+ <section class="ch">
+  <div class="kick">06 · One record</div>
+  <h2>Listed once. Sold anywhere.</h2>
+  <p class="sub">Publishing makes one lot, so a sale on any channel takes it off the others. Tap an app to see what it did with this one.</p>
+  <div class="panel"><div class="hub" id="hub"><svg id="lines" aria-hidden="true"></svg><div class="core"><div><small>One lot</small><div class="mono">LM-L-004871</div><small>shot · listed · sold · shipped</small></div></div></div>
+   <div class="say" id="say">Tap an app around the record.</div></div>
+  <div class="nav"><a class="btn go" href="https://lotmind.ai" target="_blank" rel="noopener">See it on lotmind.ai →</a><button class="btn" data-go="0">Start over</button></div>
+ </section>
+</div>
+
+<div class="bar"><div class="in"><div class="chips" id="chips"></div><button class="btn" id="prev" aria-label="Back">←</button><button class="btn go" id="next">Next →</button><span class="syn">Made-up data</span></div></div>
+
+<script>
+(function(){
+var CH=['Intro','Speed','One of one','Tag','List page','One record'],HOOK={};
+var APPS=[['LotMind Break','Made the lot from the pallet and sent it on as a draft.'],['LotMind List','Lotti wrote the title and price from the photos; one tap published it.',1],['LotMind Store','Listed on your own store at a fixed price.'],['LotMind Live','Ready for Thursday’s show; a sale there takes it off the store.'],['LotMind Flex Bins','It waits in bin B-14 until it sells.'],['LotMind Ship','Label printed and tracking sent to the buyer.'],['LotMind Books','Sale, cost and fees posted the moment it sold.']];
+var cur=0,secs=[].slice.call(document.querySelectorAll('.ch'));
+var chips=document.getElementById('chips'),steps=document.getElementById('steps');
+var $=function(id){return document.getElementById(id)};
+var money=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+CH.forEach(function(n,i){var b=document.createElement('button');b.className='chip';b.innerHTML='0'+(i+1)+' '+n+'<i></i>';b.onclick=function(){show(i)};chips.appendChild(b);
+ if(i){var s=document.createElement('div');s.className='step';s.innerHTML='<b>0'+(i+1)+'</b><span>'+n+'</span>';s.onclick=function(){show(i)};steps.appendChild(s)}});
+function show(i){cur=Math.max(0,Math.min(CH.length-1,i));secs.forEach(function(s,j){s.classList.toggle('on',j===cur)});
+ [].forEach.call(chips.children,function(c,j){c.classList.toggle('on',j===cur);c.classList.toggle('done',j<cur)});
+ $('prev').disabled=cur===0;$('next').textContent=cur===CH.length-1?'Start over ↺':'Next →';
+ window.scrollTo({top:0,behavior:'smooth'});if(cur===CH.length-1)drawHub();if(HOOK[CH[cur]])HOOK[CH[cur]]();
+ try{history.replaceState(null,'','#'+CH[cur].toLowerCase().replace(/[^a-z0-9]+/g,'-'))}catch(e){}}
+$('prev').onclick=function(){show(cur-1)};
+$('next').onclick=function(){show(cur===CH.length-1?0:cur+1)};
+[].forEach.call(document.querySelectorAll('[data-go]'),function(b){b.onclick=function(){show(+b.dataset.go)}});
+document.addEventListener('keydown',function(e){var t=e.target.tagName;if(t==='INPUT'||t==='SELECT'||t==='TEXTAREA')return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+/* Lotti says something in a bubble: talk(id, text) where id is the .lsay block */
+function talk(id,t){var b=$(id);if(!b)return;var im=b.querySelector('img'),tx=b.querySelector('.t');tx.innerHTML=t;if(im){im.classList.remove('talk');void im.offsetWidth;im.classList.add('talk')}}
+/* the last chapter: one record and the apps around it */
+function drawHub(){var h=$('hub');[].forEach.call(h.querySelectorAll('.node'),function(n){n.remove()});var svg=$('lines');svg.innerHTML='';
+ var W=h.clientWidth,H=h.clientHeight,cx=W/2,cy=H/2,rx=Math.min(W/2-100,380),ry=H/2-50;
+ APPS.forEach(function(a,i){var ang=-Math.PI/2+i*2*Math.PI/APPS.length,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  var n=document.createElement('div');n.className='node'+(a[2]?' me':'');n.style.left=x+'px';n.style.top=y+'px';n.innerHTML='<b>'+a[0].replace('LotMind ','')+'</b><span>'+a[0]+'</span>';
+  n.onclick=function(){[].forEach.call(h.querySelectorAll('.node'),function(o){o.classList.remove('on')});n.classList.add('on');$('say').innerHTML='<b>'+a[0]+':</b> '+a[1]};h.appendChild(n);
+  var ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('x1',cx);ln.setAttribute('y1',cy);ln.setAttribute('x2',x);ln.setAttribute('y2',y);ln.setAttribute('stroke','rgba(90,211,211,.3)');ln.setAttribute('stroke-dasharray','4 6');svg.appendChild(ln)})}
+window.addEventListener('resize',function(){if(cur===CH.length-1)drawHub()});
+function boot(){var h=String(location.hash).slice(1),start=CH.map(function(c){return c.toLowerCase().replace(/[^a-z0-9]+/g,'-')}).indexOf(h);show(start>0?start:0)}
+
+/* the one Camera tab with three mode pills */
+var MODES=[['Speed',1],['One of one',2],['Tag',3]];
+[].forEach.call(document.querySelectorAll('[data-modes]'),function(box){MODES.forEach(function(m){var b=document.createElement('button');b.textContent=m[0];b.dataset.ch=m[1];b.onclick=function(){show(m[1])};box.appendChild(b)})});
+function modePills(){[].forEach.call(document.querySelectorAll('[data-modes] button'),function(b){b.classList.toggle('on',+b.dataset.ch===cur)})}
+['Speed','One of one','Tag'].forEach(function(k){HOOK[k]=modePills});
+function flash(id){var f=$(id);f.classList.remove('on');void f.offsetWidth;f.classList.add('on')}
+/* 02 speed */
+var PIECES=[{e:'👟',t:'Courtside canvas high-top, size 10',src:'Barcode match',ret:85,p:38},{e:'👖',t:'Northline selvedge jean, 32×32',src:'Barcode match',ret:128,p:52},{e:'🧥',t:'Harbor & Pine wool overcoat, M',src:'Lotti from the photo',ret:240,p:84},{e:'🧶',t:'Merino crew sweater, L',src:'Lotti from the photo',ret:90,p:34},{e:'🥾',t:'Ridgeway leather chelsea boot, 9',src:'Barcode match',ret:160,p:62}];
+var pi=0,shots=0,online=true,Q=[],voice='';
+function hud(){var p=PIECES[pi];$('it2').textContent=p?p.e:'✓';$('hud2').textContent=p?'Piece '+(pi+1):'All shot';$('dots').innerHTML=new Array(shots+1).join('<i></i>');$('shut').disabled=!p;$('nexti').disabled=!p||!shots;$('voice').disabled=!p}
+$('shut').onclick=function(){if(!PIECES[pi])return;shots++;flash('fl2');hud()};
+$('voice').onclick=function(){if(!PIECES[pi])return;voice=pi===0?'Small scuff on the left toe':'Measures 27 inches pit to pit';talk('say2','Voice note saved on this piece: “'+voice+'.”')};
+$('nexti').onclick=function(){if(!shots)return;var p=PIECES[pi];Q.push({p:p,shots:shots,state:online?'sending':'queued',price:p.p,ok:false,pub:false,note:voice});voice='';shots=0;pi++;hud();drawDrafts();if(online)send()};
+[].forEach.call($('net').children,function(b){b.onclick=function(){[].forEach.call($('net').children,function(o){o.classList.remove('on')});b.classList.add('on');online=b.dataset.n==='1';$('sig').textContent=online?'📶 Signal':'✕ No signal';
+ if(online){Q.forEach(function(q){if(q.state==='queued')q.state='sending'});drawDrafts();send()}else talk('say2','No signal? Keep shooting. Your shots wait on the phone and send the moment you’re back.')}});
+function send(){setTimeout(function(){var n=0;Q.forEach(function(q){if(q.state==='sending'){q.state='draft';n++}});if(n){drawDrafts();var last=Q[Q.length-1];
+ talk('say2',last.p.src==='Barcode match'?'I know that barcode: '+last.p.t+', retail '+money(last.p.ret)+'. Similar pieces sold here for about '+money(last.p.p)+'.':'No barcode on this one, so I wrote it from the photo: '+last.p.t+'. Priced at '+money(last.p.p)+' from a share of retail for its condition.')}},1100)}
+function drawDrafts(){var d=$('drafts');d.innerHTML='';var q=Q.filter(function(x){return x.state==='queued'}).length;
+ $('qnote').textContent=q?q+' piece'+(q>1?'s':'')+' waiting on the phone for signal.':'';
+ $('dh').textContent=Q.length?Q.length+' piece'+(Q.length>1?'s':'')+' shot':'Nothing shot yet';
+ Q.forEach(function(x,i){var c=document.createElement('div');c.className='draft'+(x.ok?' ok':'');
+  if(x.state!=='draft'){c.innerHTML='<div class="h"><span class="ic">'+x.p.e+'</span><div><div class="tt">Piece '+(i+1)+'</div><span class="src">'+x.shots+' photo'+(x.shots>1?'s':'')+' · '+(x.state==='queued'?'waiting for signal':'sending…')+'</span></div></div>';d.appendChild(c);return}
+  c.innerHTML='<div class="h"><span class="ic">'+x.p.e+'</span><div style="min-width:0"><div class="tt">'+x.p.t+'</div><span class="src">'+x.p.src+' · retail '+money(x.p.ret)+(x.note?' · “'+x.note+'”':'')+'</span></div><div class="pr">'+money(x.price)+'</div></div><div class="acts"></div>';
+  var a=c.querySelector('.acts');
+  if(x.pub){a.innerHTML='<span class="pill ok">Your store ✓</span><span class="pill ok">Shopify draft ✓</span><span class="pill ok">Whatnot file ✓</span>'}
+  else{[['-$5',-5],['+$5',5]].forEach(function(b){var e=document.createElement('button');e.className='btn sm';e.textContent=b[0];e.onclick=function(){x.price=Math.max(5,x.price+b[1]);x.ok=false;drawDrafts()};a.appendChild(e)});
+   var g=document.createElement('button');g.className='btn sm'+(x.ok?'':' go');g.textContent=x.ok?'✓ Ready':'Looks good';g.onclick=function(){x.ok=!x.ok;drawDrafts()};a.appendChild(g)}
+  d.appendChild(c)});
+ $('pub').disabled=!Q.some(function(x){return x.ok&&!x.pub})}
+$('pub').onclick=function(){var n=0;Q.forEach(function(x){if(x.ok&&!x.pub){x.pub=true;n++}});drawDrafts();
+ talk('say2','Published '+n+' piece'+(n>1?'s':'')+' with one tap: to your store, to Shopify as a draft for you to publish there, and into the Whatnot file. Each is one lot, so a sale anywhere takes it off the rest. A price you set, I never change.')};
+hud();
+/* 03 one of one */
+var SL=[['Front','🧥'],['Back','🧥'],['Tag','🏷️'],['Care label','🧺'],['Flaw','🔍']],got={};
+function drawSlots(){var s=$('slots');s.innerHTML='';var nx=SL.findIndex(function(x){return !got[x[0]]});
+ SL.forEach(function(x,i){var b=document.createElement('div');b.className='slot'+(got[x[0]]?' in':i===nx?' next':'');b.innerHTML='<span><span class="e">'+(got[x[0]]?x[1]:'＋')+'</span>'+x[0]+'</span>';b.onclick=function(){shoot3(x)};s.appendChild(b)});
+ $('hud3').textContent=nx<0?'All shot':SL[nx][0]}
+function shoot3(x){if(got[x[0]])return;got[x[0]]=1;flash('fl3');$('it3').textContent=x[1];drawSlots();
+ if(x[0]==='Tag'){$('o-brand').value='Harbor & Pine';$('o-size').value='M';$('o-style').value='HP-OC-2291';$('o-upc').value='084512339107';$('o-msrp').value='$420 · Tag MSRP';
+  talk('say3','I read the tag: Harbor & Pine, size M, style HP-OC-2291, UPC 084512339107. Tag MSRP $420.')}
+ else if(x[0]==='Flaw'){$('o-flaw').value='Small pull on the left cuff';talk('say3','Flaw noted from the photo: a small pull on the left cuff. It goes in the description.')}
+ else if(x[0]==='Care label'){talk('say3','Care label shot: 80% wool, 20% cashmere, dry clean.')}
+ else talk('say3',x[0]+' done. '+(got.Tag?'':'Shoot the tag next and I’ll fill in the details.'));
+ $('comps').disabled=!got.Tag}
+$('comps').onclick=function(){this.disabled=true;$('complist').innerHTML=['Harbor & Pine wool overcoat, M · sold 18 days ago · $175','Harbor & Pine car coat, L · sold 46 days ago · $150','Camel wool-blend overcoat, M · sold 71 days ago · $160'].map(function(t){return '<div class="card"><span class="ic">🧥</span><span>'+t+'</span></div>'}).join('');
+ $('o-price').value=165;checkFloor();talk('say3','From your own sold pieces: three close matches sold for $150–$175. With the cuff pull, I’d price it at $165.')};
+function checkFloor(){var v=+$('o-price').value||0;$('owarn').textContent=v&&v<110?'Under the $110 margin floor. A warning only; you can still save it.':''}
+$('o-price').oninput=checkFloor;
+drawSlots();
+/* 04 tag */
+var TAGS=[{e:'👟',n:'Shoe box',t:'Courtside Pro Low, size 10',sell:62,st:'78% in 90 days',fee:.13,msrp:'$110 · Tag MSRP',src:'Market sold prices: 14 sold in the last 90 days.'},
+ {e:'🧥',n:'Coat tag',t:'Harbor & Pine wool overcoat, M',sell:160,st:'54% in 90 days',fee:.13,msrp:'$420 · Tag MSRP',src:'Market sold prices: 6 sold in the last 90 days.'},
+ {e:'🥾',n:'Boot box',t:'Ridgeway chelsea boot, size 9',sell:70,st:'61% in 90 days',fee:.13,msrp:'$180 · Estimated MSRP',src:'Only 2 market sales in 90 days, so this uses your store’s own sales. No price on the box, so the MSRP is estimated.'}];
+var tsel=0;
+TAGS.forEach(function(t,i){var b=document.createElement('button');b.innerHTML='<span class="e">'+t.e+'</span>'+t.n;b.onclick=function(){tsel=i;[].forEach.call($('tagpick').children,function(o,j){o.classList.toggle('on',j===i)});$('it4').textContent=t.e};$('tagpick').appendChild(b)});
+$('tagpick').children[0].classList.add('on');$('it4').textContent=TAGS[0].e;
+$('scan').onclick=function(){var t=TAGS[tsel],v=$('vf4'),b=this;b.disabled=true;v.classList.remove('scanning');void v.offsetWidth;v.classList.add('scanning');talk('say4','Reading…');
+ setTimeout(function(){v.classList.remove('scanning');b.disabled=false;var net=Math.round(t.sell*(1-t.fee)-6),most=Math.round(net*.45/5)*5;
+  $('tname').textContent=t.t;$('r-sell').textContent=money(t.sell);$('r-st').textContent=t.st;$('r-net').textContent=money(net);$('r-most').textContent=money(most);$('r-msrp').textContent=t.msrp;$('r-src').textContent=t.src+' Net is after selling fees and shipping. Nothing was saved.';
+  talk('say4','That’s a '+t.t+'. It sells for about '+money(t.sell)+' and you’d net '+money(net)+'. Pay '+money(most)+' at most and it’s worth it.')},2200)};
+/* 05 list page */
+var LOTS=[{e:'🥾',n:'LM-L-004873',t:'Ridgeway chelsea boots, 6 prs',c:'foot',b:'Ridgeway',p:480,hot:'3 watchers · sold 2 like it this week'},{e:'👖',n:'LM-L-004871',t:'Northline selvedge jeans, 12 pcs',c:'denim',b:'Northline',p:380,hot:'sold out twice'},{e:'👟',n:'LM-L-004875',t:'Courtside high-tops, 10 prs',c:'foot',b:'Courtside',p:400,hot:'5 offers in 2 days'},
+ {e:'🧥',n:'LM-L-004874',t:'Harbor & Pine overcoats, 5 pcs',c:'outer',b:'Harbor & Pine',p:480,floor:400,idea:430,slow:'21 days · 0 sales'},{e:'🧥',n:'LM-L-004872',t:'Denim trucker jackets, 8 pcs',c:'denim',b:'Northline',p:340,floor:300,idea:310,slow:'18 days · 1 view a day'},{e:'🏃',n:'LM-L-004876',t:'Summit Run trail shoes, 8 prs',c:'foot',b:'Summit Run',p:290,floor:260,idea:240,slow:'25 days · 0 sales'}];
+var filt='all';
+[].forEach.call($('filt').children,function(b){b.onclick=function(){[].forEach.call($('filt').children,function(o){o.classList.remove('on')});b.classList.add('on');filt=b.dataset.f;drawList()}});
+function drawList(){var h=$('hot'),s=$('slow');h.innerHTML='';s.innerHTML='';
+ LOTS.filter(function(l){return filt==='all'||l.c===filt}).forEach(function(l){var r=document.createElement('div');r.className='lotrow';
+  if(!l.slow){r.innerHTML='<span>'+l.e+'</span><span><span class="mono" style="font-size:11px;color:var(--teal2)">'+l.n+'</span><br>'+l.t+'<span class="src">🔥 '+l.hot+'</span></span><span class="p">'+money(l.p)+'</span>';h.appendChild(r)}
+  else{var plan=Math.max(l.floor,l.idea);r.innerHTML='<span>'+l.e+'</span><span><span class="mono" style="font-size:11px;color:var(--teal2)">'+l.n+'</span><br>'+l.t+'<span class="src">'+l.slow+(l.applied?' · plan applied':' · Lotti: drop to '+money(plan)+(l.idea<l.floor?' (she wanted '+money(l.idea)+'; floor is '+money(l.floor)+')':', floor '+money(l.floor))+' and feature it in Thursday’s show')+'</span></span><span class="p">'+(l.old?'<s>'+money(l.old)+'</s>':'')+money(l.p)+'</span>';s.appendChild(r)}});
+ if(!h.children.length)h.innerHTML='<div class="note">Nothing hot in this filter.</div>';if(!s.children.length)s.innerHTML='<div class="note">Nothing slow in this filter.</div>'}
+$('apply').onclick=function(){LOTS.forEach(function(l){if(l.slow&&!l.applied){l.old=l.p;l.p=Math.max(l.floor,l.idea);l.applied=true}});drawList();this.disabled=true;
+ talk('say5','Plan applied to 3 slow lots. The trail shoes stopped at their $260 floor: my plan never goes below it.')};
+var brand='Ridgeway';[].forEach.call($('brands').children,function(b){b.onclick=function(){[].forEach.call($('brands').children,function(o){o.classList.remove('on')});b.classList.add('on');brand=b.textContent}});
+$('pitch').onclick=function(){var n={'Ridgeway':12,'Northline':19,'Harbor & Pine':8}[brand]||10,k=LOTS.filter(function(l){return l.b===brand}).length;
+ talk('say5','Pitching '+k+' '+brand+' lot'+(k>1?'s':'')+' to the '+n+' buyers who bought '+brand+' before, like @rackrunner and @solekeeper. Each gets the lots in their sizes.')};
+drawList();
+boot();
+})();
+</script>
+
+</body>
+</html>
