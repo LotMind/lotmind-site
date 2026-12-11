@@ -23,6 +23,39 @@ LotMind is for liquidators, wholesalers of pallets, bin stores and live sellers 
 - [LotMind Live](https://lotmind.ai/features/): for live sellers of single pieces.
 - [All LotMind apps](https://lotmind.ai/apps/): Live, Store, Sales, Buy, Break, List, Flex Bins, Labels, Ship, Service, Books, Marketing; each can be bought on its own.
 
+## App pages
+
+Each app has its own page with what it does, a clickable preview, how it works, its price and questions. Apps marked Coming soon are built but not switched on yet.
+
+- [LotMind OS](https://lotmind.ai/apps/os/): Take a picture. Lotti does the rest.
+- [LotMind Live](https://lotmind.ai/apps/live/): Live with Lotti.
+- [LotMind Store](https://lotmind.ai/apps/store/): Open all night. Lotti never closes.
+- [LotMind Sales](https://lotmind.ai/apps/sales/): Every buyer answered. Every deal chased.
+- [LotMind Buy](https://lotmind.ai/apps/buy/): Lotti knows what the load is worth before you bid.
+- [LotMind Vendor](https://lotmind.ai/apps/vendor/): Buy smarter. Lotti does the math.
+- [LotMind Ops](https://lotmind.ai/apps/ops/): The whole warehouse, minded.
+- [LotMind Break](https://lotmind.ai/apps/break/): One pallet in. A hundred listings out.
+- [LotMind List](https://lotmind.ai/apps/list/): Snap it. Lotti lists it.
+- [LotMind Flex Bins](https://lotmind.ai/apps/flex-bins/): Lotti knows where everything is.
+- [LotMind Labels](https://lotmind.ai/apps/labels/): Stick it and forget it.
+- [LotMind Ship](https://lotmind.ai/apps/ship/): Packed, labeled, out the door.
+- [LotMind Service](https://lotmind.ai/apps/service/): Problems solved before they’re problems.
+- [LotMind Books](https://lotmind.ai/apps/books/): Books that keep themselves.
+- [LotMind Marketing](https://lotmind.ai/apps/studio/): Lotti makes the noise.
+- [Alibi](https://lotmind.ai/apps/alibi/): Let Lotti be your alibi. (coming soon)
+- [LotMind Chat for Shopify](https://lotmind.ai/apps/shopify-chat/): Put Lotti on your Shopify store. (coming soon)
+- [LotMind Flex Bins camera](https://lotmind.ai/apps/flex-bins-camera/) (coming soon)
+- [LotMind Page Designer](https://lotmind.ai/apps/page-designer/): Drag it, drop it, sell it. (coming soon)
+
+## See it work (product previews)
+
+Every app has a guided, clickable product preview with made-up data: no sign-up, works on a phone. Chapters marked Coming soon show features that are built but not switched on yet.
+
+- [All previews](https://lotmind.ai/preview/) (also on [See it work](https://lotmind.ai/demo/))
+- [LotMind OS](https://lotmind.ai/preview/os/), [LotMind Live](https://lotmind.ai/preview/live/), [LotMind Store](https://lotmind.ai/preview/store/), [LotMind Sales](https://lotmind.ai/preview/sales/), [LotMind Buy](https://lotmind.ai/preview/buy/), [LotMind Vendor](https://lotmind.ai/preview/vendor/), [LotMind Ops](https://lotmind.ai/preview/ops/)
+- [LotMind Break](https://lotmind.ai/preview/break/), [LotMind List](https://lotmind.ai/preview/list/), [LotMind Flex Bins](https://lotmind.ai/preview/flex-bins/), [LotMind Labels](https://lotmind.ai/preview/labels/), [LotMind Ship](https://lotmind.ai/preview/ship/), [LotMind Service](https://lotmind.ai/preview/service/), [LotMind Books](https://lotmind.ai/preview/books/), [LotMind Marketing](https://lotmind.ai/preview/studio/)
+- Coming soon: [Alibi](https://lotmind.ai/preview/alibi/), [LotMind Chat for Shopify](https://lotmind.ai/preview/shopify-chat/), [LotMind Flex Bins camera](https://lotmind.ai/preview/flex-bins-camera/), [LotMind Page Designer](https://lotmind.ai/preview/page-designer/)
+
 ## Compare
 
 - [LotMind vs Closo](https://lotmind.ai/vs/closo/)
@@ -31,6 +64,7 @@ LotMind is for liquidators, wholesalers of pallets, bin stores and live sellers 
 
 ## Contact
 
-- Demo: https://demo.lotmind.ai
+- See it work (product previews): https://lotmind.ai/preview/
+- Live demo (with a demo password from us): https://demo.lotmind.ai
 - Email: support@lotmind.ai
 - LinkedIn: https://www.linkedin.com/company/lotmind

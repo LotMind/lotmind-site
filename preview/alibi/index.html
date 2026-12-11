@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (Google Analytics, lotmind.ai property) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXP93TDT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Every dispute in one place. Lotti builds the evidence pack and sends it before the deadline. Take a picture. Lotti does the rest.">
+<link rel="canonical" href="https://lotmind.ai/preview/alibi/">
+<meta property="og:title" content="Alibi Preview | LotMind">
+<meta property="og:description" content="Every dispute in one place. Lotti builds the evidence pack and sends it before the deadline. Take a picture. Lotti does the rest.">
+<meta property="og:url" content="https://lotmind.ai/preview/alibi/">
+<meta property="og:image" content="https://lotmind.ai/preview/lotti.png">
+<title>Alibi Preview | LotMind</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{--bg:#081127;--navy:#0C1A3E;--card:#14285A;--card2:#0F2150;--line:rgba(90,211,211,.18);--line2:rgba(255,255,255,.10);--teal:#1FB5B5;--teal2:#5AD3D3;--ink:#FFFFFF;--ink2:#C9D6E8;--mut:#93A3BD;--ok:#5FD08F;--red:#FF5A6E;--gold:#FFC56B;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:radial-gradient(1200px 700px at 80% -10%,rgba(31,181,181,.14),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(20,40,90,.9),transparent 60%),var(--bg);color:var(--ink);font:400 15px/1.5 'Public Sans',Arial,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:Poppins,Arial,sans-serif;margin:0;text-wrap:balance;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 110px}
+.top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px Poppins,Arial,sans-serif}
+.brand svg{width:34px;height:32px;filter:drop-shadow(0 0 10px rgba(31,181,181,.5))}
+.tag{font:600 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:999px;padding:5px 10px}
+.kick{font:700 12px 'Public Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin:28px 0 6px}
+.ch h2{font-size:clamp(26px,4vw,40px);line-height:1.1}
+.sub{color:var(--ink2);margin:8px 0 22px;max-width:62ch}
+.ch{display:none;animation:fade .45s ease}.ch.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel{background:linear-gradient(170deg,rgba(20,40,90,.85),rgba(12,26,62,.85));border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);min-width:0}
+.plab{font:700 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.ptitle{font:700 18px Poppins;margin:2px 0 12px}
+.btn{font:700 14px 'Public Sans';border-radius:999px;padding:11px 18px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn.go{background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--navy);border-color:transparent;box-shadow:0 8px 20px -8px rgba(31,181,181,.7)}
+.btn.live{background:linear-gradient(180deg,#FF7A88,var(--red));color:#fff;border-color:transparent}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.mono{font-family:'JetBrains Mono',monospace}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media (max-width:820px){.grid2{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:34px}
+.step{border:1px solid var(--line2);border-radius:14px;padding:12px;background:rgba(255,255,255,.03);cursor:pointer}
+.step b{display:block;font:700 12px 'JetBrains Mono';color:var(--teal2)}
+.step span{font:600 14px Poppins}
+.kpis{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.kpi{border:1px solid var(--line2);border-radius:12px;padding:8px 12px;background:rgba(255,255,255,.03)}
+.kpi b{display:block;font:800 20px Poppins}.kpi span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.flow4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.flow4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.flow4{grid-template-columns:1fr}}
+.col h3{font:700 12px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut);display:flex;justify-content:space-between;margin-bottom:10px}
+.col h3 b{font:800 22px Poppins;color:var(--teal2);letter-spacing:0}
+.card{display:flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:10px;padding:7px 8px;margin-bottom:6px;background:rgba(255,255,255,.03);font-size:12px;animation:fade .35s}
+.card .ic{width:30px;height:30px;font-size:16px}
+.card .p{margin-left:auto;font-weight:700}
+.card .s{display:block;color:var(--mut);font-size:11px}
+.card.lapsed{border-color:rgba(255,197,107,.5)}
+/* platform */
+.hub{position:relative;height:460px}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:50%;display:grid;place-items:center;text-align:center;border:1px solid var(--teal);background:radial-gradient(circle,rgba(31,181,181,.2),rgba(12,26,62,.9));box-shadow:0 0 60px rgba(31,181,181,.3)}
+.hub .core .mono{font-size:18px;color:var(--teal2)}
+.hub .core small{display:block;color:var(--mut);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.node{position:absolute;transform:translate(-50%,-50%);width:170px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(20,40,90,.9);cursor:pointer}
+.node b{font:700 15px Poppins;display:block}.node span{font-size:11px;color:var(--mut)}
+.node.on{border-color:var(--teal2);box-shadow:0 0 24px rgba(31,181,181,.4)}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.say{margin-top:14px;min-height:48px;color:var(--ink2)}
+@media (max-width:700px){.hub{height:auto;display:flex;flex-direction:column;gap:8px}.hub .core,.node{position:static;transform:none;width:auto;height:auto;border-radius:14px;padding:12px}.hub svg{display:none}}
+/* chapter bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(8,17,39,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line2);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:8px}
+.chips{display:flex;gap:6px;flex:1;overflow-x:auto}
+.chip{flex:1;min-width:84px;background:none;border:0;color:var(--mut);cursor:pointer;text-align:left;padding:4px 2px;font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase}
+.chip i{display:block;height:3px;border-radius:3px;background:var(--line2);margin-top:5px;overflow:hidden}
+.chip i:after{content:"";display:block;height:100%;width:0;background:var(--teal);transition:width .4s}
+.chip.done i:after,.chip.on i:after{width:100%}.chip.on{color:#fff}
+.syn{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:6px;padding:4px 7px;white-space:nowrap}
+@media (max-width:600px){.syn{display:none}}
+.nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.soon{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(255,197,107,.45);background:rgba(255,197,107,.08);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.brand{flex-wrap:wrap}
+.ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:22px;background:rgba(31,181,181,.12);flex:none}
+.ok{color:var(--ok);font:700 12px 'Public Sans'}
+.bad{color:var(--red);font:700 12px 'Public Sans'}
+input,select,textarea{font:500 14px 'Public Sans',Arial,sans-serif;color:var(--ink);background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:10px;padding:9px 11px;width:100%;min-width:0}
+input:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+input[type=range]{padding:0;accent-color:var(--teal);background:none;border:0}
+.field{margin-bottom:14px}.field .plab{margin-bottom:6px}
+.hero{padding:7vh 0 2vh;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.02}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--ink2);max-width:58ch;margin:16px 0 26px}
+.hero .me{max-height:440px;width:auto;max-width:100%;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(31,181,181,.3));animation:sway 5s ease-in-out infinite}
+.hero .steps{grid-column:1/-1}
+.tagline{font:700 15px Poppins;color:var(--teal2);margin:-12px 0 22px}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero .me{max-height:260px}}
+@keyframes sway{50%{transform:rotate(-1deg) translateY(-2px)}}@keyframes talk{50%{transform:translateY(-4px) rotate(1deg)}}
+.ls{display:flex;gap:10px;align-items:flex-end}
+.ls img{height:170px;width:auto;flex:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(31,181,181,.25));transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.ls img.talk{animation:talk .5s ease-in-out 4}
+.bubble{flex:1;min-width:0;background:rgba(12,26,62,.92);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:14px;margin-bottom:26px;box-shadow:0 0 22px rgba(31,181,181,.15)}
+.bubble b{display:block;color:var(--teal2);font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+@media (max-width:520px){.ls img{height:120px}}
+.sw{width:46px;height:26px;border-radius:999px;border:0;background:rgba(255,255,255,.15);position:relative;cursor:pointer;flex:none}
+.sw i{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:left .2s}
+.sw[aria-pressed=true]{background:var(--teal)}.sw[aria-pressed=true] i{left:23px}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.seg{display:inline-flex;gap:4px;flex-wrap:wrap;border:1px solid var(--line2);border-radius:999px;padding:3px}
+.seg button{font:700 12px 'Public Sans';border:0;border-radius:999px;padding:7px 12px;background:none;color:var(--mut);cursor:pointer}
+.seg button.on{background:var(--teal);color:var(--navy)}
+.log div{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line2);font-size:13px;animation:fade .3s}
+.log div:last-child{border-bottom:0}
+.case{display:flex;gap:10px;align-items:center;border:1px solid var(--line2);border-radius:12px;padding:10px;margin-bottom:8px;background:rgba(255,255,255,.03);cursor:pointer;animation:fade .35s}
+.case:hover,.case.sel{border-color:var(--teal)}
+.case.new{border-color:rgba(255,197,107,.6);box-shadow:0 0 20px rgba(255,197,107,.18)}
+.case .t{font:600 13px Poppins;line-height:1.25}.case .d{font-size:12px;color:var(--mut)}
+.case .a{margin-left:auto;text-align:right;flex:none}.case .a b{display:block;font:800 16px Poppins}.case .a span{font-size:11px;color:var(--gold)}
+.alert{display:flex;gap:10px;align-items:flex-start;border:1px solid rgba(255,197,107,.5);background:rgba(255,197,107,.08);border-radius:12px;padding:10px 12px;font-size:13px;margin-bottom:12px;animation:fade .4s}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:13px}
+.kv span{color:var(--mut)}
+.chk{display:inline-flex;align-items:center;gap:4px;font:700 11px 'Public Sans';color:var(--ok);background:rgba(95,208,143,.12);border-radius:999px;padding:2px 8px;margin:2px 4px 2px 0}
+.pi{display:flex;gap:10px;align-items:center;padding:8px 4px;border-bottom:1px solid var(--line2);font-size:13px;opacity:.3;transition:opacity .3s}
+.pi.in{opacity:1}.pi .x{margin-left:auto;flex:none;font:700 11px 'JetBrains Mono';color:var(--mut)}
+.pi .d{display:block;font-size:12px;color:var(--mut)}
+.lead{font:700 10px 'Public Sans';letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:var(--teal2);border-radius:999px;padding:2px 7px;margin-left:6px}
+.livetag{font:700 10px 'Public Sans';letter-spacing:.08em;text-transform:uppercase;color:#FF8FA0;border:1px solid rgba(255,90,110,.5);border-radius:999px;padding:1px 7px;margin-left:6px}
+.meter{height:8px;border-radius:8px;background:rgba(255,255,255,.08);overflow:hidden;margin:6px 0}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--teal2));transition:width .3s}
+.letter{background:#FBFBF8;color:#1B2433;border-radius:12px;padding:16px 18px;font:400 14px/1.65 Georgia,'Times New Roman',serif;min-height:230px}
+.letter p{margin:0 0 10px;animation:fade .4s}
+.letter mark{background:rgba(31,181,181,.22);color:inherit;border-radius:4px;padding:0 2px}
+.letter mark.no{background:rgba(255,90,110,.3);text-decoration:line-through}
+.letter.thrown{opacity:.45}
+.stamp{display:inline-block;margin-top:12px;border:2px solid var(--ok);color:var(--ok);font:800 13px Poppins;letter-spacing:.08em;text-transform:uppercase;border-radius:10px;padding:8px 12px;transform:rotate(-2deg);animation:fade .4s}
+.out3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+@media (max-width:560px){.out3{grid-template-columns:1fr}}
+.out3 div{border:1px solid var(--line2);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.03)}
+.out3 b{display:block;font:800 28px Poppins}.out3 span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.why{font-size:14px;color:var(--ink2);min-height:44px}
+.bill{border:1px solid var(--line2);border-radius:12px;padding:12px;background:rgba(255,255,255,.03);font-size:13px}
+.bill .ln{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line2)}
+.bill .ln:last-child{border-bottom:0;font-weight:700}
+</style>
+<style>
+.soon{font:700 10px 'Public Sans',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#FFC56B;border:1px solid rgba(255,197,107,.45);background:rgba(255,197,107,.08);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.kick .soon{margin-left:8px;display:inline-block;vertical-align:1px}
+.topr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.allp{font:600 13px 'Public Sans',Arial,sans-serif;color:#5AD3D3;text-decoration:none;white-space:nowrap}
+.allp:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+ <div class="top">
+  <div class="brand"><svg viewBox="0 0 66 62" aria-hidden="true"><g fill="none" stroke="#5AD3D3" stroke-width="3" stroke-linecap="round"><path d="M33 58V30M33 30l-14-12M33 30l14-12M19 18l-8-8M19 18l2-11M47 18l8-8M47 18l-2-11M33 30V8"/></g><g fill="#1FB5B5"><circle cx="11" cy="10" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="33" cy="6" r="4"/><circle cx="45" cy="6" r="4"/><circle cx="55" cy="10" r="4"/></g></svg>Alibi <span class="soon">Coming soon</span></div>
+  <span class="topr"><a class="allp" href="/preview/" target="_top">← All previews</a><span class="tag">Product preview · made-up data</span></span>
+ </div>
+
+ <!-- 1 -->
+ <section class="ch on" data-k="intro">
+  <div class="hero"><div>
+   <div class="kick">Alibi · chargeback and dispute defense</div>
+   <h1>Let Lotti be <em>your alibi.</em></h1>
+   <p>Every dispute in one place. Lotti builds the evidence pack and sends it before the deadline. Take a picture. Lotti does the rest.</p>
+   <div class="nav"><button class="btn go" data-go="1">Start the tour →</button></div>
+   </div>
+   <img class="me" src="../lotti.png" alt="Lotti, the LotMind AI">
+   <div class="steps" id="steps"></div>
+  </div>
+ </section>
+
+ <!-- 2 -->
+ <section class="ch" data-k="case">
+  <div class="kick">02 · A dispute arrives</div>
+  <h2>A chargeback lands. A case opens by itself.</h2>
+  <p class="sub">Disputes from Stripe and Shopify Payments open a case on their own, and your staff get an alert with the deadline. You can add one from a bank letter too.</p>
+  <div class="kpis"><div class="kpi"><span>Open cases</span><b id="k1">2</b></div><div class="kpi"><span>Due this week</span><b id="k2">0</b></div><div class="kpi"><span>Money at stake</span><b id="k3">$208</b></div></div>
+  <div class="grid2">
+   <div class="panel"><div class="plab">Alibi · Acme Surplus</div><div class="ptitle">Cases, soonest deadline first</div>
+    <div id="alert"></div><div id="cases"></div>
+    <div class="nav"><button class="btn go" id="arrive">⚡ A dispute arrives from Stripe</button><button class="btn" id="letterbtn">✉ Add one from a bank letter</button></div></div>
+   <div class="panel" id="detail"><div class="plab">Case</div><div class="ptitle">Pick a case</div><div style="color:var(--mut)">Tap a case on the left to open it.</div></div>
+  </div>
+ </section>
+
+ <!-- 3 -->
+ <section class="ch" data-k="pack">
+  <div class="kick">03 · The evidence pack</div>
+  <h2>Build the pack for the dispute’s reason.</h2>
+  <p class="sub">Alibi pulls the proof from the rest of LotMind and leads with what matters for the reason. This coat sold in a live show, so the show log, bid log, chat and clip go in too. Other bidders are never named.</p>
+  <div class="grid2">
+   <div class="panel"><div class="row" style="justify-content:space-between"><div><div class="plab">Case DP-0417 · $240</div><div class="ptitle" style="margin-bottom:6px">Evidence pack</div></div>
+     <div class="seg" id="reason"></div></div>
+    <div id="pack"></div>
+    <div class="row" style="margin-top:12px"><input id="note" placeholder="Add a note to the case, e.g. buyer emailed thanks on Dec 8" aria-label="Owner note"><button class="btn" id="addnote">Add note</button></div>
+    <div class="nav"><button class="btn go" id="build">📦 Build the pack</button></div></div>
+   <div class="panel"><div class="plab">The PDF</div><div class="ptitle" id="ptitle">Not built yet</div>
+    <div class="meter"><i id="meter"></i></div><div style="font-size:13px;color:var(--mut)"><b id="mb" style="color:#fff">0.0 MB</b> of 5 MB · files are JPEG, PNG or PDF</div>
+    <div class="log" id="plog" style="margin-top:12px"></div>
+    <div class="nav"><button class="btn go" data-go="3" id="toletter" disabled>Next: Lotti’s letter →</button></div></div>
+  </div>
+ </section>
+
+ <!-- 4 -->
+ <section class="ch" data-k="letter">
+  <div class="kick">04 · Lotti’s letter</div>
+  <h2>Lotti reads the pack and writes the cover letter.</h2>
+  <p class="sub">You use it or skip it. Her letter may only use facts that are in the pack; a letter with an amount, date or number that isn’t there is thrown away.</p>
+  <div class="grid2">
+   <div>
+    <div class="ls"><img src="../lotti.png" alt="Lotti"><div class="bubble" id="lb"><b>Lotti</b><span>I’ll read the pack first, then write a letter you can use or skip.</span></div></div>
+    <div class="panel" style="margin-top:6px"><div class="plab">Fact check</div><div class="ptitle">Every fact, found in the pack?</div><div class="log" id="facts"><div><span>·</span><span style="color:var(--mut)">Write the letter to see the check.</span></div></div></div>
+   </div>
+   <div class="panel"><div class="plab">Cover letter · Case DP-0417</div><div class="ptitle">To the card issuer</div>
+    <div class="letter" id="letter"><p style="color:#8A93A3">Press “Write the letter”.</p></div>
+    <div class="nav" id="lctl"><button class="btn go" id="write">✍ Write the letter</button><button class="btn" id="badfact">Try a letter with a made-up fact</button></div>
+    <div id="sent"></div></div>
+  </div>
+ </section>
+
+ <!-- 5 -->
+ <section class="ch" data-k="fee">
+  <div class="kick">05 · Won back</div>
+  <h2>You pay only on money won back.</h2>
+  <p class="sub">Pick how the case ends. Alibi charges only when the money comes back in full, and the fee goes on your monthly LotMind bill.</p>
+  <div class="grid2">
+   <div class="panel"><div class="plab">How did the bank decide?</div><div class="seg" id="outs" style="margin-top:8px"></div>
+    <div class="out3"><div><span>Back to you</span><b id="o1">$0</b></div><div><span>Alibi fee</span><b id="o2" style="color:var(--teal2)">$0</b></div><div><span>You keep</span><b id="o3">$0</b></div></div>
+    <div class="why" id="why">Pick an outcome.</div>
+    <div class="nav"><button class="btn" id="reverse" hidden>The bank reverses it later</button></div></div>
+   <div class="panel"><div class="plab">Your LotMind bill · January</div><div class="ptitle">Monthly bill preview</div>
+    <div class="bill" id="bill"></div>
+    <div style="font-size:12px;color:var(--mut);margin-top:10px">Optional monthly cap on Alibi fees: none set.</div></div>
+  </div>
+ </section>
+
+ <!-- 6 -->
+ <section class="ch" data-k="platform">
+  <div class="kick">06 · One record</div>
+  <h2>The proof was already there.</h2>
+  <p class="sub">Alibi doesn’t ask you to dig. Tap an app to see what it gave this one case.</p>
+  <div class="panel"><div class="hub" id="hub"><svg id="lines" aria-hidden="true"></svg><div class="core"><div><small>One case</small><div class="mono">DP-0417</div><div class="mono" style="font-size:12px">LM-L-004871</div><small>disputed · packed · sent · won</small></div></div></div>
+   <div class="say" id="say">Tap an app around the case.</div></div>
+  <div class="nav"><a class="btn go" href="https://lotmind.ai" target="_blank" rel="noopener">See it on lotmind.ai →</a><button class="btn" data-go="0">Start over</button></div>
+ </section>
+
+</div>
+
+<div class="bar"><div class="in"><div class="chips" id="chips"></div><button class="btn" id="prev" aria-label="Back">←</button><button class="btn go" id="next">Next →</button><span class="syn">Made-up data</span></div></div>
+
+<script>
+(function(){
+var HOOK={};
+var money=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+function $(id){return document.getElementById(id)}
+function talk(id,t){var b=$(id);b.querySelector('span').innerHTML=t;var im=b.parentNode.querySelector('img');if(im){im.classList.remove('talk');void im.offsetWidth;im.classList.add('talk')}}
+var CH=['Intro','Case','Pack','Letter','Won back','Platform'];
+var CASES=[{id:'DP-0409',reason:'Not as described',amt:68,due:'Tue Dec 22',n:22,src:'Shopify Payments',ic:'👖',item:'Selvedge denim jeans'},
+ {id:'DP-0411',reason:'Fraud',amt:140,due:'Mon Dec 28',n:28,src:'Stripe',ic:'🥾',item:'Leather chelsea boots'}];
+var NEW={id:'DP-0417',reason:'Not received',amt:240,due:'Thu Dec 17',n:17,src:'Stripe',ic:'🧥',item:'Wool-blend overcoat lot',rich:1};
+var BANK={id:'DP-0418',reason:'Not as described',amt:54,due:'Mon Jan 4',n:35,src:'Bank letter',ic:'👟',item:'Canvas high-top sneakers'};
+var csel=null;
+function drawCases(){var l=$('cases');l.innerHTML='';var list=CASES.slice().sort(function(a,b){return a.n-b.n});var wk=0,sum=0;
+ list.forEach(function(c){sum+=c.amt;if(c.n<=17)wk++;var d=document.createElement('div');d.className='case'+(c===NEW?' new':'')+(csel===c?' sel':'');
+  d.innerHTML='<span class="ic">'+c.ic+'</span><div><div class="t">'+c.reason+' · '+c.item+'</div><div class="d"><span class="mono">'+c.id+'</span> · '+c.src+'</div></div><div class="a"><b>'+money(c.amt)+'</b><span>Due '+c.due+'</span></div>';
+  d.onclick=function(){openCase(c)};l.appendChild(d)});
+ $('k1').textContent=list.length;$('k2').textContent=wk;$('k3').textContent=money(sum)}
+function openCase(c){csel=c;drawCases();var h='<div class="plab">Case <span class="mono">'+c.id+'</span> · '+c.src+'</div><div class="ptitle">'+c.reason+' · '+money(c.amt)+'</div>';
+ if(c.rich){h+='<div class="kv"><span>Deadline</span><b>Thu Dec 17 · Alibi sends the pack Wed Dec 16</b><span>Order</span><b>#1043 · Wool-blend overcoat lot <span class="mono" style="color:var(--teal2)">LM-L-004871</span></b><span>Sold</span><b>Won in a live show, Thu Dec 3, for $240</b><span>Buyer</span><b>@rackrunner</b><span>Card</span><b>Visa ending 4417</b><span>Bank checks</span><b><span class="chk">✓ ZIP matched</span><span class="chk">✓ CVC matched</span></b></div>'+
+  '<p style="font-size:12px;color:var(--mut);margin:12px 0 0">Only the card’s last four digits, its brand and the bank’s checks are kept.</p><div class="nav"><button class="btn go" data-to="2">Build the evidence pack →</button></div>'}
+ else h+='<div class="kv"><span>Deadline</span><b>'+c.due+'</b><span>Order</span><b>'+c.item+'</b><span>Pack</span><b>'+(c.src==='Bank letter'?'Added by you from a bank letter; the pack builds on the next pass':'Built on the last 15-minute pass')+'</b></div><p style="font-size:13px;color:var(--mut);margin-top:12px">The tour follows the new $240 case. Tap it on the left.</p>';
+ $('detail').innerHTML=h;var b=$('detail').querySelector('[data-to]');if(b)b.onclick=function(){show(2)}}
+$('arrive').onclick=function(){if(CASES.indexOf(NEW)<0){CASES.push(NEW);$('alert').innerHTML='<div class="alert"><span>🔔</span><span><b>Alert to staff:</b> new dispute on order #1043, $240, “not received”. Evidence due <b>Thu Dec 17</b>.</span></div>'}openCase(NEW);this.disabled=true};
+$('letterbtn').onclick=function(){if(CASES.indexOf(BANK)<0)CASES.push(BANK);openCase(BANK);this.disabled=true};
+HOOK.Case=function(){drawCases()};
+
+/* ---- 03 pack ---- */
+var PACK=[{k:'order',ic:'🧾',t:'The order as bought',d:'Order #1043 · Wool-blend overcoat lot LM-L-004871 · $240',kb:180},
+ {k:'card',ic:'💳',t:'Card checks',d:'Visa ending 4417 · ZIP and CVC matched',kb:40},
+ {k:'track',ic:'🚚',t:'Tracking and proof of delivery',d:'Delivered Mon Dec 7, 2:14 PM · photo at the door',kb:620},
+ {k:'list',ic:'🏷️',t:'The piece as listed',d:'Title, 6 photos and condition, as the buyer saw them',kb:880},
+ {k:'intake',ic:'📷',t:'Intake photos',d:'Taken when pallet LM-P-000418 was broken into lots',kb:740},
+ {k:'terms',ic:'📄',t:'Returns and store terms',d:'As shown at checkout on Dec 3',kb:60},
+ {k:'show',ic:'🎥',t:'Show log',d:'Thursday Night Denim & Boots · Dec 3 · lot 4 of 8',kb:30,live:1},
+ {k:'bids',ic:'🔨',t:'Bid log',d:'7 bids; the buyer won at $240. Others shown as Bidder 2, Bidder 3',kb:20,live:1},
+ {k:'chat',ic:'💬',t:'Show chat',d:'The buyer’s own messages during the lot',kb:15,live:1},
+ {k:'clip',ic:'🎞️',t:'The piece’s clip',d:'12-second clip of the coat on camera',kb:1100,live:1}];
+var LEAD={'Not received':['track','order','terms'],'Fraud':['card','bids','chat'],'Not as described':['list','intake','clip']};
+var LEADSAY={'Not received':'For “not received”, delivery proof leads.','Fraud':'For “fraud”, the card checks and the buyer’s own bids lead.','Not as described':'For “not as described”, the listing, intake photos and clip lead.'};
+var reason='Not received',built=false,notes=[];
+['Not received','Fraud','Not as described'].forEach(function(r){var b=document.createElement('button');b.textContent=r;b.className=r===reason?'on':'';b.onclick=function(){reason=r;[].forEach.call($('reason').children,function(x){x.classList.toggle('on',x.textContent===r)});drawPack();if(built)plog('↕',LEADSAY[r])};$('reason').appendChild(b)});
+function order(){var L=LEAD[reason];return PACK.slice().sort(function(a,b){var ia=L.indexOf(a.k),ib=L.indexOf(b.k);return (ia<0?99:ia)-(ib<0?99:ib)}).concat(notes)}
+function drawPack(){var p=$('pack');p.innerHTML='';order().forEach(function(x){var d=document.createElement('div');d.className='pi'+(built?' in':'');
+ d.innerHTML='<span class="ic" style="width:30px;height:30px;font-size:15px">'+x.ic+'</span><span>'+x.t+(LEAD[reason].indexOf(x.k)>=0?'<span class="lead">Leads</span>':'')+(x.live?'<span class="livetag">Live show</span>':'')+'<span class="d">'+x.d+'</span></span><span class="x">'+(built?'✓ ':'')+(x.kb>=1000?(x.kb/1000).toFixed(1)+' MB':x.kb+' KB')+'</span>';p.appendChild(d)})}
+function plog(ic,t){var d=document.createElement('div');d.innerHTML='<span>'+ic+'</span><span>'+t+'</span>';$('plog').appendChild(d)}
+function size(){var kb=0;order().forEach(function(x){kb+=x.kb});return kb}
+$('build').onclick=function(){var b=this;b.disabled=true;built=false;drawPack();$('plog').innerHTML='';var rows=$('pack').children,kb=0,O=order();
+ [].forEach.call(rows,function(d,i){setTimeout(function(){d.classList.add('in');d.querySelector('.x').textContent='✓ '+d.querySelector('.x').textContent;kb+=O[i].kb;
+  $('mb').textContent=(kb/1000).toFixed(1)+' MB';$('meter').style.width=Math.min(100,kb/50)+'%';
+  if(i===rows.length-1){built=true;$('ptitle').textContent='Pack ready · '+O.length+' parts';plog('✓',LEADSAY[reason]);plog('✓','Live show proof added: show log, bid log, chat and clip. Other bidders never named.');plog('✓','Under 5 MB, so it can be sent as one PDF.');
+   b.textContent='↻ Rebuild the pack';b.disabled=false;$('toletter').disabled=false}},250+i*220)})};
+$('addnote').onclick=function(){var v=$('note').value.trim();if(!v)return;$('note').value='';notes.push({k:'note'+notes.length,ic:'📝',t:'Owner note',d:v.replace(/</g,'&lt;'),kb:2});drawPack();if(built){$('ptitle').textContent='Pack ready · '+order().length+' parts';plog('📝','Your note was added to the pack.')}};
+$('note').onkeydown=function(e){if(e.key==='Enter')$('addnote').onclick()};
+HOOK.Pack=function(){drawPack()};
+
+/* ---- 04 letter ---- */
+var GOOD=['The cardholder bought lot <m>LM-L-004871</m>, a wool-blend overcoat, for <m>$240</m> during a live show on <m>Dec 3</m> (<m>Order #1043</m>).',
+ 'The card ending <m>4417</m> passed the ZIP and CVC checks, and the cardholder placed the winning bid themselves.',
+ 'The order was delivered on <m>Dec 7, 2:14 PM</m>, with a photo at the door. Tracking and the photo are attached.',
+ 'We ask that this dispute be decided for the seller.'];
+var FACTS=[['LM-L-004871','The order as bought'],['$240','The order as bought · bid log'],['Dec 3','Show log'],['Order #1043','The order as bought'],['4417','Card checks'],['Dec 7, 2:14 PM','Tracking and proof of delivery']];
+var letterState='none';
+function writeLetter(bad){var L=$('letter');L.innerHTML='';L.classList.remove('thrown');$('facts').innerHTML='';$('sent').innerHTML='';
+ var lines=GOOD.map(function(s){return bad?s.replace('<m>$240</m>','<m>$260</m>'):s});
+ talk('lb',bad?'Watch this one. I’ll check every fact against the pack before you ever see it.':'I read the pack: delivered <b>Dec 7 at 2:14 PM</b> with a photo at the door, and the buyer bid on the coat themselves. Here’s a letter you can use or skip.');
+ lines.forEach(function(s,i){setTimeout(function(){var p=document.createElement('p');p.innerHTML=s.replace(/<m>/g,'<mark>').replace(/<\/m>/g,'</mark>');L.appendChild(p);if(i===lines.length-1)check(bad)},400+i*600)})}
+function check(bad){var f=$('facts');f.innerHTML='';var facts=FACTS.slice();if(bad)facts[1]=['$260',null];
+ facts.forEach(function(x,i){setTimeout(function(){var d=document.createElement('div');d.innerHTML=x[1]?'<span class="ok">✓</span><span><b>'+x[0]+'</b> · found in: '+x[1]+'</span>':'<span class="bad">✗</span><span><b>'+x[0]+'</b> · not in the pack</span>';f.appendChild(d);
+  if(i===facts.length-1)done(bad)},i*180)})}
+function done(bad){var c=$('lctl');c.innerHTML='';
+ function b(t,fn,go){var x=document.createElement('button');x.className='btn'+(go?' go':'');x.textContent=t;x.onclick=fn;c.appendChild(x)}
+ if(bad){$('letter').classList.add('thrown');[].forEach.call($('letter').querySelectorAll('mark'),function(m){if(m.textContent==='$260')m.className='no'});
+  talk('lb','$260 isn’t anywhere in the pack, so I threw that letter away. It never reaches you or the bank.');b('✍ Write it again',function(){writeLetter(false)},true);return}
+ b('Use this letter',function(){letterState='used';talk('lb','Done. My letter goes on the front of the pack.');sendStep()},true);
+ b('Skip it',function(){letterState='skipped';talk('lb','No problem. The pack goes without a letter.');sendStep()});
+ b('Try a letter with a made-up fact',function(){writeLetter(true)})}
+function sendStep(){var c=$('lctl');c.innerHTML='';var x=document.createElement('button');x.className='btn go';x.textContent='⏩ Skip ahead to Wed Dec 16';
+ x.onclick=function(){c.innerHTML='';$('sent').innerHTML='<div class="stamp">✓ Sent to Stripe · Wed Dec 16</div><p style="font-size:13px;color:var(--ink2);margin:10px 0 0">Sent once, 24 hours before the Thu Dec 17 deadline, '+(letterState==='used'?'with Lotti’s letter on top':'without a cover letter')+'. Never after the deadline. Whatnot and TikTok packs you download and upload yourself.</p><div class="nav"><button class="btn go" id="tofee">Next: the bank decides →</button></div>';$('tofee').onclick=function(){show(4)}};c.appendChild(x)}
+$('write').onclick=function(){writeLetter(false)};$('badfact').onclick=function(){writeLetter(true)};
+
+/* ---- 05 fee ---- */
+var OUT={'Won in full':[240,48,'Won in full, so Alibi’s fee applies.'],'Part back':[120,0,'Only part came back, so there’s no fee.'],'Lost':[0,0,'Lost. Nothing came back, so there’s no fee.'],'Buyer settled':[240,0,'The buyer settled the dispute with you, so Alibi charges no fee.']};
+var outc=null;
+Object.keys(OUT).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){setOut(k)};$('outs').appendChild(b)});
+function setOut(k,rev){outc=k;[].forEach.call($('outs').children,function(x){x.classList.toggle('on',x.textContent===k)});var o=OUT[k],back=rev?0:o[0],fee=rev?0:o[1];
+ $('o1').textContent=money(back);$('o2').textContent=money(fee);$('o3').textContent=money(back-fee);
+ $('why').textContent=rev?'The bank reversed it later. A later loss cancels the fee, so it comes off your bill.':o[2];
+ $('reverse').hidden=!(k==='Won in full'&&!rev);bill(fee)}
+function bill(fee){$('bill').innerHTML='<div class="ln"><span>Alibi fee · case DP-0417</span><span>'+money(fee)+'</span></div><div class="ln"><span>Alibi fee · other cases</span><span>$0</span></div><div class="ln"><span>Alibi fees this month</span><span>'+money(fee)+'</span></div>'}
+$('reverse').onclick=function(){setOut('Won in full',true)};
+HOOK['Won back']=function(){if(!outc)setOut('Won in full')};
+
+/* ---- 06 platform ---- */
+var APPS=[['LotMind Store','The order','The order exactly as bought: the piece, the price, the buyer and the terms shown at checkout.'],
+ ['LotMind Ship','Delivery proof','Tracking and proof of delivery, with the photo at the door.'],
+ ['LotMind Break','Intake photos','Photos taken the day pallet LM-P-000418 was broken into lots.'],
+ ['LotMind List','The listing','The piece as listed: title, photos and condition, as the buyer saw them.'],
+ ['LotMind Live','Show proof','Show log, bid log, chat and the piece’s clip. Other bidders never named.'],
+ ['Stripe and Shopify Payments','Disputes in, packs out','Disputes open cases by themselves; the pack goes back 24 hours before the deadline.'],
+ ['Your LotMind bill','The fee','The fee on the $240 won back goes on next month’s bill. No win, no fee.']];
+
+var cur=0,secs=[].slice.call(document.querySelectorAll('.ch'));
+var chips=document.getElementById('chips'),steps=document.getElementById('steps');
+CH.forEach(function(n,i){var b=document.createElement('button');b.className='chip';b.innerHTML='0'+(i+1)+' '+n+'<i></i>';b.onclick=function(){show(i)};chips.appendChild(b);
+ if(i){var s=document.createElement('div');s.className='step';s.innerHTML='<b>0'+(i+1)+'</b><span>'+n+'</span>';s.onclick=function(){show(i)};steps.appendChild(s)}});
+function slug(n){return n.toLowerCase().replace(/\s+/g,'-')}
+function show(i){cur=Math.max(0,Math.min(CH.length-1,i));secs.forEach(function(s,j){s.classList.toggle('on',j===cur)});
+ [].forEach.call(chips.children,function(c,j){c.classList.toggle('on',j===cur);c.classList.toggle('done',j<cur)});
+ document.getElementById('prev').disabled=cur===0;document.getElementById('next').textContent=cur===CH.length-1?'Start over ↺':'Next →';
+ window.scrollTo({top:0,behavior:'smooth'});if(HOOK[CH[cur]])HOOK[CH[cur]]();
+ try{history.replaceState(null,'','#'+slug(CH[cur]))}catch(e){}}
+document.getElementById('prev').onclick=function(){show(cur-1)};
+document.getElementById('next').onclick=function(){show(cur===CH.length-1?0:cur+1)};
+[].forEach.call(document.querySelectorAll('[data-go]'),function(b){b.onclick=function(){show(+b.dataset.go)}});
+document.addEventListener('keydown',function(e){var t=e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+function drawHub(){var h=document.getElementById('hub');[].forEach.call(h.querySelectorAll('.node'),function(n){n.remove()});var svg=document.getElementById('lines');svg.innerHTML='';
+ var W=h.clientWidth,H=h.clientHeight,cx=W/2,cy=H/2,rx=Math.min(W/2-100,380),ry=H/2-50;
+ APPS.forEach(function(a,i){var ang=-Math.PI/2+i*2*Math.PI/APPS.length,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  var n=document.createElement('div');n.className='node';n.style.left=x+'px';n.style.top=y+'px';n.innerHTML='<b>'+a[0]+'</b><span>'+a[1]+'</span>';
+  n.onclick=function(){[].forEach.call(h.querySelectorAll('.node'),function(o){o.classList.remove('on')});n.classList.add('on');document.getElementById('say').innerHTML='<b>'+a[0]+':</b> '+a[2]};h.appendChild(n);
+  var ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('x1',cx);ln.setAttribute('y1',cy);ln.setAttribute('x2',x);ln.setAttribute('y2',y);ln.setAttribute('stroke','rgba(90,211,211,.3)');ln.setAttribute('stroke-dasharray','4 6');svg.appendChild(ln)})}
+HOOK.Platform=drawHub;
+window.addEventListener('resize',function(){if(CH[cur]==='Platform')drawHub()});
+var start=CH.map(slug).indexOf(decodeURIComponent(String(location.hash).slice(1)));show(start>0?start:0);
+})();
+</script>
+
+</body>
+</html>

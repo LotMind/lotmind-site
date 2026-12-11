@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (Google Analytics, lotmind.ai property) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXP93TDT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Every paid order on its way out: pull the pieces in bin order, let Lotti pick the box, compare your carrier rates, print the label and the buyer hears about it.">
+<link rel="canonical" href="https://lotmind.ai/preview/ship/">
+<meta property="og:title" content="LotMind Ship Preview | LotMind">
+<meta property="og:description" content="Every paid order on its way out: pull the pieces in bin order, let Lotti pick the box, compare your carrier rates, print the label and the buyer hears about it.">
+<meta property="og:url" content="https://lotmind.ai/preview/ship/">
+<meta property="og:image" content="https://lotmind.ai/preview/lotti.png">
+<title>LotMind Ship Preview | LotMind</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{--bg:#081127;--navy:#0C1A3E;--card:#14285A;--card2:#0F2150;--line:rgba(90,211,211,.18);--line2:rgba(255,255,255,.10);--teal:#1FB5B5;--teal2:#5AD3D3;--ink:#FFFFFF;--ink2:#C9D6E8;--mut:#93A3BD;--ok:#5FD08F;--red:#FF5A6E;--gold:#FFC56B;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{background:radial-gradient(1200px 700px at 80% -10%,rgba(31,181,181,.14),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(20,40,90,.9),transparent 60%),var(--bg);color:var(--ink);font:400 15px/1.5 'Public Sans',Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+h1,h2,h3{font-family:Poppins,Arial,sans-serif;margin:0;text-wrap:balance;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 110px}
+.top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px Poppins,Arial,sans-serif;flex-wrap:wrap}
+.brand svg{width:34px;height:32px;filter:drop-shadow(0 0 10px rgba(31,181,181,.5))}
+.soon{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--navy);background:var(--gold);border-radius:999px;padding:3px 9px}
+.tag{font:600 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:999px;padding:5px 10px}
+.kick{font:700 12px 'Public Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin:28px 0 6px}
+.ch h2{font-size:clamp(26px,4vw,40px);line-height:1.1}
+.sub{color:var(--ink2);margin:8px 0 22px;max-width:62ch}
+.ch{display:none;animation:fade .45s ease}.ch.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel{background:linear-gradient(170deg,rgba(20,40,90,.85),rgba(12,26,62,.85));border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);min-width:0}
+.plab{font:700 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.ptitle{font:700 18px Poppins;margin:2px 0 12px}
+.btn{font:700 14px 'Public Sans';border-radius:999px;padding:11px 18px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn.go{background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--navy);border-color:transparent;box-shadow:0 8px 20px -8px rgba(31,181,181,.7)}
+.btn.sm{padding:7px 12px;font-size:12px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.mono{font-family:'JetBrains Mono',monospace}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media (max-width:820px){.grid2{grid-template-columns:1fr}}
+.hero{padding:7vh 0 2vh;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.02}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--ink2);max-width:58ch;margin:16px 0 10px}
+.hero .tl{font:600 17px Poppins;color:var(--teal2);margin-bottom:22px}
+.hero .me{max-height:440px;max-width:100%;width:auto;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(31,181,181,.3));animation:sway 5s ease-in-out infinite}
+.hero .steps{grid-column:1/-1}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero .me{max-height:260px}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:34px}
+.step{border:1px solid var(--line2);border-radius:14px;padding:12px;background:rgba(255,255,255,.03);cursor:pointer}
+.step b{display:block;font:700 12px 'JetBrains Mono';color:var(--teal2)}
+.step span{font:600 14px Poppins}
+@keyframes sway{50%{transform:rotate(-1deg) translateY(-2px)}}
+@keyframes talk{50%{transform:translateY(-4px) rotate(1deg)}}
+.ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:22px;background:rgba(31,181,181,.12);flex:none}
+.ok{color:var(--ok);font:700 12px 'Public Sans'}
+.bad{color:var(--red);font:700 12px 'Public Sans'}
+.kpis{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.kpi{border:1px solid var(--line2);border-radius:12px;padding:8px 12px;background:rgba(255,255,255,.03)}
+.kpi b{display:block;font:800 20px Poppins}.kpi span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.card{display:flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:10px;padding:7px 8px;margin-bottom:6px;background:rgba(255,255,255,.03);font-size:13px;animation:fade .35s;flex-wrap:wrap}
+.card .ic{width:30px;height:30px;font-size:16px}
+.card .p{margin-left:auto;font-weight:700}
+.card .s{display:block;color:var(--mut);font-size:11px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.tile{border:1px solid var(--line2);border-radius:14px;padding:10px 12px;background:rgba(255,255,255,.03);transition:border-color .3s,box-shadow .3s}
+.tile b{display:block;font:800 28px Poppins;line-height:1.1}.tile span{font-size:12px;color:var(--mut)}
+.tile.hot{border-color:var(--teal2);box-shadow:0 0 18px rgba(31,181,181,.35)}
+.row{display:flex;align-items:center;gap:10px;padding:9px 4px;border-bottom:1px solid var(--line2);flex-wrap:wrap}
+.row .q{margin-left:auto;font-weight:700}
+.inp{background:rgba(255,255,255,.06);border:1px solid var(--line2);border-radius:10px;color:#fff;padding:10px 12px;font:500 14px 'Public Sans';min-width:0;width:100%}
+.inp:focus{outline:2px solid var(--teal);outline-offset:1px}
+.picks{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.pick{font:600 12px 'Public Sans';border:1px solid var(--line2);border-radius:999px;padding:6px 11px;background:none;color:var(--ink2);cursor:pointer}
+.pick:hover{border-color:var(--teal)}.pick.on{border-color:var(--teal2);color:#fff;background:rgba(31,181,181,.16)}
+.note{margin-top:10px;font-size:13px;color:var(--ink2);min-height:20px}
+.note.bad{color:var(--red);font-size:13px}
+.lsay{display:flex;align-items:flex-end;gap:10px;margin-bottom:12px}
+.lsay img{height:170px;width:auto;flex:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(31,181,181,.25));transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.lsay img.talk{animation:talk .5s ease-in-out 4}
+.bub{position:relative;background:#fff;color:#0C1A3E;border-radius:16px;padding:10px 14px;font:500 14px/1.45 'Public Sans';margin-bottom:56px;box-shadow:0 14px 30px -12px rgba(0,0,0,.6);min-width:0;flex:1}
+.bub:before{content:"";position:absolute;left:-8px;bottom:18px;border:8px solid transparent;border-right-color:#fff;border-left:0}
+.bub b.who{display:block;font:700 10px 'Public Sans';letter-spacing:.14em;color:var(--teal)}
+@media (max-width:420px){.lsay img{height:120px}.bub{margin-bottom:30px;font-size:13px}}
+.lbl{background:#fff;color:#111;border-radius:6px;padding:8px;font-family:'Public Sans',Arial,sans-serif}
+.qr{display:block;width:64px;height:64px}
+.phone{border:2px solid #2B3E6E;border-radius:30px;padding:10px;background:#050B1C;box-shadow:0 30px 50px -20px rgba(0,0,0,.7);max-width:340px;width:100%;margin:0 auto}
+.phone .scr{border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#132656,#0A1531);min-height:430px;display:flex;flex-direction:column}
+.hub{position:relative;height:460px}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:50%;display:grid;place-items:center;text-align:center;border:1px solid var(--teal);background:radial-gradient(circle,rgba(31,181,181,.2),rgba(12,26,62,.9));box-shadow:0 0 60px rgba(31,181,181,.3)}
+.hub .core .mono{font-size:18px;color:var(--teal2)}
+.hub .core small{display:block;color:var(--mut);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.node{position:absolute;transform:translate(-50%,-50%);width:170px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(20,40,90,.9);cursor:pointer}
+.node b{font:700 15px Poppins;display:block}.node span{font-size:11px;color:var(--mut)}
+.node.on{border-color:var(--teal2);box-shadow:0 0 24px rgba(31,181,181,.4)}
+.node.me{border-color:var(--gold)}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.say{margin-top:14px;min-height:48px;color:var(--ink2)}
+@media (max-width:700px){.hub{height:auto;display:flex;flex-direction:column;gap:8px}.hub .core,.node{position:static;transform:none;width:auto;height:auto;border-radius:14px;padding:12px}.hub svg{display:none}}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(8,17,39,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line2);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:8px}
+.chips{display:flex;gap:6px;flex:1;overflow-x:auto;min-width:0}
+.chip{flex:1;min-width:84px;background:none;border:0;color:var(--mut);cursor:pointer;text-align:left;padding:4px 2px;font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase}
+.chip i{display:block;height:3px;border-radius:3px;background:var(--line2);margin-top:5px;overflow:hidden}
+.chip i:after{content:"";display:block;height:100%;width:0;background:var(--teal);transition:width .4s}
+.chip.done i:after,.chip.on i:after{width:100%}.chip.on{color:#fff}
+.syn{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:6px;padding:4px 7px;white-space:nowrap}
+@media (max-width:600px){.syn{display:none}}
+.nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+/* LotMind Ship */
+.pk{display:flex;gap:10px;align-items:center;padding:9px 6px;border-bottom:1px solid var(--line2);font-size:13px;cursor:pointer;border-radius:8px;flex-wrap:wrap}
+.pk:hover{background:rgba(255,255,255,.04)}
+.pk .bin{font:700 12px 'JetBrains Mono';color:var(--teal2);width:44px;flex:none}
+.pk .w{flex:1;min-width:120px}.pk .w span{display:block;font-size:11px;color:var(--mut)}
+.pk .cb{width:22px;height:22px;border-radius:6px;border:2px solid var(--line);display:grid;place-items:center;flex:none;font-size:13px}
+.pk.got{opacity:.6}.pk.got .cb{background:var(--ok);border-color:var(--ok);color:var(--navy)}
+.ord{border:1px solid var(--line2);border-radius:12px;padding:9px 10px;margin-bottom:8px;font-size:13px;animation:fade .35s}
+.ord b.o{font:700 12px 'JetBrains Mono';color:var(--teal2)}
+.ord .s{color:var(--mut);font-size:12px}
+.ord.tog{border-color:var(--teal2);background:rgba(31,181,181,.08)}
+.dims{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.dims label{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut);display:flex;flex-direction:column;gap:4px;min-width:0}
+.dims .wide{grid-column:1/-1}
+@media (max-width:480px){.dims{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.inp.filled{border-color:var(--teal2);box-shadow:0 0 0 3px rgba(31,181,181,.18);transition:box-shadow .6s}
+select.inp{appearance:auto}
+.flags{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.fl{border:1px solid var(--line2);border-radius:10px;padding:8px 10px;font-size:13px;display:flex;gap:8px;align-items:center}
+.fl.warn{border-color:rgba(255,197,107,.55);background:rgba(255,197,107,.07)}
+.rate{display:flex;gap:10px;align-items:center;border:1px solid var(--line2);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer;animation:fade .35s;flex-wrap:wrap}
+.rate:hover{border-color:var(--teal)}.rate.on{border-color:var(--teal2);background:rgba(31,181,181,.1)}
+.rate .w{flex:1;min-width:120px}.rate .w span{display:block;font-size:12px;color:var(--mut)}
+.rate .p{font:800 20px Poppins}
+.confirm{border:1px solid var(--gold);border-radius:14px;padding:12px;margin-top:10px;background:rgba(255,197,107,.06);animation:fade .35s}
+.slabel{max-width:330px;margin:0 auto;border:2px solid #111;border-radius:6px;padding:12px;font-size:12px;line-height:1.35;animation:fade .4s}
+.slabel .hd{display:flex;justify-content:space-between;font:800 13px 'Public Sans';border-bottom:2px solid #111;padding-bottom:6px;margin-bottom:6px}
+.slabel .to{font:700 14px 'Public Sans';margin:8px 0}
+.slabel .bars{height:58px;margin:8px 0 4px;background:repeating-linear-gradient(90deg,#111 0 2px,#fff 2px 4px,#111 4px 5px,#fff 5px 8px,#111 8px 11px,#fff 11px 12px)}
+.slabel .tn{font:700 12px 'JetBrains Mono';text-align:center;letter-spacing:.06em}
+.done{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.trk{display:flex;gap:10px;align-items:center;border:1px solid var(--line2);border-radius:12px;padding:9px 10px;margin-bottom:8px;font-size:13px;flex-wrap:wrap}
+.trk .w{flex:1;min-width:140px}.trk .w span{display:block;font-size:11px;color:var(--mut)}
+.trk .st{font:700 12px 'Public Sans';color:var(--teal2)}
+.trk.arr .st{color:var(--ok)}.trk.quiet{border-color:rgba(255,197,107,.5)}
+.bars2{display:flex;align-items:flex-end;gap:10px;height:150px;margin-top:10px;border-bottom:1px solid var(--line2);position:relative}
+.bars2 .b{flex:1;background:linear-gradient(180deg,var(--teal2),var(--teal));border-radius:6px 6px 0 0;transition:height .5s;position:relative;min-width:0}
+.bars2 .b span{position:absolute;top:-20px;left:0;right:0;text-align:center;font:700 12px Poppins}
+.bars2 .goal{position:absolute;left:0;right:0;border-top:2px dashed var(--gold)}
+.bars2 .goal i{position:absolute;right:0;top:-18px;font:700 10px 'Public Sans';color:var(--gold);font-style:normal}
+.blab{display:flex;gap:10px}.blab span{flex:1;text-align:center;font-size:11px;color:var(--mut)}
+</style>
+<style>
+.soon{font:700 10px 'Public Sans',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#FFC56B;border:1px solid rgba(255,197,107,.45);background:rgba(255,197,107,.08);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.kick .soon{margin-left:8px;display:inline-block;vertical-align:1px}
+.topr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.allp{font:600 13px 'Public Sans',Arial,sans-serif;color:#5AD3D3;text-decoration:none;white-space:nowrap}
+.allp:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+ <div class="top">
+  <div class="brand"><svg viewBox="0 0 66 62" aria-hidden="true"><g fill="none" stroke="#5AD3D3" stroke-width="3" stroke-linecap="round"><path d="M33 58V30M33 30l-14-12M33 30l14-12M19 18l-8-8M19 18l2-11M47 18l8-8M47 18l-2-11M33 30V8"/></g><g fill="#1FB5B5"><circle cx="11" cy="10" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="33" cy="6" r="4"/><circle cx="45" cy="6" r="4"/><circle cx="55" cy="10" r="4"/></g></svg>LotMind Ship</div>
+  <span class="topr"><a class="allp" href="/preview/" target="_top">← All previews</a><span class="tag">Product preview · made-up data</span></span>
+ </div>
+
+ <!-- 1 -->
+ <section class="ch on">
+  <div class="hero"><div>
+   <div class="kick">LotMind Ship</div>
+   <h1>Paid today. <em>Out the door.</em></h1>
+   <p>Every paid order on its way out: pull the pieces in bin order, let Lotti pick the box, compare your carrier rates, print the label and the buyer hears about it.</p>
+   <div class="tl">Packed, labeled, out the door.</div>
+   <div class="nav"><button class="btn go" data-go="1">Start the tour →</button></div>
+   </div>
+   <img class="me" src="../lotti.png" alt="Lotti, the LotMind AI">
+   <div class="steps" id="steps"></div>
+  </div>
+ </section>
+
+ <!-- 2 -->
+ <section class="ch">
+  <div class="kick">02 · To ship</div>
+  <h2>Pull the pieces in bin order.</h2>
+  <p class="sub">Open Ops, then Ship. The tiles say what’s waiting. The pick list walks the floor in bin order; tap each piece as you pull it.</p>
+  <div class="tiles" id="tiles"></div>
+  <div class="grid2" style="margin-top:18px">
+   <div class="panel"><div class="plab">Pick list · bin order</div><div class="ptitle" id="phead">0 of 5 pulled</div><div id="picks"></div></div>
+   <div class="panel"><div class="plab">Paid orders · to ship</div><div class="ptitle">5 orders, 4 buyers</div><div id="orders"></div>
+    <div class="nav"><button class="btn" id="together">Ship @rackrunner’s wins together</button></div><div class="note" id="tnote">@rackrunner won two lots. Each win kept its own 48 hours to pay; both are paid.</div></div>
+  </div>
+ </section>
+
+ <!-- 3 -->
+ <section class="ch">
+  <div class="kick">03 · Box it</div>
+  <h2>Lotti picks the box. You can change anything.</h2>
+  <p class="sub">She fills in the weight, size and box from what’s in the parcel, plus the ship day and any flags. Her estimate only fills in; every number is yours to change.</p>
+  <div class="grid2">
+   <div class="panel">
+    <div class="lsay"><img id="sl-i" src="../lotti.png" alt="Lotti, the LotMind AI"><div class="bub"><b class="who">LOTTI</b><span id="sl-t">Press the button and I’ll size this parcel from what’s in it.</span></div></div>
+    <div class="nav" style="margin-top:0"><button class="btn go" id="est">✨ Let Lotti estimate</button></div>
+   </div>
+   <div class="panel">
+    <div class="plab">Parcel · @rackrunner</div><div class="ptitle" id="ptitle">Orders #1051 + #1052</div>
+    <div class="card"><span class="ic">🥾</span><span>Leather chelsea boots · 10<span class="s">LM-L-004874 · bin B-14</span></span><span class="p">$240</span></div>
+    <div class="card"><span class="ic">🧶</span><span>Merino crew sweater · M<span class="s">LM-L-004871 · bin B-14</span></span><span class="p">$170</span></div>
+    <div class="dims">
+     <label class="wide">Box<select class="inp" id="box"><option value="">Choose a box</option><option value="s">Small · 12 × 9 × 4 in</option><option value="m">Medium · 16 × 12 × 8 in</option><option value="l">Large · 20 × 16 × 12 in</option></select></label>
+     <label>Weight lb<input class="inp" id="wt" inputmode="decimal"></label><label>L in<input class="inp" id="dl" inputmode="numeric"></label><label>W in<input class="inp" id="dw" inputmode="numeric"></label><label>H in<input class="inp" id="dh" inputmode="numeric"></label>
+    </div>
+    <div class="flags" id="flags"></div>
+    <div class="nav"><button class="btn go" id="torates" disabled>Get rates →</button></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- 4 -->
+ <section class="ch">
+  <div class="kick">04 · Label<span class="soon">Coming soon</span></div>
+  <h2>Pick a rate. Confirm. Print.</h2>
+  <p class="sub">Rates come from your own carrier accounts. A confirm step always shows the exact price before a label is bought. Then the order is marked shipped and the buyer is told.</p>
+  <div class="grid2">
+   <div class="panel"><div class="plab">Rates for this parcel</div><div class="ptitle" id="rhead">Medium box · 6 lb</div><div id="rates"></div><div id="conf"></div></div>
+   <div class="panel"><div class="plab">Label</div><div class="ptitle" id="lhead">Not bought yet</div><div id="lbl"><div class="note">Pick a rate and confirm it.</div></div><div class="done" id="after"></div></div>
+  </div>
+ </section>
+
+ <!-- 5 -->
+ <section class="ch">
+  <div class="kick">05 · On the road</div>
+  <h2>Track it until it lands.</h2>
+  <p class="sub">Everything on the road in one list. A parcel with no carrier update for 10 days is marked arrived on its own. Your shipping numbers sit against a days-to-ship goal: 2 days, overdue after 3.</p>
+  <div class="grid2">
+   <div class="panel"><div class="plab">On the road</div><div class="ptitle" id="rdhead">4 parcels</div><div id="road"></div><div class="nav"><button class="btn go" id="skip">⏱ Skip ahead 10 days</button></div></div>
+   <div class="panel"><div class="plab">Shipping numbers · average days to ship</div><div class="picks" id="per"></div>
+    <div class="bars2" id="bars"></div><div class="blab" id="blab"></div>
+    <div class="kpis" style="margin-top:12px"><div class="kpi"><span>Shipped</span><b id="ns">0</b></div><div class="kpi"><span>On time</span><b id="no">0%</b></div><div class="kpi"><span>Overdue now</span><b id="nd">0</b></div></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- last -->
+ <section class="ch">
+  <div class="kick">06 · One record</div>
+  <h2>Every app, one record.</h2>
+  <p class="sub">The parcel carries the same record the lot was born with. Tap an app to see what it did.</p>
+  <div class="panel"><div class="hub" id="hub"><svg id="lines" aria-hidden="true"></svg><div class="core"><div><small>One record</small><div class="mono">LM-L-004874</div><small>paid · picked · labelled · on the road</small></div></div></div>
+   <div class="say" id="say">Tap an app around the record.</div></div>
+  <div class="nav"><a class="btn go" href="https://lotmind.ai" target="_blank" rel="noopener">See LotMind Ship on lotmind.ai →</a><button class="btn" data-go="0">Start over</button></div>
+ </section>
+</div>
+
+<div class="bar"><div class="in"><div class="chips" id="chips"></div><button class="btn" id="prev" aria-label="Back">←</button><button class="btn go" id="next">Next →</button><span class="syn">Made-up data</span></div></div>
+
+<script>
+(function(){
+var CH=["Intro","To ship","Box it","Label","On the road","One record"];
+var ME="LotMind Ship";
+var APPS=[["LotMind Store","Took the payment; the paid order landed on Ship’s To ship list."],["LotMind Live","Two wins on one show; ship my wins together let the buyer pay shipping once."],["LotMind Flex Bins","Put the pick list in bin order: B-14 for both pieces."],["LotMind Labels","The lot label’s bin told the packer where to look."],["LotMind Ship","Lotti sized the box, you picked the rate and the label printed."],["LotMind Sales","Freight quotes waiting go back to sales as a link to write the order."],["LotMind Books","The label’s cost posts to the books as freight out."]];
+var cur=0,secs=[].slice.call(document.querySelectorAll('.ch'));
+var chips=document.getElementById('chips'),steps=document.getElementById('steps'),HOOK={};
+function $(id){return document.getElementById(id)}
+var money=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+var money2=function(n){return '$'+n.toFixed(2)};
+function slug(n){return n.toLowerCase().replace(/[^a-z0-9]+/g,'-')}
+CH.forEach(function(n,i){var b=document.createElement('button');b.className='chip';b.innerHTML='0'+(i+1)+' '+n+'<i></i>';b.onclick=function(){show(i)};chips.appendChild(b);
+ if(i){var s=document.createElement('div');s.className='step';s.innerHTML='<b>0'+(i+1)+'</b><span>'+n+'</span>';s.onclick=function(){show(i)};steps.appendChild(s)}});
+function show(i){cur=Math.max(0,Math.min(CH.length-1,i));secs.forEach(function(s,j){s.classList.toggle('on',j===cur)});
+ [].forEach.call(chips.children,function(c,j){c.classList.toggle('on',j===cur);c.classList.toggle('done',j<cur)});
+ $('prev').disabled=cur===0;$('next').textContent=cur===CH.length-1?'Start over ↺':'Next →';
+ window.scrollTo({top:0,behavior:'smooth'});if(HOOK[CH[cur]])HOOK[CH[cur]]();
+ try{history.replaceState(null,'','#'+slug(CH[cur]))}catch(e){}}
+$('prev').onclick=function(){show(cur-1)};
+$('next').onclick=function(){show(cur===CH.length-1?0:cur+1)};
+[].forEach.call(document.querySelectorAll('[data-go]'),function(b){b.onclick=function(){show(+b.dataset.go)}});
+document.addEventListener('keydown',function(e){var t=e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+function talk(id,t){var b=$(id+'-t');if(b)b.innerHTML=t;var im=$(id+'-i');if(im){im.classList.remove('talk');void im.offsetWidth;im.classList.add('talk')}}
+function hash(s){var h=7;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))&0x7fffffff;return h||7}
+function qr(seed,cls){var n=21,s=hash(String(seed)),p='';function r(){s=(s*1103515245+12345)&0x7fffffff;return s/0x7fffffff}
+ function fin(x,y){p+='M'+x+' '+y+'h7v7h-7zM'+(x+1)+' '+(y+1)+'v5h5v-5zM'+(x+2)+' '+(y+2)+'h3v3h-3z'}
+ fin(0,0);fin(14,0);fin(0,14);
+ for(var y=0;y<n;y++)for(var x=0;x<n;x++){if((x<8&&y<8)||(x>12&&y<8)||(x<8&&y>12))continue;if(r()<.5)p+='M'+x+' '+y+'h1v1h-1z'}
+ return '<svg class="qr'+(cls?' '+cls:'')+'" viewBox="-1 -1 23 23" aria-label="QR code"><rect x="-1" y="-1" width="23" height="23" fill="#fff"/><path d="'+p+'" fill="#111" fill-rule="evenodd"/></svg>'}
+
+
+/* ---- 02 to ship ---- */
+var TL=[['To ship',5],['Freight quotes waiting',1],['Not located',0],['On the road',14],['Shipping problems',0]];
+(function(){var el=$('tiles');TL.forEach(function(t){el.insertAdjacentHTML('beforeend','<div class="tile"><b>'+t[1]+'</b><span>'+t[0]+'</span></div>')})})();
+var PK=[['A-12','👖','Selvedge denim jeans · 32','#1053 · @solekeeper'],['B-12','👟','Canvas high-tops · 9','#1054 · @indigo.hunter'],['B-14','🥾','Leather chelsea boots · 10','#1051 · @rackrunner'],['B-14','🧶','Merino crew sweater · M','#1052 · @rackrunner'],['C-15','🧥','Wool-blend overcoat · L','#1055 · @thriftatlas']],got=[];
+function drawPicks(){var el=$('picks');el.innerHTML='';PK.forEach(function(p,i){var d=document.createElement('div');d.className='pk'+(got.indexOf(i)>=0?' got':'');d.setAttribute('role','button');d.tabIndex=0;
+ d.innerHTML='<span class="cb">'+(got.indexOf(i)>=0?'✓':'')+'</span><span class="bin">'+p[0]+'</span><span>'+p[1]+'</span><div class="w">'+p[2]+'<span>'+p[3]+'</span></div>';
+ d.onclick=function(){var k=got.indexOf(i);if(k>=0)got.splice(k,1);else got.push(i);drawPicks()};d.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();d.onclick()}};el.appendChild(d)});
+ $('phead').textContent=got.length===PK.length?'✓ All 5 pulled':got.length+' of 5 pulled'}
+drawPicks();
+var tog=false;
+function drawOrders(){var el=$('orders');el.innerHTML='';
+ var O=[['#1051','@rackrunner','Leather chelsea boots','$240'],['#1052','@rackrunner','Merino crew sweater','$170'],['#1053','@solekeeper','Selvedge denim jeans','$95'],['#1054','@indigo.hunter','Canvas high-tops','$80'],['#1055','@thriftatlas','Wool-blend overcoat','$150']];
+ if(tog){el.insertAdjacentHTML('beforeend','<div class="ord tog"><b class="o">#1051 + #1052</b> · @rackrunner<div>Chelsea boots + merino sweater</div><div class="s">One address · one label · pieces listed in bin order (B-14, B-14)</div></div>');O=O.slice(2)}
+ O.forEach(function(o){el.insertAdjacentHTML('beforeend','<div class="ord"><b class="o">'+o[0]+'</b> · '+o[1]+'<span style="float:right;font-weight:700">'+o[3]+'</span><div class="s">'+o[2]+' · paid</div></div>')})}
+drawOrders();
+$('together').onclick=function(){tog=true;drawOrders();this.disabled=true;$('tnote').innerHTML='✓ Two orders, one box, one label. The buyer paid shipping once.'};
+
+/* ---- 03 box it ---- */
+var BOX={s:[12,9,4],m:[16,12,8],l:[20,16,12]};
+function flags(){var w=parseFloat($('wt').value)||0,v=410,el=$('flags');el.innerHTML='';
+ el.insertAdjacentHTML('beforeend','<div class="fl">📅 Ships today · cutoff 3:00 PM</div>');
+ el.insertAdjacentHTML('beforeend','<div class="fl">🎁 Over your $150 free-shipping line: buyer paid $0 shipping</div>');
+ if(v>=400||w>=20)el.insertAdjacentHTML('beforeend','<div class="fl warn">✍️ Big parcel ($410, over your $400 line): Lotti flags it for signature and insurance</div>');
+ $('torates').disabled=!($('box').value&&w>0)}
+$('est').onclick=function(){var b=this;b.disabled=true;talk('sl','Boots in their own shoe box plus a folded sweater. I’d use the <b>Medium box, 16 × 12 × 8 in</b>, about <b>6 lb</b> packed. It’s $410 of goods, so I’m flagging signature and insurance.');
+ var F=[['box','m'],['wt','6'],['dl','16'],['dw','12'],['dh','8']];F.forEach(function(f,i){setTimeout(function(){var e=$(f[0]);e.value=f[1];e.classList.add('filled');setTimeout(function(){e.classList.remove('filled')},700);if(i===F.length-1){flags();b.disabled=false;b.textContent='✨ Estimate again'}},200+i*180)})};
+$('box').onchange=function(){var d=BOX[this.value];if(d){$('dl').value=d[0];$('dw').value=d[1];$('dh').value=d[2]}flags()};
+['wt','dl','dw','dh'].forEach(function(id){$(id).addEventListener('input',flags)});
+$('torates').onclick=function(){show(3)};
+
+/* ---- 04 label ---- */
+var pick=-1,bought=false;
+function rates(){var w=parseFloat($('wt').value)||6,bx=$('box').value||'m',nm={s:'Small box',m:'Medium box',l:'Large box'}[bx]||'Medium box',bump={s:0,m:1.5,l:4}[bx]||1.5;
+ $('rhead').textContent=nm+' · '+w+' lb';var base=6.4+w*.9+bump;
+ return [['Ground','3–5 days',base],['2-Day','Arrives Monday',base*1.85],['Overnight','Arrives tomorrow',base*4.1]].map(function(r){return [r[0],r[1],Math.round(r[2]*20)/20]})}
+function drawRates(){if(bought)return;var R=rates(),el=$('rates');el.innerHTML='';R.forEach(function(r,i){var d=document.createElement('div');d.className='rate'+(i===pick?' on':'');d.setAttribute('role','button');d.tabIndex=0;
+ d.innerHTML='<div class="w"><b>'+r[0]+'</b><span>'+r[1]+' · your carrier rate</span></div><span class="p">'+money2(r[2])+'</span>';
+ d.onclick=function(){pick=i;drawRates();confirmBox(R[i])};d.onkeydown=function(e){if(e.key==='Enter'){d.onclick()}};el.appendChild(d)})}
+function confirmBox(r){$('conf').innerHTML='<div class="confirm"><div class="plab" style="color:var(--gold)">Confirm</div><div style="margin:4px 0 10px">Buy a <b>'+r[0]+'</b> label for exactly <b>'+money2(r[2])+'</b>?</div><button class="btn go sm" id="buy">Buy label · '+money2(r[2])+'</button> <button class="btn sm" id="cancel">Cancel</button></div>';
+ $('cancel').onclick=function(){pick=-1;$('conf').innerHTML='';drawRates()};$('buy').onclick=function(){buy(r)}}
+function buy(r){bought=true;$('conf').innerHTML='';$('rates').innerHTML='<div class="card"><span class="ic">🏷️</span><span>'+r[0]+' · '+r[1]+'<span class="s">Bought for '+money2(r[2])+'</span></span></div>';
+ $('lhead').textContent='Printed · '+r[0];
+ $('lbl').innerHTML='<div class="lbl slabel"><div class="hd"><span>'+r[0].toUpperCase()+'</span><span>'+($('wt').value||6)+' LB</span></div><div>FROM: Harbor Bins Co.<br>1200 Dock Rd, Dayton, OH 45402</div><div class="to">SHIP TO: Sam Rivera<br>48 Maple Ave<br>Austin, TX 78704</div><div class="bars"></div><div class="tn">TRK 4871 0418 7104 1800</div></div>';
+ var A=[['✓','Orders #1051 + #1052 marked shipped'],['✉️','Email sent to @rackrunner with the carrier and tracking'],['💬','Text sent: this buyer said yes to order texts. No permission, no text.']];
+ $('after').innerHTML='';A.forEach(function(a,i){setTimeout(function(){$('after').insertAdjacentHTML('beforeend','<div class="fl">'+a[0]+' '+a[1]+'</div>')},300+i*350)});
+ setTimeout(function(){$('after').insertAdjacentHTML('beforeend','<div class="nav" style="margin-top:6px"><button class="btn sm" id="void">Void label</button><button class="btn go sm" id="toroad">On the road →</button></div>');
+  $('void').onclick=function(){bought=false;pick=-1;$('lbl').innerHTML='<div class="note">Label voided. Pick a rate to buy a new one.</div>';$('after').innerHTML='';$('lhead').textContent='Voided';drawRates()};
+  $('toroad').onclick=function(){show(4)}},1400)}
+HOOK['Label']=drawRates;
+
+/* ---- 05 on the road ---- */
+var ROAD=[['🥾🧶','#1051 + #1052 · @rackrunner','Picked up today','In transit'],['🧢','#1047 · @binqueen','Out for delivery','Out for delivery'],['🕯️','#1039 · @flipdad','Last update 6 days ago','No update'],['👢','#1044 · @resale.rae','In transit · Memphis, TN','In transit']];
+function drawRoad(after){var el=$('road');el.innerHTML='';ROAD.forEach(function(r,i){var st=r[3],cls='',sub=r[2];
+ if(after){if(i===2){st='It arrived';cls=' arr quiet';sub='No carrier update for 10 days · marked arrived on its own'}else{st='Delivered';cls=' arr';sub='Signed for at the door'}}
+ el.insertAdjacentHTML('beforeend','<div class="trk'+cls+'"><span class="ic" style="width:34px;height:34px;font-size:15px">'+r[0]+'</span><div class="w">'+r[1]+'<span>'+sub+'</span></div><span class="st">'+st+'</span></div>')});
+ $('rdhead').textContent=after?'0 on the road · 4 arrived':'4 parcels'}
+drawRoad(false);
+$('skip').onclick=function(){drawRoad(true);this.disabled=true};
+var PER={'7 days':[[1.4,1.8,2.6,1.2,1.6,1.1,1.9],38,92,0],'30 days':[[1.7,1.9,2.2,1.5,1.8,2.4,1.6],164,88,1],'90 days':[[2.1,1.9,1.8,1.7,1.6,1.5,1.4],471,85,1],'365 days':[[2.8,2.6,2.3,2.1,1.9,1.7,1.5],1820,81,1]};
+var LAB={'7 days':['Thu','Fri','Sat','Sun','Mon','Tue','Wed'],'30 days':['W1','W2','W3','W4','W5','W6','Now'],'90 days':['Sep','','Oct','','Nov','','Dec'],'365 days':['Q1','','Q2','','Q3','','Q4']};
+var per='30 days';
+function drawPer(){var el=$('per');el.innerHTML='';Object.keys(PER).forEach(function(k){var b=document.createElement('button');b.className='pick'+(k===per?' on':'');b.textContent=k;b.onclick=function(){per=k;drawPer()};el.appendChild(b)});
+ var P=PER[per],mx=3.5,bars=$('bars');bars.innerHTML='<div class="goal" style="bottom:'+(2/mx*100)+'%"><i>Goal 2 days</i></div>';
+ P[0].forEach(function(v){bars.insertAdjacentHTML('beforeend','<div class="b" style="height:'+(v/mx*100)+'%;'+(v>2?'background:linear-gradient(180deg,#FFD59A,#FFC56B)':'')+'"><span>'+v.toFixed(1)+'</span></div>')});
+ $('blab').innerHTML=LAB[per].map(function(l){return '<span>'+l+'</span>'}).join('');$('ns').textContent=P[1].toLocaleString('en-US');$('no').textContent=P[2]+'%';$('nd').textContent=P[3]}
+drawPer();
+
+
+function drawHub(){var h=$('hub');[].forEach.call(h.querySelectorAll('.node'),function(n){n.remove()});var svg=$('lines');svg.innerHTML='';
+ var W=h.clientWidth,H=h.clientHeight,cx=W/2,cy=H/2,rx=Math.min(W/2-100,380),ry=H/2-50;
+ APPS.forEach(function(a,i){var ang=-Math.PI/2+i*2*Math.PI/APPS.length,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  var n=document.createElement('div');n.className='node'+(a[0]===ME?' me':'');n.style.left=x+'px';n.style.top=y+'px';n.innerHTML='<b>'+a[0].replace('LotMind ','')+'</b><span>'+a[0]+'</span>';
+  n.onclick=function(){[].forEach.call(h.querySelectorAll('.node'),function(o){o.classList.remove('on')});n.classList.add('on');$('say').innerHTML='<b>'+a[0]+':</b> '+a[1]};h.appendChild(n);
+  var ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('x1',cx);ln.setAttribute('y1',cy);ln.setAttribute('x2',x);ln.setAttribute('y2',y);ln.setAttribute('stroke','rgba(90,211,211,.3)');ln.setAttribute('stroke-dasharray','4 6');svg.appendChild(ln)})}
+HOOK['One record']=drawHub;
+window.addEventListener('resize',function(){if(CH[cur]==='One record')drawHub()});
+var start=CH.map(slug).indexOf(String(location.hash).slice(1));show(start>0?start:0);
+})();
+</script>
+
+</body>
+</html>

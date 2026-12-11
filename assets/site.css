@@ -402,3 +402,16 @@ html,body{overflow-x:hidden}
 .lm-small{margin:0;font:400 13.5px/1.5 'JetBrains Mono',ui-monospace,Menlo,monospace;color:#4A5A73}
 .lm-crumbs{margin:0;font:400 13px/1.4 'JetBrains Mono',ui-monospace,Menlo,monospace;color:#4A5A73}
 .lm-crumbs a{color:#138C8C;text-decoration:none}
+/* See it work (Dec 10 2026): each app page embeds its product preview (made-up data) from /preview/<key>/ */
+.lm-try-frame{display:block;width:100%;height:760px;border:0;border-radius:18px;background:#081127;box-shadow:0 1px 2px rgba(12,26,62,.07),0 10px 22px -12px rgba(12,26,62,.28)}
+@media (max-width: 760px){.lm-try-frame{height:640px}}
+.lm-try-open{margin:-8px 0 0;font:600 15px/1.4 'Public Sans',system-ui,sans-serif}
+.lm-try-open a,.lm-see,.lm-see-all a{color:#138C8C;font-weight:600;text-decoration:none}
+.lm-try-open a:hover,.lm-see:hover,.lm-see-all a:hover{text-decoration:underline}
+.lm-see{font:600 15px/1.4 'Public Sans',system-ui,sans-serif;align-self:flex-start}
+.lm-see-all{margin:18px 0 0;text-align:center;font:400 16px/1.5 'Public Sans',system-ui,sans-serif}
+.lm-app-name{color:inherit;text-decoration:none}
+.lm-app-name:hover{color:#138C8C}
+.lm-app-links{margin:0;font:400 15px/1.5 'Public Sans',system-ui,sans-serif;color:#4A5A73}
+.lm-app-links a{color:#138C8C;font-weight:600;text-decoration:none}
+.lm-app-links a:hover{text-decoration:underline}

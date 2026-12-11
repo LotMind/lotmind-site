@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (Google Analytics, lotmind.ai property) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXP93TDT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Lotti plans the mailer, posts, texts and show promos from what sold, makes the pictures and short videos in your own brand, and waits for your OK on every piece. Then it all goes out on time.">
+<link rel="canonical" href="https://lotmind.ai/preview/studio/">
+<meta property="og:title" content="LotMind Marketing Preview | LotMind">
+<meta property="og:description" content="Lotti plans the mailer, posts, texts and show promos from what sold, makes the pictures and short videos in your own brand, and waits for your OK on every piece. Then it all goes out on time.">
+<meta property="og:url" content="https://lotmind.ai/preview/studio/">
+<meta property="og:image" content="https://lotmind.ai/preview/lotti.png">
+<title>LotMind Marketing Preview | LotMind</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{--bg:#081127;--navy:#0C1A3E;--card:#14285A;--card2:#0F2150;--line:rgba(90,211,211,.18);--line2:rgba(255,255,255,.10);--teal:#1FB5B5;--teal2:#5AD3D3;--ink:#FFFFFF;--ink2:#C9D6E8;--mut:#93A3BD;--ok:#5FD08F;--red:#FF5A6E;--gold:#FFC56B;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:radial-gradient(1200px 700px at 80% -10%,rgba(31,181,181,.14),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(20,40,90,.9),transparent 60%),var(--bg);color:var(--ink);font:400 15px/1.5 'Public Sans',Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+h1,h2,h3{font-family:Poppins,Arial,sans-serif;margin:0;text-wrap:balance;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 110px}
+.top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px Poppins,Arial,sans-serif;flex-wrap:wrap}
+.brand svg{width:34px;height:32px;filter:drop-shadow(0 0 10px rgba(31,181,181,.5))}
+.tag{font:600 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:999px;padding:5px 10px}
+.kick{font:700 12px 'Public Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin:28px 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ch h2{font-size:clamp(26px,4vw,40px);line-height:1.1}
+.sub{color:var(--ink2);margin:8px 0 22px;max-width:62ch}
+.ch{display:none;animation:fade .45s ease}.ch.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel{background:linear-gradient(170deg,rgba(20,40,90,.85),rgba(12,26,62,.85));border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);min-width:0}
+.plab{font:700 11px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.ptitle{font:700 18px Poppins;margin:2px 0 12px}
+.btn{font:700 14px 'Public Sans';border-radius:999px;padding:11px 18px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn.go{background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--navy);border-color:transparent;box-shadow:0 8px 20px -8px rgba(31,181,181,.7)}
+.btn.warn{background:linear-gradient(180deg,#FF7A88,var(--red));color:#fff;border-color:transparent}
+.btn.sm{padding:7px 12px;font-size:12px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.mono{font-family:'JetBrains Mono',monospace}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.grid3{grid-template-columns:1fr}}
+@media (max-width:820px){.grid2{grid-template-columns:1fr}}
+/* intro */
+.hero{padding:7vh 0 2vh;text-align:left;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.02}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--ink2);max-width:58ch;margin:16px 0 26px}
+.hero .tl{font:700 15px Poppins;color:var(--teal2);margin:-10px 0 22px}
+.hero .me{max-height:440px;max-width:100%;width:auto;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(31,181,181,.3));animation:sway 5s ease-in-out infinite}
+.hero .steps{grid-column:1/-1}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero .me{max-height:260px}}
+@keyframes sway{50%{transform:rotate(-1deg) translateY(-2px)}}
+@keyframes talk{50%{transform:translateY(-4px) rotate(1deg)}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:34px}
+.step{border:1px solid var(--line2);border-radius:14px;padding:12px;background:rgba(255,255,255,.03);cursor:pointer}
+.step b{display:block;font:700 12px 'JetBrains Mono';color:var(--teal2)}
+.step span{font:600 14px Poppins}
+/* pills */
+.pill{display:inline-block;font:700 10px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:3px 8px;vertical-align:middle}
+.pill.new{background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--navy)}
+.pill.soon{border:1px solid var(--gold);color:var(--gold)}
+.pill.ok{background:rgba(95,208,143,.14);color:var(--ok)}
+.pill.bad{background:rgba(255,90,110,.14);color:#FF8FA0}
+.pill.mid{background:rgba(255,197,107,.14);color:var(--gold)}
+.pill.dim{background:rgba(255,255,255,.07);color:var(--mut)}
+/* Lotti talking */
+.lsay{display:flex;align-items:flex-end;gap:10px;margin-top:14px}
+.lsay img{height:150px;width:auto;flex:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(31,181,181,.25));transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.lsay img.talk{animation:talk .5s ease-in-out 4}
+.bubble{position:relative;flex:1;min-width:0;background:rgba(12,26,62,.92);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:14px;margin-bottom:24px;box-shadow:0 0 22px rgba(31,181,181,.12)}
+.bubble b.w{display:block;color:var(--teal2);font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:480px){.lsay img{height:110px}}
+/* misc */
+.ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:22px;background:rgba(31,181,181,.12);flex:none}
+.card{display:flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:10px;padding:7px 8px;margin-bottom:6px;background:rgba(255,255,255,.03);font-size:12px;animation:fade .35s;min-width:0}
+.card .ic{width:30px;height:30px;font-size:16px}
+.card .p{margin-left:auto;font-weight:700;white-space:nowrap}
+.card .s{display:block;color:var(--mut);font-size:11px}
+.kpis{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.kpi{border:1px solid var(--line2);border-radius:12px;padding:8px 12px;background:rgba(255,255,255,.03)}
+.kpi b{display:block;font:800 20px Poppins}.kpi span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.row{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid var(--line2);font-size:14px;min-width:0}
+.row .v{margin-left:auto;font-weight:700;text-align:right;white-space:nowrap}
+.src{display:block;font-size:11px;color:var(--mut);font-weight:400}
+.fld{display:block;margin-bottom:10px}
+.fld span{display:block;font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+.fld input,.fld select{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:10px;color:#fff;padding:9px 10px;font:500 14px 'Public Sans'}
+.fld input:focus{outline:none;border-color:var(--teal2)}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.seg{display:inline-flex;gap:4px;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-radius:999px;padding:3px;flex-wrap:wrap}
+.seg button{background:none;border:0;color:var(--ink2);font:700 12px 'Public Sans';padding:6px 12px;border-radius:999px;cursor:pointer}
+.seg button.on{background:var(--teal);color:var(--navy)}
+.note{font-size:12px;color:var(--mut);margin-top:8px}
+.warnline{font-size:13px;color:var(--gold);margin-top:6px;min-height:18px}
+.big{font:800 34px Poppins;line-height:1.05}
+.phone{border:2px solid #2B3E6E;border-radius:30px;padding:10px;background:#050B1C;box-shadow:0 30px 50px -20px rgba(0,0,0,.7);max-width:340px;margin:0 auto;width:100%}
+.phone .scr{border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#132656,#0A1531);min-height:430px;display:flex;flex-direction:column}
+.beam{position:absolute;left:10%;right:10%;height:3px;background:var(--teal2);box-shadow:0 0 18px var(--teal2);top:20%;opacity:0;pointer-events:none}
+.scanning .beam{animation:beam 1.1s ease-in-out 2;opacity:1}
+@keyframes beam{0%{top:15%}50%{top:78%}100%{top:15%}}
+/* platform */
+.hub{position:relative;height:460px}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:50%;display:grid;place-items:center;text-align:center;border:1px solid var(--teal);background:radial-gradient(circle,rgba(31,181,181,.2),rgba(12,26,62,.9));box-shadow:0 0 60px rgba(31,181,181,.3)}
+.hub .core .mono{font-size:18px;color:var(--teal2)}
+.hub .core small{display:block;color:var(--mut);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.node{position:absolute;transform:translate(-50%,-50%);width:170px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(20,40,90,.9);cursor:pointer}
+.node b{font:700 15px Poppins;display:block}.node span{font-size:11px;color:var(--mut)}
+.node.on{border-color:var(--teal2);box-shadow:0 0 24px rgba(31,181,181,.4)}
+.node.me{border-color:var(--teal);background:rgba(31,181,181,.16)}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.say{margin-top:14px;min-height:48px;color:var(--ink2)}
+@media (max-width:700px){.hub{height:auto;display:flex;flex-direction:column;gap:8px}.hub .core,.node{position:static;transform:none;width:auto;height:auto;border-radius:14px;padding:12px}.hub svg{display:none}}
+/* chapter bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(8,17,39,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line2);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:8px}
+.chips{display:flex;gap:6px;flex:1;overflow-x:auto;min-width:0}
+.chip{flex:1;min-width:84px;background:none;border:0;color:var(--mut);cursor:pointer;text-align:left;padding:4px 2px;font:700 11px 'Public Sans';letter-spacing:.1em;text-transform:uppercase}
+.chip i{display:block;height:3px;border-radius:3px;background:var(--line2);margin-top:5px;overflow:hidden}
+.chip i:after{content:"";display:block;height:100%;width:0;background:var(--teal);transition:width .4s}
+.chip.done i:after,.chip.on i:after{width:100%}.chip.on{color:#fff}
+.syn{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line2);border-radius:6px;padding:4px 7px;white-space:nowrap}
+@media (max-width:600px){.syn{display:none}}
+.nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+/* intro */
+.hero{padding:7vh 0 2vh;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:20px;align-items:end}
+.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.02}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--ink2);max-width:58ch;margin:16px 0 10px}
+.hero .tl{font:600 15px Poppins;color:var(--teal2);margin:0 0 22px}
+.hero .me{max-height:440px;max-width:100%;width:auto;margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(31,181,181,.3));animation:sway 5s ease-in-out infinite;transform-origin:50% 100%}
+.hero .steps{grid-column:1/-1}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero .me{max-height:260px}}
+@keyframes sway{50%{transform:rotate(-1deg) translateY(-2px)}}@keyframes talk{50%{transform:translateY(-4px) rotate(1deg)}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:34px}
+.step{border:1px solid var(--line2);border-radius:14px;padding:12px;background:rgba(255,255,255,.03);cursor:pointer}
+.step b{display:block;font:700 12px 'JetBrains Mono';color:var(--teal2)}
+.step span{font:600 14px Poppins}
+.soon{font:700 10px 'Public Sans';letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(255,197,107,.5);border-radius:999px;padding:3px 8px}
+/* lotti with a bubble */
+.lt{display:flex;align-items:flex-end;gap:10px;min-width:0}
+.lt img{height:150px;width:auto;flex:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(31,181,181,.25));transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.lt img.talk{animation:talk .5s ease-in-out 4}
+.bub{position:relative;background:rgba(12,26,62,.92);border:1px solid var(--teal);border-radius:14px;padding:10px 12px;font-size:14px;margin-bottom:40px;min-width:0;box-shadow:0 0 22px rgba(31,181,181,.2)}
+.bub:before{content:"";position:absolute;left:-7px;bottom:14px;width:12px;height:12px;background:inherit;border-left:1px solid var(--teal);border-bottom:1px solid var(--teal);transform:rotate(45deg)}
+.bub b{display:block;color:var(--teal2);font:700 11px 'Public Sans';letter-spacing:.1em}
+@media (max-width:480px){.lt img{height:110px}.bub{margin-bottom:20px}}
+/* shared bits */
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.kpi{border:1px solid var(--line2);border-radius:12px;padding:8px 12px;background:rgba(255,255,255,.03);transition:border-color .3s}
+.kpi b{display:block;font:800 20px Poppins}.kpi span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.kpi.hot{border-color:var(--teal2);box-shadow:0 0 18px rgba(31,181,181,.3)}
+.ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:19px;background:rgba(31,181,181,.12);flex:none}
+.card{display:flex;align-items:center;gap:10px;border:1px solid var(--line2);border-radius:12px;padding:9px 10px;margin-bottom:8px;background:rgba(255,255,255,.03);font-size:13px;animation:fade .35s;min-width:0}
+.card .p{margin-left:auto;font-weight:700;white-space:nowrap}
+.card .s{display:block;color:var(--mut);font-size:12px}
+.card .grow{flex:1;min-width:0;overflow-wrap:anywhere}
+.card.sel{border-color:var(--teal2);background:rgba(31,181,181,.08)}
+.card.click{cursor:pointer}.card.click:hover{border-color:var(--teal)}
+.pill{display:inline-block;font:700 10px 'Public Sans';letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 8px;white-space:nowrap;background:rgba(255,255,255,.08);color:var(--ink2)}
+.pill.t{background:rgba(31,181,181,.16);color:var(--teal2)}.pill.g{background:rgba(95,208,143,.14);color:var(--ok)}
+.pill.o{background:rgba(255,197,107,.14);color:var(--gold)}.pill.r{background:rgba(255,90,110,.14);color:#FF8FA0}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select,textarea{font:500 14px 'Public Sans',Arial,sans-serif;color:var(--ink);background:rgba(8,17,39,.7);border:1px solid var(--line2);border-radius:10px;padding:9px 10px;max-width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal2)}
+input:disabled,select:disabled,textarea:disabled{opacity:.6}
+textarea{width:100%;min-height:110px;resize:vertical;line-height:1.45}
+label.f{display:block;font:700 11px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:10px 0 4px}
+.btn.sm{padding:7px 12px;font-size:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.grid3{grid-template-columns:1fr}}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th,.tbl td{padding:7px 6px;border-bottom:1px solid var(--line2);text-align:right;white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left;white-space:normal}
+.tbl th{font:700 10px 'Public Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.tbl tr.tot td{font-weight:800;color:var(--teal2)}
+.tbl td.flash{animation:flash 1s}
+@keyframes flash{0%{background:rgba(31,181,181,.35)}100%{background:transparent}}
+.scrollx{overflow-x:auto}
+/* platform */
+.hub{position:relative;height:460px}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:50%;display:grid;place-items:center;text-align:center;border:1px solid var(--teal);background:radial-gradient(circle,rgba(31,181,181,.2),rgba(12,26,62,.9));box-shadow:0 0 60px rgba(31,181,181,.3)}
+.hub .core .mono{font-size:18px;color:var(--teal2)}
+.hub .core small{display:block;color:var(--mut);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.node{position:absolute;transform:translate(-50%,-50%);width:170px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:10px;background:rgba(20,40,90,.9);cursor:pointer}
+.node b{font:700 15px Poppins;display:block}.node span{font-size:11px;color:var(--mut)}
+.node.on{border-color:var(--teal2);box-shadow:0 0 24px rgba(31,181,181,.4)}
+.node.me{border-color:var(--teal)}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.say{margin-top:14px;min-height:48px;color:var(--ink2)}
+@media (max-width:700px){.hub{height:auto;display:flex;flex-direction:column;gap:8px}.hub .core,.node{position:static;transform:none;width:auto;height:auto;border-radius:14px;padding:12px}.hub svg{display:none}}
+.brandchip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.brandchip .logo{background:#F5EEDC;border-radius:10px;padding:6px 10px;display:inline-flex}
+.brandchip .logo svg{height:26px;width:auto}
+.sw{width:18px;height:18px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:inline-block}
+.card.gone{opacity:.45}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line2);font-size:13px}
+.chk b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;flex:none}
+.chk.y b{background:rgba(95,208,143,.18);color:var(--ok)}.chk.n b{background:rgba(255,90,110,.18);color:#FF8FA0}
+.chk .s{display:block;color:var(--mut);font-size:12px}
+.mlots{max-height:330px;overflow-y:auto;padding-right:4px}
+.mail{background:#F5EEDC;color:#1F2A24;border-radius:12px;overflow:hidden;font-family:Georgia,'Times New Roman',serif;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.mail .mh{background:#fff;padding:12px;text-align:center;border-bottom:4px solid #1F4D3A}.mail .mh svg{height:34px;width:auto}
+.mail .ms{background:#1F4D3A;color:#F5EEDC;font:700 20px/1.25 Georgia,serif;padding:16px;text-align:center;overflow-wrap:anywhere}
+.mail .mg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
+.mail .mc{background:#fff;border-radius:8px;padding:10px;text-align:center;font-size:12px;min-width:0}
+.mail .mc b{display:block;color:#1F4D3A;font-size:13px}.mail .mc span{color:#5A6159;display:block}
+.mail .mi{font-size:34px;background:#EFE6D2;border-radius:6px;padding:8px 0;margin-bottom:6px}
+.mail .mp{font:700 18px Georgia,serif;color:#1F2A24;margin:4px 0}
+.mail .mb{background:#C8642B;color:#fff;border-radius:999px;padding:6px;font:700 12px Arial,sans-serif}
+.mail .mf{font:11px Arial,sans-serif;color:#6B6F66;text-align:center;padding:0 12px 12px}
+.costbox{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:14px;border:1px solid var(--line2);border-radius:12px;padding:10px 12px}
+.costbox b{font:800 24px Poppins;color:var(--teal2)}
+.meter{height:10px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:6px}.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--teal2));transition:width .5s}
+.media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mm{border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.03);animation:fade .4s}
+.mm.fresh{border-color:var(--teal2);box-shadow:0 0 20px rgba(31,181,181,.35)}
+.mmimg{position:relative;height:150px;display:grid;place-items:center;overflow:hidden}
+.mmimg .e{font-size:64px;filter:drop-shadow(0 10px 12px rgba(0,0,0,.35))}
+.mm.vid .mmimg .e{animation:spin 2.5s ease-in-out infinite}
+@keyframes spin{0%,100%{transform:rotate(-8deg) scale(1)}50%{transform:rotate(8deg) scale(1.08)}}
+.mmimg .lg{position:absolute;top:6px;left:6px;background:rgba(245,238,220,.92);border-radius:6px;padding:2px 5px}.mmimg .lg svg{height:14px;width:auto;display:block}
+.mmimg .cap{position:absolute;left:0;right:0;bottom:0;background:#1F4D3A;color:#F5EEDC;font:700 11px Georgia,serif;padding:5px 8px}
+.mmimg .play{position:absolute;top:6px;right:6px;background:rgba(0,0,0,.6);color:#fff;font:700 10px 'Public Sans';border-radius:6px;padding:2px 6px}
+.mmt{padding:7px 9px;font-size:12px;font-weight:600}.mmt .s{display:block;color:var(--mut);font:500 11px 'JetBrains Mono'}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tab{background:none;border:1px solid var(--line2);color:var(--mut);border-radius:999px;padding:6px 12px;font:700 12px 'Public Sans';cursor:pointer}
+.tab.on{color:var(--navy);background:var(--teal2);border-color:transparent}
+@media (max-width:420px){.mail .mg,.media{grid-template-columns:1fr}}
+</style>
+<style>
+.soon{font:700 10px 'Public Sans',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#FFC56B;border:1px solid rgba(255,197,107,.45);background:rgba(255,197,107,.08);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.kick .soon{margin-left:8px;display:inline-block;vertical-align:1px}
+.topr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.allp{font:600 13px 'Public Sans',Arial,sans-serif;color:#5AD3D3;text-decoration:none;white-space:nowrap}
+.allp:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+ <div class="top">
+  <div class="brand"><svg viewBox="0 0 66 62" aria-hidden="true"><g fill="none" stroke="#5AD3D3" stroke-width="3" stroke-linecap="round"><path d="M33 58V30M33 30l-14-12M33 30l14-12M19 18l-8-8M19 18l2-11M47 18l8-8M47 18l-2-11M33 30V8"/></g><g fill="#1FB5B5"><circle cx="11" cy="10" r="4"/><circle cx="21" cy="6" r="4"/><circle cx="33" cy="6" r="4"/><circle cx="45" cy="6" r="4"/><circle cx="55" cy="10" r="4"/></g></svg>LotMind Marketing</div>
+  <span class="topr"><a class="allp" href="/preview/" target="_top">← All previews</a><span class="tag">Product preview · made-up data</span></span>
+ </div>
+<!-- 1 -->
+ <section class="ch on" data-k="intro">
+  <div class="hero"><div>
+   <div class="kick">LotMind Marketing · Marketing Studio</div>
+   <h1>Your week of marketing, <em>planned by Monday.</em></h1>
+   <p>Lotti plans the mailer, posts, texts and show promos from what sold, makes the pictures and short videos in your own brand, and waits for your OK on every piece. Then it all goes out on time.</p>
+   <p class="tl">Lotti makes the noise.</p>
+   <div class="nav"><button class="btn go" data-go="1">Start the tour →</button></div>
+   </div>
+   <img class="me" src="../lotti.png" alt="Lotti, the LotMind AI">
+   <div class="steps" id="steps"></div>
+  </div>
+ </section>
+
+ <!-- 2 -->
+ <section class="ch" data-k="this week">
+  <div class="kick">02 · This week</div>
+  <h2>Monday morning, the plan is waiting.</h2>
+  <p class="sub">Lotti plans the week from what sold: who gets each piece, on which channel, when, and why. Approve it, drop it, or open it in Make. Nothing goes out without a person’s OK.</p>
+  <div class="row" style="justify-content:space-between;margin-bottom:12px"><div class="brandchip" id="bchip"></div><div class="row"><span class="pill t" id="wcount">0 of 5 approved</span><button class="btn go sm" id="apall">Approve all</button><button class="btn sm" id="undo" hidden>Undo</button></div></div>
+  <div class="grid2">
+   <div class="panel"><div class="plab">Week of Dec 14 · for Ridgeline Goods</div><div class="ptitle">Lotti’s plan</div><div id="plan"></div></div>
+   <div class="panel"><div class="plab">Why this piece</div><div class="ptitle" id="whyt">Tap a piece</div><div id="whyd" class="note" style="font-size:14px;color:var(--ink2)">Each piece says the lead lot or brand, who gets it, the channel, the time and the reason.</div>
+    <div class="lt" style="margin-top:14px"><img src="../lotti.png" alt="Lotti"><div class="bub" id="b1"><b>LOTTI</b><span>I planned this from last week’s sales, past mailer results and your booked show.</span></div></div></div>
+  </div>
+ </section>
+
+ <!-- 3 -->
+ <section class="ch" data-k="make">
+  <div class="kick">03 · Make</div>
+  <h2>Build the Friday mailer. Checks run as you type.</h2>
+  <p class="sub">Pick up to 12 lots and write the subject. Brands are the hero, and every price in the subject is that lot’s real Buy now price. The preview is in the seller’s own brand.</p>
+  <div class="grid2">
+   <div class="panel"><div class="plab">Friday mailer · Fri 9:00 AM · email</div><div class="ptitle">Lots in this mailer <span class="pill" id="lcount">0 / 12</span></div>
+    <div id="mlots" class="mlots"></div>
+    <label class="f" for="subj">Subject</label><input id="subj" style="width:100%" value="Northfork Denim selvedge jeans, $38 a pair">
+    <label class="f" for="aud">Who gets it</label><select id="aud" style="width:100%"><option>All buyers with marketing opt-in (2,140)</option><option>Bought denim in the last 90 days (380)</option><option>Bought boots in the last 90 days (260)</option></select>
+    <div class="plab" style="margin-top:14px">Checks</div><div id="checks"></div></div>
+   <div class="panel"><div class="plab">Live preview · what buyers see</div><div class="mail" id="mail"></div></div>
+  </div>
+ </section>
+
+ <!-- 4 -->
+ <section class="ch" data-k="pictures">
+  <div class="kick">04 · Pictures and video</div>
+  <h2>See the cost, then make it.</h2>
+  <p class="sub">Make a picture or a short video for any piece, in the store’s own look. The cost shows before you make anything, against a monthly budget, and everything is kept for good in the media library.</p>
+  <div class="grid2">
+   <div class="panel"><div class="plab">New picture or video</div><div class="ptitle">Make</div>
+    <label class="f" for="plot">Lot</label><select id="plot" style="width:100%"></select>
+    <div class="row"><div style="flex:1;min-width:140px"><label class="f" for="pkind">Kind</label><select id="pkind" style="width:100%"><option value="pic">Picture</option><option value="vid">Short video · 5 s</option></select></div>
+     <div style="flex:1;min-width:140px"><label class="f" for="pstyle">Style</label><select id="pstyle" style="width:100%"><option>Studio</option><option>Lifestyle</option><option>Flat lay</option></select></div></div>
+    <div class="costbox"><div><div class="plab">This costs</div><b id="pcost">$0.10</b></div><div style="flex:1"><div class="plab">Budget this month · <span id="pbud">$12.40 of $60 used</span></div><div class="meter"><i id="pmeter"></i></div></div></div>
+    <div class="row" style="margin-top:12px"><button class="btn go" id="pmake">✨ Make it</button></div>
+    <div class="lt" style="margin-top:12px"><img src="../lotti.png" alt="Lotti"><div class="bub" id="b2"><b>LOTTI</b><span>Pick a lot and I’ll shoot it in Ridgeline’s green and cream.</span></div></div></div>
+   <div class="panel"><div class="plab">Media library · kept for good</div><div class="ptitle">Made for Ridgeline Goods</div><div class="media" id="media"></div></div>
+  </div>
+ </section>
+
+ <!-- 5 -->
+ <section class="ch" data-k="send">
+  <div class="kick">05 · Test, OK, send<span class="soon">Coming soon</span></div>
+  <h2>Test it, OK it, watch what it sold.</h2>
+  <p class="sub">Send a test to the one test address; tests never count as sent. Checks run again at send time, so a piece repriced since its OK waits for an edit and a fresh OK.</p>
+  <div class="grid2">
+   <div class="panel"><div class="tabs"><button class="tab on" data-t="q">Going out</button><button class="tab" data-t="t">Tests <span id="tn">0</span></button></div>
+    <div id="tq"></div><div id="tt" hidden></div>
+    <div class="row" style="margin-top:10px"><button class="btn" id="test">✉️ Send a test of the mailer</button><button class="btn" id="repr">Reprice the lead lot</button><button class="btn go" id="skip">⏩ Skip to Friday 9:00 AM</button></div>
+    <div class="note" id="snote"></div></div>
+   <div class="panel"><div class="plab">Results</div><div class="ptitle">What it did</div><div class="kpis" id="res"></div><div id="rnote" class="note">Results show up after the pieces go out.</div></div>
+  </div>
+ </section>
+
+ <!-- 6 -->
+ <section class="ch" data-k="platform">
+  <div class="kick">06 · One record</div>
+  <h2>Every app, one record.</h2>
+  <p class="sub">Marketing works from the same lots, prices, buyers and shows as the rest of LotMind. Tap an app to see what it gave the Friday mailer.</p>
+  <div class="panel"><div class="hub" id="hub"><svg id="lines" aria-hidden="true"></svg><div class="core"><div><small>One record</small><div class="mono">LM-L-004870</div><small>listed · mailed · sold</small></div></div></div>
+   <div class="say" id="say">Tap an app around the record.</div></div>
+  <div class="nav"><a class="btn go" href="https://lotmind.ai" target="_blank" rel="noopener">See LotMind Marketing on lotmind.ai →</a><button class="btn" data-go="0">Start over</button></div>
+ </section>
+</div>
+
+<div class="bar"><div class="in"><div class="chips" id="chips"></div><button class="btn" id="prev" aria-label="Back">←</button><button class="btn go" id="next">Next →</button><span class="syn">Made-up data</span></div></div>
+
+<script>
+(function(){
+var cur=0,secs=[].slice.call(document.querySelectorAll('.ch'));
+var chips=document.getElementById('chips'),steps=document.getElementById('steps');
+var $=function(id){return document.getElementById(id)};
+var money=function(n){return (n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US')};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function init(){
+ CH.forEach(function(n,i){var b=document.createElement('button');b.className='chip';b.innerHTML='0'+(i+1)+' '+n+'<i></i>';b.onclick=function(){show(i)};chips.appendChild(b);
+  if(i){var s=document.createElement('div');s.className='step';s.innerHTML='<b>0'+(i+1)+'</b><span>'+n+'</span>';s.onclick=function(){show(i)};steps.appendChild(s)}});
+ $('prev').onclick=function(){show(cur-1)};
+ $('next').onclick=function(){show(cur===CH.length-1?0:cur+1)};
+ [].forEach.call(document.querySelectorAll('[data-go]'),function(b){b.onclick=function(){show(+b.dataset.go)}});
+ document.addEventListener('keydown',function(e){var t=e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+ window.addEventListener('resize',function(){if(CH[cur]==='Platform')drawHub()});
+ var start=CH.map(function(c){return c.toLowerCase().replace(/ /g,'-')}).indexOf(String(location.hash).slice(1));show(start>0?start:0);
+}
+function show(i){cur=Math.max(0,Math.min(CH.length-1,i));secs.forEach(function(s,j){s.classList.toggle('on',j===cur)});
+ [].forEach.call(chips.children,function(c,j){c.classList.toggle('on',j===cur);c.classList.toggle('done',j<cur)});
+ $('prev').disabled=cur===0;$('next').textContent=cur===CH.length-1?'Start over ↺':'Next →';
+ window.scrollTo({top:0,behavior:'smooth'});if(CH[cur]==='Platform')drawHub();if(ON[CH[cur]])ON[CH[cur]]();
+ try{history.replaceState(null,'','#'+CH[cur].toLowerCase().replace(/ /g,'-'))}catch(e){}}
+/* Lotti talks: speak('bubbleId','text') */
+function speak(id,t){var b=$(id);if(!b)return;b.querySelector('span').textContent=t;var img=b.parentNode.querySelector('img');if(img){img.classList.remove('talk');void img.offsetWidth;img.classList.add('talk')}}
+function drawHub(){var h=$('hub');[].forEach.call(h.querySelectorAll('.node'),function(n){n.remove()});var svg=$('lines');svg.innerHTML='';
+ var W=h.clientWidth,H=h.clientHeight,cx=W/2,cy=H/2,rx=Math.min(W/2-100,380),ry=H/2-50;
+ APPS.forEach(function(a,i){var ang=-Math.PI/2+i*2*Math.PI/APPS.length,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  var n=document.createElement('div');n.className='node'+(a[0]===ME?' me':'');n.style.left=x+'px';n.style.top=y+'px';n.innerHTML='<b>'+a[0].replace('LotMind ','')+'</b><span>'+a[0]+'</span>';
+  n.onclick=function(){[].forEach.call(h.querySelectorAll('.node'),function(o){o.classList.remove('on')});n.classList.add('on');$('say').innerHTML='<b>'+a[0]+':</b> '+a[1]};h.appendChild(n);
+  var ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('x1',cx);ln.setAttribute('y1',cy);ln.setAttribute('x2',x);ln.setAttribute('y2',y);ln.setAttribute('stroke','rgba(90,211,211,.3)');ln.setAttribute('stroke-dasharray','4 6');svg.appendChild(ln)})}
+var CH=['Intro','This week','Make','Pictures','Send','Platform'],ON={},ME='LotMind Marketing';
+/* the made-up seller brand */
+var LOGO='<svg viewBox="0 0 150 34" aria-label="Ridgeline Goods"><path d="M2 30L14 10l7 10 6-7 12 17z" fill="#1F4D3A"/><path d="M14 10l3 5-3-1-2 2z" fill="#F5EEDC"/><text x="44" y="17" font-family="Georgia,serif" font-weight="700" font-size="14" letter-spacing="2" fill="#1F4D3A">RIDGELINE</text><text x="44" y="30" font-family="Georgia,serif" font-size="10" letter-spacing="4.5" fill="#C8642B">GOODS</text></svg>';
+$('bchip').innerHTML='<span class="logo">'+LOGO+'</span><span class="note" style="margin:0">Store brand: logo, colours and style on everything buyers see</span><span class="sw" style="background:#1F4D3A"></span><span class="sw" style="background:#F5EEDC"></span><span class="sw" style="background:#C8642B"></span>';
+var LOTS=[['👖','Northfork Denim','Selvedge jeans','LM-L-004870',38],['🥾','Alder Boot Co.','Leather chelsea boots','LM-L-004872',64],['🏃','Summit Trail','Trail running shoes','LM-L-004875',46],['🧶','Kettle Knits','Merino crew sweaters','LM-L-004874',34],['🧥','Harbor Wool','Wool-blend overcoats','LM-L-004876',89],['🧥','Northfork Denim','Trucker jackets','LM-L-004873',52],['👟','Canvas Co.','High-top sneakers','LM-L-004871',29],['🌧️','Puddle Jumpers','Kids rain boots','LM-L-004877',18]];
+/* 02 this week */
+var PLAN=[['✉️','Friday mailer','Email · Fri 9:00 AM','Northfork Denim','All buyers with marketing opt-in (2,140)','Denim lots sold out in 2 days last week, and 38 buyers clicked denim in the last mailer. One mailer a week, Friday at 9.'],
+ ['📣','Hot-load drop','Instagram + Facebook · Tue 12:00 PM','Alder Boot Co.','Your followers','PO 3321 lands Tuesday with 40 pairs of chelsea boots. Posts on truck day got the most clicks this fall.'],
+ ['💬','Restock text','Text · Wed 11:00 AM','Summit Trail','610 buyers with text marketing consent','Your last text was 16 days ago (at least 14 between texts), it goes inside 9 to 6, and trail runners are your best text seller.'],
+ ['🎥','Show promo','Posts · Thu 3:00 PM','Thursday Night Denim & Boots','Your followers','You booked a show for 7:00 PM Thursday. Promos 4 hours ahead brought the most viewers.'],
+ ['🌧️','Weekend post','Facebook · Sat 10:00 AM','Puddle Jumpers','Your followers','Kids rain boots have sat 21 days. A weekend post moves slow lots.']];
+var ST=PLAN.map(function(){return 'Waiting'}),prevST=null;
+function drawPlan(){var el=$('plan');el.innerHTML='';PLAN.forEach(function(p,i){var d=document.createElement('div');d.className='card click'+(ST[i]==='Dropped'?' gone':'');d.style.flexWrap='wrap';
+ d.innerHTML='<span class="ic">'+p[0]+'</span><span class="grow"><b>'+p[1]+'</b> · '+p[3]+'<span class="s">'+p[2]+'</span></span><span class="pill '+({Approved:'g',Dropped:'r'}[ST[i]]||'o')+'">'+ST[i]+'</span>';
+ var r=document.createElement('div');r.className='row';r.style.width='100%';
+ [['Approve','go',function(){ST[i]='Approved'}],['Drop','',function(){ST[i]='Dropped'}],['Edit in Make','',function(){show(2)}]].forEach(function(b){var x=document.createElement('button');x.className='btn sm '+b[1];x.textContent=b[0];x.onclick=function(e){e.stopPropagation();b[2]();prevST=null;$('undo').hidden=true;drawPlan()};r.appendChild(x)});
+ d.appendChild(r);d.onclick=function(){$('whyt').textContent=p[1]+' · '+p[3];$('whyd').innerHTML='<b>Who:</b> '+p[4]+'<br><b>When:</b> '+p[2]+'<br><b>Why:</b> '+p[5];speak('b1',p[5])};el.appendChild(d)});
+ $('wcount').textContent=ST.filter(function(s){return s==='Approved'}).length+' of '+PLAN.length+' approved'}
+$('apall').onclick=function(){prevST=ST.slice();ST=ST.map(function(s){return s==='Dropped'?s:'Approved'});$('undo').hidden=false;drawPlan();speak('b1','All approved. Changed your mind? Undo puts them back the way they were.')};
+$('undo').onclick=function(){if(prevST)ST=prevST;prevST=null;this.hidden=true;drawPlan()};
+drawPlan();
+/* 03 make */
+var PICK=[0,1,2,3];
+function drawLots(){var el=$('mlots');el.innerHTML='';LOTS.forEach(function(l,i){var on=PICK.indexOf(i)>=0,d=document.createElement('label');d.className='card click'+(on?' sel':'');
+ d.innerHTML='<input type="checkbox"'+(on?' checked':'')+' style="width:auto"><span class="ic">'+l[0]+'</span><span class="grow"><b>'+l[1]+'</b><span class="s">'+l[2]+' · '+l[3]+'</span></span><span class="p">'+money(l[4])+'</span>';
+ d.querySelector('input').onchange=function(e){var k=PICK.indexOf(i);if(e.target.checked){if(PICK.length<12)PICK.push(i)}else PICK.splice(k,1);drawLots();drawMail()};el.appendChild(d)});$('lcount').textContent=PICK.length+' / 12'}
+function checks(){var s=$('subj').value,picked=PICK.map(function(i){return LOTS[i]});
+ var brand=picked.filter(function(l){return s.toLowerCase().indexOf(l[1].toLowerCase())>=0})[0];
+ var prices=(s.match(/\$\s?(\d+(?:\.\d\d)?)/g)||[]).map(function(p){return +p.replace(/[^\d.]/g,'')});
+ var bad=prices.filter(function(p){return !picked.some(function(l){return l[4]===p&&(!brand||l[1]===brand[1])})});
+ return [[!!brand,'Brand is the hero',brand?brand[1]+' leads the subject':'Name a brand from the mailer in the subject'],
+  [prices.length>0&&!bad.length,'Real price in the subject',!prices.length?'Add a lot’s Buy now price':bad.length?'$'+bad[0]+' is not that lot’s Buy now price':'Matches the Buy now price'],
+  [!/voucher|coupon|promo code|\bcode\b/i.test(s),'No vouchers','Mailers never carry a voucher'],
+  [PICK.length>=1&&PICK.length<=12,'1 to 12 lots',PICK.length+' picked'],
+  [s.length<=60,'Subject fits',s.length+' of 60 characters']]}
+function drawMail(){var C=checks(),ok=C.every(function(c){return c[0]});
+ $('checks').innerHTML=C.map(function(c){return '<div class="chk '+(c[0]?'y':'n')+'"><b>'+(c[0]?'✓':'✕')+'</b><span>'+c[1]+'<span class="s">'+esc(c[2])+'</span></span></div>'}).join('')+'<div class="note">'+(ok?'All checks pass. It can be approved.':'Fix the red checks before it can be approved.')+'</div>';
+ $('mail').innerHTML='<div class="mh">'+LOGO+'</div><div class="ms">'+esc($('subj').value||'(no subject)')+'</div><div class="mg">'+PICK.map(function(i){var l=LOTS[i];return '<div class="mc"><div class="mi">'+l[0]+'</div><b>'+l[1]+'</b><span>'+l[2]+'</span><div class="mp">'+money(l[4])+'</div><div class="mb">Buy now</div></div>'}).join('')+'</div><div class="mf">Ridgeline Goods · you opted in to our mailers · unsubscribe</div>';
+ return ok}
+$('subj').oninput=drawMail;drawLots();drawMail();
+/* 04 pictures */
+var used=12.4,BUD=60,made=0;
+LOTS.forEach(function(l,i){var o=document.createElement('option');o.value=i;o.textContent=l[1]+' · '+l[2];$('plot').appendChild(o)});$('plot').value='1';
+function cost(){return $('pkind').value==='vid'?0.9:0.1}
+function drawCost(){$('pcost').textContent='$'+cost().toFixed(2);$('pbud').textContent='$'+used.toFixed(2)+' of $'+BUD+' used';$('pmeter').style.width=Math.min(100,used/BUD*100)+'%'}
+['pkind','plot','pstyle'].forEach(function(id){$(id).onchange=drawCost});drawCost();
+var SCN={Studio:'linear-gradient(180deg,#F5EEDC,#E6DAC0)',Lifestyle:'linear-gradient(180deg,#9DB8A8,#1F4D3A)','Flat lay':'repeating-linear-gradient(90deg,#E9DFC8 0 18px,#E2D6BC 18px 36px)'};
+function addMedia(l,kind,style,fresh){var d=document.createElement('div');d.className='mm'+(kind==='vid'?' vid':'')+(fresh?' fresh':'');
+ d.innerHTML='<div class="mmimg" style="background:'+SCN[style]+'"><span class="e">'+l[0]+'</span><span class="lg">'+LOGO+'</span>'+(kind==='vid'?'<span class="play">▶ 0:05</span>':'')+'<span class="cap">'+l[1]+' · '+money(l[4])+'</span></div><div class="mmt">'+(kind==='vid'?'Video':'Picture')+' · '+style+'<span class="s">'+l[3]+'</span></div>';$('media').insertBefore(d,$('media').firstChild)}
+addMedia(LOTS[0],'pic','Studio');addMedia(LOTS[4],'pic','Lifestyle');
+$('pmake').onclick=function(){var c=cost();if(used+c>BUD){speak('b2','That would go over this month’s budget. Ask the owner to raise it.');return}var b=this,l=LOTS[+$('plot').value],k=$('pkind').value,s=$('pstyle').value;b.disabled=true;b.textContent='Making…';
+ speak('b2',(k==='vid'?'Rolling five seconds of ':'Shooting ')+l[2].toLowerCase()+' by '+l[1]+', '+s.toLowerCase()+' style, in Ridgeline green and cream. $'+c.toFixed(2)+'.');
+ setTimeout(function(){used+=c;drawCost();addMedia(l,k,s,true);b.disabled=false;b.textContent='✨ Make another';speak('b2','Done, and it’s in the media library for good. Use it in the mailer or a post.')},1600)};
+/* 05 send */
+var tests=0,repriced=false,fixed=false,sent=false;
+function lead(){var s=$('subj').value,picked=PICK.map(function(i){return LOTS[i]});return picked.filter(function(l){return s.toLowerCase().indexOf(l[1].toLowerCase())>=0})[0]||LOTS[0]}
+function drawQ(){var mailOk=drawMail()&&!(repriced&&!fixed);
+ var Q=PLAN.map(function(p,i){return [p,ST[i]]}).filter(function(x){return x[1]!=='Dropped'});
+ $('tq').innerHTML=Q.map(function(x,i){var p=x[0],ok=x[1]==='Approved',mail=p[1]==='Friday mailer',fail=mail&&!mailOk;
+  var pill=sent&&ok&&!fail?'<span class="pill g">Sent</span>':fail?'<span class="pill r">Check failed</span>':ok?'<span class="pill t">OK’d · on time</span>':'<span class="pill o">Needs an OK</span>';
+  return '<div class="card"><span class="ic">'+p[0]+'</span><span class="grow"><b>'+p[1]+'</b> · '+p[3]+'<span class="s">'+(fail?'Price changed since its OK. Edit it and OK it again.':p[2])+'</span></span>'+pill+(!ok||fail?' <button class="btn sm go" data-ok="'+PLAN.indexOf(p)+'">'+(fail?'Fix and OK again':'OK')+'</button>':'')+'</div>'}).join('');
+ [].forEach.call($('tq').querySelectorAll('[data-ok]'),function(b){b.onclick=function(){var i=+b.dataset.ok;ST[i]='Approved';if(PLAN[i][1]==='Friday mailer'&&repriced&&!fixed){var l=lead();$('subj').value=$('subj').value.replace(/\$\s?\d+(\.\d\d)?/,'$'+l[4]);fixed=true;$('snote').textContent='Subject now says $'+l[4]+', the new Buy now price. OK’d again.'}drawPlan();drawQ()}})}
+document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){document.querySelectorAll('.tab').forEach(function(o){o.classList.toggle('on',o===t)});$('tq').hidden=t.dataset.t!=='q';$('tt').hidden=t.dataset.t!=='t'}});
+$('test').onclick=function(){tests++;$('tn').textContent=tests;$('tt').insertAdjacentHTML('afterbegin','<div class="card"><span class="ic">🧪</span><span class="grow"><b>Test · Friday mailer</b><span class="s">To the one test address · '+esc($('subj').value)+'</span></span><span class="pill">Not counted as sent</span></div>');$('snote').textContent='Test sent to the one test address, never a buyer or a list. See it in the Tests tab.'};
+$('repr').onclick=function(){if(repriced)return;var l=lead();l[4]=l[4]+4;repriced=true;fixed=false;drawLots();drawQ();$('snote').innerHTML=l[1]+' went to <b>'+money(l[4])+'</b>. The mailer subject still says the old price, so it fails the send-time check.';this.disabled=true};
+$('skip').onclick=function(){var bad=$('tq').querySelector('.pill.r');if(bad){$('snote').textContent='The mailer would be held back: fix it and OK it again first.';return}
+ sent=true;drawQ();var n=ST.filter(function(s){return s==='Approved'}).length;this.disabled=true;
+ var R=[['Opens','1,140'],['Clicks','296'],['Replies','14'],['Orders','41'],['Sales',money(2860)]];$('res').innerHTML=R.map(function(r){return '<div class="kpi hot"><span>'+r[0]+'</span><b>'+r[1]+'</b></div>'}).join('');
+ $('rnote').innerHTML='<b style="color:var(--teal2)">Lotti’s note:</b> '+n+' piece'+(n===1?'':'s')+' went out on time. '+lead()[1]+' led again: 53% of mailer orders. I’ll weigh that when I plan next Monday.';
+ $('snote').textContent=n<PLAN.length?'Only OK’d pieces went out. The rest stayed put.':'Everything went out on time.'};
+ON.Send=drawQ;
+/* 06 platform */
+var APPS=[['LotMind List','The lots, titles and Buy now prices the mailer shows.'],['LotMind Store','Every Buy now button opens that lot on the store; 41 orders came back.'],['LotMind Live','Thursday’s booked show became the show promo.'],['LotMind Buy','PO 3321 arriving Tuesday became the hot-load drop.'],['LotMind Sales','Buyer opt-ins decide who gets email and who gets texts.'],['LotMind Marketing','Planned the week, made the pictures, waited for the OK, sent on time.']];
+init();
+})();
+</script>
+
+</body>
+</html>
