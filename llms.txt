@@ -2,7 +2,7 @@
 
 > LotMind (lotmind.ai) makes LotMind OS, software that runs a liquidation, overstock and resale business, with Lotti, an AI teammate. Tagline: "Take a picture. Lotti does the rest." Based in Fullerton, California. Built inside a working liquidation warehouse.
 
-LotMind is for liquidators, wholesalers of pallets, bin stores and live sellers (Whatnot, TikTok Shop and their own store) who sell pallets, boxes or single pieces. Every app runs on the same loads, buyers and purchase orders, so nothing is typed twice. Lotti always tells people she is an AI. Prices are given on a short call; a demo is at https://demo.lotmind.ai.
+LotMind is for liquidators, wholesalers of pallets, bin stores and live sellers (Whatnot, TikTok Shop and their own store) who sell pallets, boxes or single pieces. Every app runs on the same loads, buyers and purchase orders, so nothing is typed twice. Lotti always tells people she is an AI. Prices are given on a short call; every app has a guided preview at https://lotmind.ai/demo/.
 
 ## What LotMind does
 
@@ -64,7 +64,6 @@ Every app has a guided, clickable product preview with made-up data: no sign-up,
 
 ## Contact
 
-- See it work (product previews): https://lotmind.ai/preview/
-- Live demo (with a demo password from us): https://demo.lotmind.ai
+- See it work (product previews): https://lotmind.ai/preview/
 - Email: support@lotmind.ai
 - LinkedIn: https://www.linkedin.com/company/lotmind
